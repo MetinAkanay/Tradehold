@@ -1,7 +1,7 @@
 {
 /* Oyun rehberi içeriği. Her dil aynı bölüm sırasını kullanır. Yeni dil eklerken bu nesneye bir anahtar ekle. */
 const W={};
-const IDS=["genel","baslangic","kategoriler","tedarik","depo-dukkan","satis","piyasa","pazar","gelisim","ulkeler","vip","yakinda","sss"];
+const IDS=["genel","baslangic","kategoriler","tedarik","depo-dukkan","satis","piyasa","pazar","seviye","gelisim","basarimlar","uretim","ulkeler","vip","yakinda","sss"];
 
 W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Tradehold nedir?",`<div class="hero"><div><h1>Ucuza al, kârla sat, holding ol.</h1><p>Tradehold, Türkiye haritasında geçen çok oyunculu bir ticaret oyunu. Ülkenin dört bir yanından mal alırsın, deponu ve dükkanlarını kurarsın, gerçek oyuncularla aynı canlı piyasada satarsın.</p><p>Fiyatlar telefonunda değil, sunucuda herkes için birlikte belirlenir. Senin kararların piyasayı, piyasa da senin kazancını etkiler.</p></div><img src="logo.png" alt="Tradehold logosu"></div>
@@ -12,7 +12,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <a href="#satis"><b>Sat</b><span>E-ticarette ya da kendi dükkanlarında fiyatını sen belirlersin.</span></a>
 <a href="#piyasa"><b>Piyasayı oku</b><span>Oyuncular ve günlük haberler fiyatları her gün oynatır.</span></a>
 <a href="#pazar"><b>Oyuncularla ticaret</b><span>Oyuncu pazarında diğer tüccarlardan al, onlara sat.</span></a>
-<a href="#gelisim"><b>Büyü</b><span>Seviye atla, araştır, üret, yeni ülkelere açıl.</span></a>
+<a href="#seviye"><b>Büyü</b><span>Seviye atla, araştır, üret, yeni ülkelere açıl.</span></a>
 </div>
 <div class="tip">Oyun internet bağlantısı ister. Satışların sen çevrimdışıyken de sunucuda devam eder, para kasana kendiliğinden geçer.</div>`],
 ["Başlangıç",`<h1>Başlangıç</h1>
@@ -67,14 +67,39 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Seviye 5'te oyuncu pazarı açılır. Burada diğer tüccarların koyduğu ilanlardan mal alır, kendi malını onlara satarsın. Pazarda alıp satmak için o ülkenin oyuncu pazarı lisansı gerekir.</p>
 <ul><li>Pazardan aldığın mal depona gelir. Onu e-ticarette satabilir ya da dükkanının rafına gönderebilirsin.</li><li>Kendi ilanını alamazsın.</li><li>İlan fiyatları belirli bir alt ve üst sınır içinde olmalıdır.</li><li>Oyuncular arası ticaret için hesabın Google (ileride Apple) ile bağlı olmalıdır.</li></ul>
 <div class="tip">Pazarda adil oyun için şüpheli işlemler bir insan tarafından incelenir. Ayrıntı için Kullanım Koşulları'na bak.</div>`],
-["Seviye, gelişim ve üretim",`<h1>Seviye, gelişim ve üretim</h1>
-<p>Ticaret yaptıkça deneyim kazanır ve seviye atlarsın. Oyunda 60 seviye var ve ilerleme bilerek yavaş tutulur: imparatorluk birkaç günde değil, haftalar ve aylar içinde kurulur.</p>
-<div class="scroll"><table><tr><th>Seviye</th><th>Açılan</th></tr>
-<tr><td>4</td><td>Dükkanlar</td></tr><tr><td>5</td><td>Oyuncu pazarı, gelişim ağacı, kamyonet</td></tr><tr><td>8 ve üstü</td><td>Yurt dışı pazarları (ülkeye göre)</td></tr><tr><td>10</td><td>Kamyon</td></tr><tr><td>15</td><td>Üretim: tesis, fabrika ve tarifler</td></tr><tr><td>16</td><td>Tır</td></tr></table></div>
-<h2>Gelişim ağacı</h2>
-<p>Genel ve kendi sektörüne özel araştırmalar yaparsın. Her araştırmanın bir bedeli ve süresi var; aynı anda bir araştırma yürür.</p>
-<h2>Başarımlar</h2>
-<p>Oyunda keşfedilecek başarımlar var. Bazılarının nasıl kazanıldığı gizlidir, oynarken bulursun.</p>`],
+["Seviye ve deneyim",`<h1>Seviye ve deneyim</h1>
+<p>Ticaret yaptıkça deneyim puanı (XP) kazanır ve seviye atlarsın. Oyunda 60 seviye var ve ilerleme bilerek yavaş tutulur: imparatorluk birkaç günde değil, haftalar ve aylar içinde kurulur.</p>
+<h2>Deneyim nereden gelir?</h2>
+<!--v:xp-->
+<p>Satıştan gelen XP sattığın adete değil cirona bağlıdır. Böylece ucuz ürün satan da pahalı ürün satan da aynı adil hızla ilerler.</p>
+<h2>Seviyeyle neler açılır?</h2>
+<!--v:levels-->
+<div class="tip">Kilitli sistemlerin sadece adı ve kilidi görünür. İçini o seviyeye gelince keşfedersin.</div>`],
+["Gelişim ağacı",`<h1>Gelişim ağacı</h1>
+<p>Seviye 5'te gelişim ağacı açılır. Araştırmalar şirketini kalıcı olarak güçlendirir: daha ucuz alım, daha hızlı kargo, daha çok dükkan, daha düşük komisyon gibi.</p>
+<!--v:rules-->
+<h2>Dallar</h2>
+<!--v:branches-->
+<h2>Örnek yol: araç ehliyetleri</h2>
+<!--v:vtree-->
+<p>Bazı düğümler kademelidir: aynı araştırmayı birkaç kez yapıp etkisini büyütürsün. "Yakında" yazan düğümler ağaçta görünür ama henüz açılmaz.</p>`],
+["Başarımlar",`<h1>Başarımlar</h1>
+<p>Her oyun tarzı için başarımlar var: satış, tedarik, lojistik, dükkan, üretim, piyasa ve daha fazlası. Çoğu beş kademelidir. Her kademe biraz para ve XP verir, üst kademeler elmas da verir.</p>
+<!--v:tiers-->
+<h2>Başarım grupları</h2>
+<!--v:agroups-->
+<p>Ödüller bilerek küçük tutulur: seni asıl büyüten ticarettir, başarım sadece kutlar.</p>
+<h2>Gizli başarımlar</h2>
+<p>Bazı başarımların nasıl kazanıldığı yazmaz. Oynarken tesadüfen ya da merakla bulursun; burada da söylemiyoruz.</p>`],
+["Üretim",`<h1>Üretim</h1>
+<p>Seviye 15'te üretim açılır. Hammaddeyi kendi tesisinde çıkarır, fabrikanda ürüne çevirir ve satarsın. Tedarikçiye bağlı kalmadan kendi zincirini kurar, kâr payını büyütürsün.</p>
+<!--v:pflow-->
+<h2>Şu anki zincirler</h2>
+<!--v:chains-->
+<p>Şu an 5 kategoride üretim var. Tesis ve fabrikalar seviye yükseltildikçe daha hızlı üretir. Her üretim bir süre alır ve XP kazandırır.</p>
+<h2>Çok adımlı üretim <span class="tag">Yakında</span></h2>
+<p>Üretim, oyunun en büyük bölümü olacak. Bir ürün birden fazla hammadde ve ara ürün isteyecek; örneğin tişört için pamuktan kumaş, çiçekten boya. Zamanla tüm kategorilere üretim gelecek.</p>
+<!--v:future-->`],
 ["Ülkeler",`<h1>Ülkeler</h1>
 <p>Her şirket Türkiye'de başlar: 81 il ve ilçeleriyle tam harita. Kendi ülkende e-ticaret ve depo hazırdır.</p>
 <p>Seviye atladıkça yurt dışı pazarlarına açılırsın. Yabancı pazarda fiyatlar daha yüksektir ama gümrük ve komisyon da vardır.</p>
@@ -105,7 +130,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Sık sorulanlar",`<h1>Sık sorulanlar</h1>
 <h2>Oyun çevrimdışı oynanır mı?</h2><p>Hayır, internet gerekir. Ama sen oyunda değilken ilanların satılmaya devam eder.</p>
 <h2>Para harcamadan ilerleyebilir miyim?</h2><p>Evet. Oyun parası satılmaz; ödeme sadece beklemeyi kısaltır.</p>
-<h2>İlerlemem kaybolur mu?</h2><p>Misafir hesap telefona bağlıdır. Hesabını Google ile bağlarsan ilerlemen hesabında saklanır.</p>
+<h2>İlerlemem kaybolur mu?</h2><p>Misafir hesap cihaza bağlıdır (telefon ya da tablet). Hesabını Google ile bağlarsan ilerlemen hesabında saklanır.</p>
 <h2>Satın aldığım VIP veya elmas görünmüyor.</h2><p>Ayarlar'daki "Satın alımları geri yükle" düğmesini dene. Olmazsa <a href="support.html">Destek</a> sayfasından bize yaz.</p>
 <h2>Hesabımı nasıl silerim?</h2><p>Ayarlar > Hesabımı sil. Ayrıntı: <a href="delete-account.html">Hesap silme</a>.</p>
 <h2>Bir hata buldum ya da önerim var.</h2><p>Oyundaki destek sohbetinden ya da <a href="support.html">Destek</a> sayfasındaki e-postadan bize ulaş.</p>`]
@@ -120,7 +145,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <a href="#satis"><b>Sell</b><span>You set the price, online or in your own shops.</span></a>
 <a href="#piyasa"><b>Read the market</b><span>Players and daily news move prices every day.</span></a>
 <a href="#pazar"><b>Trade with players</b><span>Buy from and sell to other traders on the player market.</span></a>
-<a href="#gelisim"><b>Grow</b><span>Level up, research, produce and expand abroad.</span></a>
+<a href="#seviye"><b>Grow</b><span>Level up, research, produce and expand abroad.</span></a>
 </div>
 <div class="tip">The game needs an internet connection. Your listings keep selling on the server while you are offline, and the money goes into your safe automatically.</div>`],
 ["Getting started",`<h1>Getting started</h1>
@@ -175,14 +200,39 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>The player market opens at level 5. Buy goods from other traders' listings and sell your own to them. Trading there needs that country's player market licence.</p>
 <ul><li>Goods you buy arrive at your warehouse. Sell them online or send them to your shop shelves.</li><li>You cannot buy your own listing.</li><li>Listing prices must stay within a lower and an upper limit.</li><li>Trading between players needs an account linked to Google (Apple later).</li></ul>
 <div class="tip">For fair play, suspicious trades are reviewed by a person. See the Terms of Use for details.</div>`],
-["Levels, research and production",`<h1>Levels, research and production</h1>
-<p>Trading earns experience and levels. There are 60 levels and progress is deliberately slow: an empire takes weeks and months, not a few days.</p>
-<div class="scroll"><table><tr><th>Level</th><th>Unlocks</th></tr>
-<tr><td>4</td><td>Shops</td></tr><tr><td>5</td><td>Player market, research tree, pickup truck</td></tr><tr><td>8 and up</td><td>Foreign markets (by country)</td></tr><tr><td>10</td><td>Truck</td></tr><tr><td>15</td><td>Production: facilities, factories and recipes</td></tr><tr><td>16</td><td>Lorry</td></tr></table></div>
-<h2>Research tree</h2>
-<p>Research general upgrades and upgrades for your own sector. Each costs money and time; one research runs at a time.</p>
-<h2>Achievements</h2>
-<p>There are achievements to discover. Some keep their requirements secret until you find them while playing.</p>`],
+["Levels and XP",`<h1>Levels and XP</h1>
+<p>Trading earns you experience points (XP), and XP raises your level. There are 60 levels and progress is deliberately slow: an empire is built over weeks and months, not a few days.</p>
+<h2>Where does XP come from?</h2>
+<!--v:xp-->
+<p>XP from sales depends on your revenue, not the number of items sold. Selling cheap or expensive goods moves you forward at the same fair pace.</p>
+<h2>What do levels unlock?</h2>
+<!--v:levels-->
+<div class="tip">Locked systems show only their name and a lock. You discover what's inside when you reach that level.</div>`],
+["Tech tree",`<h1>Tech tree</h1>
+<p>The tech tree opens at level 5. Research makes your company permanently stronger: cheaper buying, faster shipping, more shops, lower commission and more.</p>
+<!--v:rules-->
+<h2>Branches</h2>
+<!--v:branches-->
+<h2>Example path: vehicle licences</h2>
+<!--v:vtree-->
+<p>Some nodes have ranks: you research the same node several times to grow its effect. Nodes marked "Coming soon" are visible in the tree but can't be researched yet.</p>`],
+["Achievements",`<h1>Achievements</h1>
+<p>There are achievements for every play style: sales, supply, logistics, shops, production, market and more. Most have five tiers. Each tier gives a little money and XP, and the higher tiers also give gems.</p>
+<!--v:tiers-->
+<h2>Achievement groups</h2>
+<!--v:agroups-->
+<p>Rewards are deliberately small: trading is what really grows you, achievements just celebrate it.</p>
+<h2>Secret achievements</h2>
+<p>Some achievements don't say how to earn them. You find them by chance or curiosity while playing, and we won't tell you here either.</p>`],
+["Production",`<h1>Production</h1>
+<p>Production opens at level 15. You extract raw materials at your own facility, turn them into products at your factory and sell them. You build your own chain instead of depending on suppliers, and grow your margin.</p>
+<!--v:pflow-->
+<h2>Current chains</h2>
+<!--v:chains-->
+<p>Production is currently available in 5 categories. Facilities and factories produce faster as you upgrade them. Every production run takes some time and earns XP.</p>
+<h2>Multi-step production <span class="tag">Coming soon</span></h2>
+<p>Production will become the biggest part of the game. A product will need several raw materials and intermediate goods, for example fabric from cotton and dye from flowers for a T-shirt. Over time every category will get production.</p>
+<!--v:future-->`],
 ["Countries",`<h1>Countries</h1>
 <p>Every company starts in Türkiye, with the full map of 81 provinces and their districts. At home, e-commerce and your warehouse are ready.</p>
 <p>As you level up you can expand into foreign markets. Prices there are higher, but customs and commission apply.</p>
@@ -213,7 +263,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["FAQ",`<h1>Frequently asked questions</h1>
 <h2>Can I play offline?</h2><p>No, the game needs internet. But your listings keep selling while you are away.</p>
 <h2>Can I progress without paying?</h2><p>Yes. In-game money is never sold; paying only shortens waiting.</p>
-<h2>Will I lose my progress?</h2><p>A guest account is tied to the phone. Link your account to Google and your progress is kept with your account.</p>
+<h2>Will I lose my progress?</h2><p>A guest account is tied to the device (phone or tablet). Link your account to Google and your progress is kept with your account.</p>
 <h2>My VIP or gems are missing.</h2><p>Try "Restore purchases" in Settings. If that does not help, write to us from the <a href="support.html">Support</a> page.</p>
 <h2>How do I delete my account?</h2><p>Settings > Delete my account. Details: <a href="delete-account.html">Account deletion</a>.</p>
 <h2>I found a bug or have an idea.</h2><p>Use the in-game support chat or the email on the <a href="support.html">Support</a> page.</p>`]
@@ -228,7 +278,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <a href="#satis"><b>Sat</b><span>Onlayn və ya öz mağazalarında qiyməti sən qoyursan.</span></a>
 <a href="#piyasa"><b>Bazarı oxu</b><span>Oyunçular və gündəlik xəbərlər qiymətləri hər gün dəyişir.</span></a>
 <a href="#pazar"><b>Oyunçularla ticarət</b><span>Oyunçu bazarında başqa tacirlərdən al, onlara sat.</span></a>
-<a href="#gelisim"><b>Böyü</b><span>Səviyyə qaldır, araşdır, istehsal et, xaricə çıx.</span></a>
+<a href="#seviye"><b>Böyü</b><span>Səviyyə qaldır, araşdır, istehsal et, xaricə çıx.</span></a>
 </div>
 <div class="tip">Oyun internet tələb edir. Sən oflayn olanda da elanların serverdə satılmağa davam edir, pul avtomatik kassana keçir.</div>`],
 ["Başlanğıc",`<h1>Başlanğıc</h1>
@@ -283,14 +333,39 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Səviyyə 5-də oyunçu bazarı açılır. Burada başqa tacirlərin elanlarından mal alır, öz malını onlara satırsan. Bazarda ticarət üçün həmin ölkənin oyunçu bazarı lisenziyası lazımdır.</p>
 <ul><li>Bazardan aldığın mal anbarına gəlir. Onu onlayn sata və ya mağazanın rəfinə göndərə bilərsən.</li><li>Öz elanını ala bilməzsən.</li><li>Elan qiymətləri müəyyən alt və üst hədd daxilində olmalıdır.</li><li>Oyunçular arası ticarət üçün hesab Google (sonra Apple) ilə bağlı olmalıdır.</li></ul>
 <div class="tip">Ədalətli oyun üçün şübhəli əməliyyatlar insan tərəfindən yoxlanılır. Ətraflı məlumat İstifadə şərtlərindədir.</div>`],
-["Səviyyə, inkişaf və istehsal",`<h1>Səviyyə, inkişaf və istehsal</h1>
-<p>Ticarət etdikcə təcrübə qazanır və səviyyə qaldırırsan. Oyunda 60 səviyyə var və irəliləyiş bilərəkdən yavaşdır: imperiya bir neçə günə deyil, həftələr və aylar ərzində qurulur.</p>
-<div class="scroll"><table><tr><th>Səviyyə</th><th>Açılan</th></tr>
-<tr><td>4</td><td>Mağazalar</td></tr><tr><td>5</td><td>Oyunçu bazarı, inkişaf ağacı, pikap</td></tr><tr><td>8 və yuxarı</td><td>Xarici bazarlar (ölkəyə görə)</td></tr><tr><td>10</td><td>Yük maşını</td></tr><tr><td>15</td><td>İstehsal: obyekt, fabrik və reseptlər</td></tr><tr><td>16</td><td>Tır</td></tr></table></div>
-<h2>İnkişaf ağacı</h2>
-<p>Ümumi və öz sektoruna xüsusi araşdırmalar edirsən. Hər birinin qiyməti və müddəti var; eyni anda bir araşdırma gedir.</p>
-<h2>Nailiyyətlər</h2>
-<p>Oyunda kəşf ediləcək nailiyyətlər var. Bəzilərinin necə qazanıldığı gizlidir, oynadıqca tapırsan.</p>`],
+["Səviyyə və təcrübə",`<h1>Səviyyə və təcrübə</h1>
+<p>Ticarət etdikcə təcrübə xalı (XP) qazanır və səviyyə atlayırsan. Oyunda 60 səviyyə var və irəliləyiş bilərəkdən yavaş saxlanılır: imperiya bir neçə günə deyil, həftələr və aylar ərzində qurulur.</p>
+<h2>Təcrübə haradan gəlir?</h2>
+<!--v:xp-->
+<p>Satışdan gələn XP satdığın ədədə deyil, dövriyyənə bağlıdır. Belə ki, ucuz məhsul satan da, baha məhsul satan da eyni ədalətli sürətlə irəliləyir.</p>
+<h2>Səviyyə ilə nələr açılır?</h2>
+<!--v:levels-->
+<div class="tip">Kilidli sistemlərin yalnız adı və kilidi görünür. İçini o səviyyəyə çatanda kəşf edirsən.</div>`],
+["İnkişaf ağacı",`<h1>İnkişaf ağacı</h1>
+<p>Səviyyə 5-də inkişaf ağacı açılır. Tədqiqatlar şirkətini daimi olaraq gücləndirir: daha ucuz alış, daha sürətli daşıma, daha çox mağaza, daha aşağı komissiya və s.</p>
+<!--v:rules-->
+<h2>Budaqlar</h2>
+<!--v:branches-->
+<h2>Nümunə yol: maşın vəsiqələri</h2>
+<!--v:vtree-->
+<p>Bəzi düyünlər mərhələlidir: eyni tədqiqatı bir neçə dəfə edib təsirini artırırsan. "Tezliklə" yazılan düyünlər ağacda görünür, amma hələ açılmır.</p>`],
+["Nailiyyətlər",`<h1>Nailiyyətlər</h1>
+<p>Hər oyun tərzi üçün nailiyyətlər var: satış, təchizat, logistika, mağaza, istehsal, bazar və daha çoxu. Çoxu beş mərhələlidir. Hər mərhələ bir az pul və XP, yuxarı mərhələlər isə almaz da verir.</p>
+<!--v:tiers-->
+<h2>Nailiyyət qrupları</h2>
+<!--v:agroups-->
+<p>Mükafatlar bilərəkdən kiçik saxlanılır: səni əsl böyüdən ticarətdir, nailiyyət isə sadəcə bunu qeyd edir.</p>
+<h2>Gizli nailiyyətlər</h2>
+<p>Bəzi nailiyyətlərin necə qazanıldığı yazılmır. Oynayarkən təsadüfən və ya maraqla tapırsan; burada da demirik.</p>`],
+["İstehsal",`<h1>İstehsal</h1>
+<p>Səviyyə 15-də istehsal açılır. Xammalı öz müəssisəndə çıxarır, fabrikində məhsula çevirir və satırsan. Təchizatçıdan asılı qalmadan öz zəncirini qurur, qazancını artırırsan.</p>
+<!--v:pflow-->
+<h2>Hazırkı zəncirlər</h2>
+<!--v:chains-->
+<p>Hazırda 5 kateqoriyada istehsal var. Müəssisə və fabriklər səviyyəsi artdıqca daha sürətli istehsal edir. Hər istehsal müəyyən vaxt aparır və XP qazandırır.</p>
+<h2>Çoxaddımlı istehsal <span class="tag">Tezliklə</span></h2>
+<p>İstehsal oyunun ən böyük hissəsi olacaq. Bir məhsul bir neçə xammal və aralıq məhsul tələb edəcək; məsələn, futbolka üçün pambıqdan parça, çiçəkdən boya. Zamanla bütün kateqoriyalara istehsal gələcək.</p>
+<!--v:future-->`],
 ["Ölkələr",`<h1>Ölkələr</h1>
 <p>Hər şirkət Türkiyədə başlayır: 81 il və rayonları ilə tam xəritə. Öz ölkəndə elektron ticarət və anbar hazırdır.</p>
 <p>Səviyyə qaldırdıqca xarici bazarlara çıxırsan. Orada qiymətlər yüksəkdir, amma gömrük və komissiya da var.</p>
@@ -321,7 +396,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Tez-tez verilən suallar",`<h1>Tez-tez verilən suallar</h1>
 <h2>Oflayn oynamaq olar?</h2><p>Xeyr, internet lazımdır. Amma sən oyunda olmayanda elanların satılmağa davam edir.</p>
 <h2>Pul xərcləmədən irəliləyə bilərəm?</h2><p>Bəli. Oyun pulu satılmır; ödəniş yalnız gözləməni qısaldır.</p>
-<h2>İrəliləyişim itərmi?</h2><p>Qonaq hesab telefona bağlıdır. Hesabını Google ilə bağlasan irəliləyişin hesabında saxlanılır.</p>
+<h2>İrəliləyişim itərmi?</h2><p>Qonaq hesab cihaza bağlıdır (telefon və ya planşet). Hesabını Google ilə bağlasan irəliləyişin hesabında saxlanılır.</p>
 <h2>Aldığım VIP və ya almaz görünmür.</h2><p>Ayarlardakı "Alışları bərpa et" düyməsini yoxla. Kömək etməsə <a href="support.html">Dəstək</a> səhifəsindən bizə yaz.</p>
 <h2>Hesabımı necə silim?</h2><p>Ayarlar > Hesabımı sil. Ətraflı: <a href="delete-account.html">Hesabı silmək</a>.</p>
 <h2>Xəta tapdım və ya təklifim var.</h2><p>Oyundakı dəstək söhbətindən və ya <a href="support.html">Dəstək</a> səhifəsindəki e-poçtdan bizə yaz.</p>`]
@@ -336,7 +411,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <a href="#satis"><b>Verkaufen</b><span>Online oder in eigenen Läden, den Preis bestimmst du.</span></a>
 <a href="#piyasa"><b>Den Markt lesen</b><span>Spieler und tägliche Nachrichten bewegen die Preise jeden Tag.</span></a>
 <a href="#pazar"><b>Mit Spielern handeln</b><span>Auf dem Spielermarkt von anderen Händlern kaufen und an sie verkaufen.</span></a>
-<a href="#gelisim"><b>Wachsen</b><span>Aufsteigen, forschen, produzieren und ins Ausland expandieren.</span></a>
+<a href="#seviye"><b>Wachsen</b><span>Aufsteigen, forschen, produzieren und ins Ausland expandieren.</span></a>
 </div>
 <div class="tip">Das Spiel braucht eine Internetverbindung. Deine Angebote verkaufen sich auf dem Server weiter, während du offline bist, und das Geld landet automatisch in deinem Tresor.</div>`],
 ["Erste Schritte",`<h1>Erste Schritte</h1>
@@ -391,14 +466,39 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Der Spielermarkt öffnet auf Stufe 5. Kaufe Waren aus den Angeboten anderer Händler und verkaufe ihnen deine eigenen. Für den Handel dort brauchst du die Spielermarkt-Lizenz des jeweiligen Landes.</p>
 <ul><li>Gekaufte Waren kommen in dein Lager. Verkaufe sie online oder schicke sie in deine Läden.</li><li>Dein eigenes Angebot kannst du nicht kaufen.</li><li>Angebotspreise müssen zwischen einer Unter- und einer Obergrenze liegen.</li><li>Für den Handel zwischen Spielern muss dein Konto mit Google (später Apple) verknüpft sein.</li></ul>
 <div class="tip">Für faires Spiel werden verdächtige Geschäfte von einem Menschen geprüft. Details in den Nutzungsbedingungen.</div>`],
-["Stufen, Forschung und Produktion",`<h1>Stufen, Forschung und Produktion</h1>
-<p>Durch Handel sammelst du Erfahrung und steigst auf. Es gibt 60 Stufen, und der Fortschritt ist bewusst langsam: Ein Imperium entsteht in Wochen und Monaten, nicht in wenigen Tagen.</p>
-<div class="scroll"><table><tr><th>Stufe</th><th>Freigeschaltet</th></tr>
-<tr><td>4</td><td>Läden</td></tr><tr><td>5</td><td>Spielermarkt, Forschungsbaum, Pick-up</td></tr><tr><td>ab 8</td><td>Auslandsmärkte (je nach Land)</td></tr><tr><td>10</td><td>Lkw</td></tr><tr><td>15</td><td>Produktion: Anlagen, Fabriken und Rezepte</td></tr><tr><td>16</td><td>Sattelzug</td></tr></table></div>
-<h2>Forschungsbaum</h2>
-<p>Erforsche allgemeine Verbesserungen und solche für deine Branche. Jede kostet Geld und Zeit; es läuft immer eine Forschung gleichzeitig.</p>
-<h2>Erfolge</h2>
-<p>Es gibt Erfolge zu entdecken. Bei manchen bleibt geheim, wie man sie bekommt, bis du es beim Spielen herausfindest.</p>`],
+["Level und Erfahrung",`<h1>Level und Erfahrung</h1>
+<p>Durch Handel sammelst du Erfahrungspunkte (XP) und steigst im Level auf. Es gibt 60 Level, und der Fortschritt ist bewusst langsam: Ein Imperium entsteht in Wochen und Monaten, nicht in wenigen Tagen.</p>
+<h2>Woher kommen die XP?</h2>
+<!--v:xp-->
+<p>XP aus Verkäufen hängen vom Umsatz ab, nicht von der Stückzahl. So kommst du mit günstiger wie mit teurer Ware gleich fair voran.</p>
+<h2>Was schaltet welches Level frei?</h2>
+<!--v:levels-->
+<div class="tip">Gesperrte Systeme zeigen nur ihren Namen und ein Schloss. Was drin ist, entdeckst du, wenn du das Level erreichst.</div>`],
+["Technologiebaum",`<h1>Technologiebaum</h1>
+<p>Ab Level 5 öffnet sich der Technologiebaum. Forschung macht deine Firma dauerhaft stärker: günstigerer Einkauf, schnellere Lieferungen, mehr Läden, niedrigere Provision und mehr.</p>
+<!--v:rules-->
+<h2>Zweige</h2>
+<!--v:branches-->
+<h2>Beispielpfad: Fahrzeuglizenzen</h2>
+<!--v:vtree-->
+<p>Manche Knoten haben Stufen: Du erforschst denselben Knoten mehrmals und verstärkst seine Wirkung. Mit „Bald“ markierte Knoten sind im Baum sichtbar, aber noch nicht erforschbar.</p>`],
+["Erfolge",`<h1>Erfolge</h1>
+<p>Es gibt Erfolge für jeden Spielstil: Verkauf, Beschaffung, Logistik, Läden, Produktion, Markt und mehr. Die meisten haben fünf Stufen. Jede Stufe bringt etwas Geld und XP, die oberen Stufen auch Diamanten.</p>
+<!--v:tiers-->
+<h2>Erfolgsgruppen</h2>
+<!--v:agroups-->
+<p>Die Belohnungen sind bewusst klein: Was dich wirklich wachsen lässt, ist der Handel; Erfolge feiern ihn nur.</p>
+<h2>Geheime Erfolge</h2>
+<p>Bei manchen Erfolgen steht nicht, wie man sie bekommt. Du findest sie beim Spielen durch Zufall oder Neugier, und hier verraten wir sie auch nicht.</p>`],
+["Produktion",`<h1>Produktion</h1>
+<p>Ab Level 15 öffnet sich die Produktion. Du gewinnst Rohstoffe in deiner eigenen Anlage, verarbeitest sie in deiner Fabrik zu Produkten und verkaufst sie. So baust du deine eigene Kette auf, statt von Lieferanten abzuhängen, und vergrößerst deine Marge.</p>
+<!--v:pflow-->
+<h2>Aktuelle Ketten</h2>
+<!--v:chains-->
+<p>Derzeit gibt es Produktion in 5 Kategorien. Anlagen und Fabriken produzieren schneller, wenn du sie ausbaust. Jeder Produktionslauf dauert eine Weile und bringt XP.</p>
+<h2>Mehrstufige Produktion <span class="tag">Bald</span></h2>
+<p>Die Produktion wird der größte Teil des Spiels. Ein Produkt wird mehrere Rohstoffe und Zwischenprodukte brauchen, zum Beispiel Stoff aus Baumwolle und Farbe aus Blumen für ein T-Shirt. Mit der Zeit bekommt jede Kategorie Produktion.</p>
+<!--v:future-->`],
 ["Länder",`<h1>Länder</h1>
 <p>Jedes Unternehmen startet in der Türkei, mit der vollständigen Karte der 81 Provinzen und ihrer Bezirke. Im Heimatland sind E-Commerce und Lager bereit.</p>
 <p>Mit steigender Stufe kannst du in Auslandsmärkte expandieren. Dort sind die Preise höher, aber Zoll und Provision fallen an.</p>
@@ -429,7 +529,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["Häufige Fragen",`<h1>Häufige Fragen</h1>
 <h2>Kann ich offline spielen?</h2><p>Nein, das Spiel braucht Internet. Deine Angebote verkaufen sich aber weiter, während du weg bist.</p>
 <h2>Komme ich ohne Bezahlen voran?</h2><p>Ja. Spielgeld wird nie verkauft; Bezahlen verkürzt nur Wartezeiten.</p>
-<h2>Geht mein Fortschritt verloren?</h2><p>Ein Gastkonto ist an das Handy gebunden. Verknüpfe es mit Google, dann bleibt dein Fortschritt in deinem Konto.</p>
+<h2>Geht mein Fortschritt verloren?</h2><p>Ein Gastkonto ist an das Gerät gebunden (Handy oder Tablet). Verknüpfe es mit Google, dann bleibt dein Fortschritt in deinem Konto.</p>
 <h2>Mein VIP oder meine Edelsteine fehlen.</h2><p>Nutze „Käufe wiederherstellen“ in den Einstellungen. Hilft das nicht, schreib uns über die <a href="support.html">Support</a>-Seite.</p>
 <h2>Wie lösche ich mein Konto?</h2><p>Einstellungen > Konto löschen. Details: <a href="delete-account.html">Konto löschen</a>.</p>
 <h2>Ich habe einen Fehler gefunden oder eine Idee.</h2><p>Nutze den Support-Chat im Spiel oder die E-Mail auf der <a href="support.html">Support</a>-Seite.</p>`]
