@@ -443,7 +443,7 @@ side.innerHTML='<h3>'+L.side+'</h3>'+L.s.map((s,k)=>'<a href="#'+IDS[k]+'"'+(k==
 sel.innerHTML='<select id="secpick" aria-label="'+L.side+'">'+L.s.map((s,k)=>'<option value="'+IDS[k]+'"'+(k===i?' selected':'')+'>'+(k+1)+'. '+s[0]+'</option>').join("")+'</select>';
 const p=i>0?'<a href="#'+IDS[i-1]+'"><small>'+L.prev+'</small>'+L.s[i-1][0]+'</a>':'<span></span>';
 const n=i<IDS.length-1?'<a class="next" href="#'+IDS[i+1]+'"><small>'+L.next+'</small>'+L.s[i+1][0]+'</a>':'';
-main.innerHTML=L.s[i][1]+'<nav class="pager">'+p+n+'</nav>';
+main.innerHTML=(window.THVIZ?window.THVIZ(lang,id,L.s[i][1]):L.s[i][1])+'<nav class="pager">'+p+n+'</nav>';
 document.title=(i?L.s[i][0]+" · ":"")+"Tradehold";
 for(const a of main.querySelectorAll('a[href$=".html"],a[href*=".html#"]')){const u=new URL(a.getAttribute("href"),location.href);u.searchParams.set("lang",lang);a.href=u.pathname.split("/").pop()+u.search+u.hash}}
 sel.addEventListener("change",e=>{if(e.target.id==="secpick")location.hash=e.target.value});
