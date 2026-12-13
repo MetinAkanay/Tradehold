@@ -6,13 +6,12 @@
 <title>Tradehold · Gizlilik Politikası / Privacy Policy</title>
 <meta name="description" content="Tradehold mobil oyununun gizlilik politikası ve KVKK aydınlatma metni. Privacy policy of the Tradehold mobile game.">
 <link rel="canonical" href="https://metinakanay.github.io/Tradehold/privacy.html">
+<link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="wrap">
-<header><a class="brand" href="./">Tradehold</a><div class="lang"><button data-set="tr">Türkçe</button> <button data-set="en">English</button></div></header>
-
-<!-- ===================== TÜRKÇE ===================== -->
+<body data-page="privacy">
+<div class="wrap doc">
 <main data-l="tr">
 <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
 <p class="date">Yürürlük ve son güncelleme: 13 Aralık 2026</p>
@@ -92,7 +91,6 @@
 <p>Bu metni güncellediğimizde tarihini değiştiririz; önemli değişiklikleri oyun içinde duyururuz.</p>
 </main>
 
-<!-- ===================== ENGLISH ===================== -->
 <main data-l="en">
 <h1>Privacy Policy</h1>
 <p class="date">Effective and last updated: December 13, 2026</p>
@@ -165,8 +163,152 @@
 <p>When we update this policy we change the date above and announce important changes in the game.</p>
 </main>
 
-<footer>Tradehold · <a href="./">Ana sayfa / Home</a> · <a href="delete-account.html">Hesap silme / Account deletion</a> · <a href="mailto:tradeholdgame@gmail.com">tradeholdgame@gmail.com</a></footer>
+<main data-l="az">
+<h1>Məxfilik Siyasəti</h1>
+<p class="date">Qüvvəyə minmə və son yenilənmə tarixi: 13 dekabr 2026</p>
+<p class="note trnote"></p>
+
+<p>Bu siyasət Tradehold mobil oyununu (“Oyun”) oynadığınız zaman hansı şəxsi məlumatların emal edildiyini, nə üçün, kimlərlə paylaşıldığını, nə qədər saxlanıldığını və hüquqlarınızı izah edir. Məlumatlarınızı satmırıq.</p>
+
+<h2>1. Biz kimik</h2>
+<p>Oyun Türkiyədə fəaliyyət göstərən fərdi tərtibatçı Metin Akanay tərəfindən hazırlanır və o, məlumat nəzarətçisidir. Əlaqə: <a href="mailto:tradeholdgame@gmail.com">tradeholdgame@gmail.com</a></p>
+
+<h2>2. Emal etdiyimiz məlumatlar</h2>
+<ul>
+<li><b>Hesab:</b> oyun hesabı identifikatorunuz. Qonaq kimi oynadıqda yalnız bu identifikator yaradılır. Google ilə (sonradan Apple ilə də) daxil olsanız, həmin xidmətin bizimlə paylaşdığı e-poçt ünvanı və ad.</li>
+<li><b>Oyun məlumatları:</b> şirkət adı, görünən ad, oyunçu kodu, qeydiyyat zamanı seçdiyiniz ölkə, vilayət və rayon (GPS və ya məkan xidmətləri istifadə olunmur), oyundaxili pul, ehtiyat, binalar, elanlar, daşımalar və oyundaxili əməliyyat tarixçəsi.</li>
+<li><b>Əməliyyat dəftəri:</b> oyundaxili hər pul və əşya hərəkəti (nə, nə vaxt, nə qədər, yaranan balans) Google Cloud Logging-ə dəyişdirilə bilməyən qeyd kimi yazılır; fırıldaqçılığı araşdırmaq, səhvləri geri qaytarmaq və mübahisələri həll etmək üçün istifadə olunur.</li>
+<li>Oyundaxili dəstək söhbəti vasitəsilə göndərdiyiniz <b>dəstək mesajları</b>.</li>
+<li><b>Cihaz identifikatorunuzun heşi (fırıldaqçılığa qarşı):</b> Android-də ANDROID_ID-nin, iPhone-da isə tətbiqin cihazın Keychain-ində saxladığı təsadüfi identifikatorun birtərəfli SHA-256 heşi. İdentifikatorun özünü saxlamırıq. 4-cü bölməyə baxın.</li>
+<li><b>Cihaz bütövlüyü yoxlamaları:</b> Firebase App Check, Google Play Integrity və Apple App Attest ilə sorğuların real cihazdakı orijinal tətbiqdən gəldiyini təsdiqləyir.</li>
+<li><b>Texniki qeydlər:</b> çökmə hesabatları (Firebase Crashlytics: cihaz modeli, əməliyyat sistemi versiyası, çökmə anındakı texniki vəziyyət, Crashlytics quraşdırma identifikatoru) və server sorğu qeydləri (IP ünvanı, vaxt, sorğu növü).</li>
+<li><b>İstifadə statistikası (Firebase Analytics):</b> oyundaxili hadisələr (məs. ilk satış, səviyyə artımı, təlimat addımı, video izləmə), açdığınız ekranlar və onlarda qaldığınız müddət, sessiyaların sayı və uzunluğu, cihaz və əməliyyat sistemi növü, tətbiq versiyası və təxmini ölkə (IP ünvanından müəyyən edilir; dəqiq məkan yoxdur). Hadisələr oyun hesabı identifikatorunuza bağlanır; adınız, e-poçt ünvanınız və şirkət adınız göndərilmir. Reklam identifikatoru bu məqsədlə toplanmır.</li>
+<li>Bildiriş göndərə bilməyimiz üçün Firebase Cloud Messaging-in <b>bildiriş tokeni</b> (bildirişləri söndürə bilərsiniz).</li>
+<li><b>Reklam məlumatları:</b> mükafatlı videolar Google AdMob və onun vasitəçilik tərəfdaşı Unity Ads tərəfindən göstərilir; onlar reklam identifikatorunuzu, IP ünvanınızı və cihaz məlumatlarınızı emal edə bilər. iPhone-da reklam identifikatoru App Tracking Transparency vasitəsilə icazə vermədikcə istifadə olunmur. Serverimiz tamamlanmış videoları AdMob-un imzalı server tərəfi yoxlaması ilə təsdiqləyir.</li>
+<li><b>Satınalmalar (əlavə olunduqda):</b> mağaza qəbzi və məhsul məlumatı. Kart və ödəniş məlumatlarınız Apple, Google və ya Huawei-də qalır və heç vaxt bizə çatmır.</li>
+</ul>
+
+<h2>3. Nə üçün emal edirik</h2>
+<ul>
+<li>Hesabınızı yaratmaq, oyunu işlətmək, irəliləyişinizi saxlamaq və oyunçu bazarını idarə etmək üçün (sizinlə müqavilənin icrası).</li>
+<li>Fırıldaqçılığın, botların, saxta sorğuların və dələduzluğun qarşısını almaq, bağlanmış hesabların geri qayıtmasını əngəlləmək üçün (ədalətli və təhlükəsiz oyunda qanuni maraq).</li>
+<li>Səhvləri düzəltmək, serverləri sürətli və əlçatan saxlamaq üçün (qanuni maraq).</li>
+<li>Firebase Analytics ilə oyunçuların harada çətinlik çəkdiyini, darıxdığını və ya oynamağı dayandırdığını anlayaraq oyunu yaxşılaşdırmaq üçün (qanuni maraq).</li>
+<li>Dəstək sorğularına cavab vermək üçün (müqavilə).</li>
+<li>Mükafatlı reklamlar göstərmək üçün (müqavilə); fərdiləşdirilmiş reklamlar və reklam identifikatoru yalnız istənilən vaxt geri götürə biləcəyiniz razılığınızla.</li>
+<li>Bildiriş göndərmək üçün (telefonun bildiriş icazəsi ilə verdiyiniz razılıq).</li>
+<li>Qanuni öhdəlikləri yerinə yetirmək və mübahisələri həll etmək üçün.</li>
+</ul>
+
+<h2>4. Fırıldaqçılığa qarşı mübarizə və cihaz identifikatoru</h2>
+<div class="box">Fırıldaqçılığın və dələduzluğun qarşısını almaq üçün cihazınızın sistem identifikatorunun birtərəfli heşini saxlayırıq; identifikatorun özünü heç vaxt saxlamırıq. Heş yalnız bağlanmış hesabların eyni cihazda yenidən yaradılmasının qarşısını almaq və şübhəli fəaliyyəti yoxlamaq üçün istifadə olunur. O, heç vaxt reklam, izləmə və ya profilləşdirmə üçün istifadə olunmur və heç kimlə paylaşılmır. Şübhəli fəaliyyəti insan yoxlayır; açıq şəkildə hile alətləri və ya saxta sorğulardan istifadə edən hesablar bağlana bilər və səbəbi sizə oyunda göstərilir. E-poçtla etiraz edə bilərsiniz.</div>
+
+<h2>5. Məlumatları kimlərlə paylaşırıq</h2>
+<p>Yalnız Oyunu işlətmək üçün istifadə etdiyimiz xidmət təminatçıları ilə: Google (Firebase, Google Cloud, Firebase Analytics, AdMob, Play Integrity; istifadə statistikası heç vaxt reklam və ya hədəfləmə üçün istifadə olunmur və satılmır; <a href="https://policies.google.com/privacy">məxfilik</a>), Unity Technologies (Unity Ads; <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">məxfilik</a>), həmçinin yayım, giriş və satınalmalar üçün Apple, Google Play və Huawei AppGallery. Digər oyunçular yalnız şirkət adınızı, görünən adınızı, oyunçu kodunuzu, seçdiyiniz bölgəni və bazar elanlarınızı görə bilər. Qanun tələb etdikdə məlumatları dövlət orqanlarına aça bilərik.</p>
+
+<h2>6. Beynəlxalq ötürmələr</h2>
+<p>Oyun serverləri və verilənlər bazası Avropa İttifaqında (Belçika, europe-west1) Google Cloud məlumat mərkəzlərində işləyir; reklam və çökmə hesabatı xidmətləri digər ölkələrdəki serverlərdən də istifadə edə bilər. Ötürmələr təminatçıların standart müqavilə təminatlarına əsaslanır.</p>
+
+<h2>7. Məlumatları nə qədər saxlayırıq</h2>
+<ul>
+<li>Hesab və oyun məlumatları: hesabınız mövcud olduqca; hesabı sildikdə dərhal silinir.</li>
+<li>Ehtiyat nüsxələr: verilənlər bazası ehtiyat nüsxələri və bərpa qeydləri ən çox 7 gün saxlanılır, sonra avtomatik silinir.</li>
+<li>Cihaz identifikatoru heşi və hesab bağlama qeydləri: oyun təhlükəsizliyi üçün hesab silindikdən sonra da 12 aya qədər.</li>
+<li>Əməliyyat dəftəri qeydləri: 12 aya qədər, sonra avtomatik silinir.</li>
+<li>Dəstək mesajları: son mesajdan sonra 12 aya qədər.</li>
+<li>Server sorğu qeydləri: 30 günə qədər. Çökmə hesabatları: 90 günə qədər.</li>
+<li>İstifadə statistikası (Firebase Analytics): ətraflı hadisə qeydləri 2 aya qədər, sonra avtomatik silinir. Hesabatlardakı ümumiləşdirilmiş, şəxsi müəyyən etməyən rəqəmlər (məs. gündəlik oyunçu sayı) daha uzun saxlanıla bilər.</li>
+</ul>
+
+<h2>8. Hüquqlarınız</h2>
+<p>Yaşadığınız yerdən asılı olaraq (məsələn, Türkiyədə KVKK, Aİ-də GDPR və ya Azərbaycanda “Fərdi məlumatlar haqqında” Qanun əsasında) məlumatlarınıza çıxış əldə etmək, onları düzəltmək, silmək və ya ixrac etmək, emala etiraz etmək və razılığınızı geri götürmək hüququnuz ola bilər. Oyunçu kodunuzu yazaraq <a href="mailto:tradeholdgame@gmail.com">tradeholdgame@gmail.com</a> ünvanına yazın; 30 gün ərzində pulsuz cavab veririk. Yerli məlumatların qorunması orqanına da şikayət edə bilərsiniz.</p>
+
+<h2>9. Hesabınızı silmək</h2>
+<p>Oyunda <b>Ayarlar → Hesabımı sil</b> bölməsinə keçin və ya <a href="delete-account.html?lang=az">hesab silmə səhifəsindəki</a> addımları izləyin.</p>
+
+<h2>10. Təhlükəsizlik</h2>
+<p>Məlumatlar şifrələnmiş bağlantılar (HTTPS/TLS) üzərindən ötürülür. Pul, ehtiyat və satış kimi bütün oyun qərarları telefonda deyil, serverdə verilir. Verilənlər bazasına yalnız server və səlahiyyətli admin hesabları daxil ola bilər; admin əməliyyatları qeydə alınır.</p>
+
+<h2>11. Uşaqlar</h2>
+<p>Oyun 13 yaşdan kiçik uşaqlar üçün nəzərdə tutulmayıb və biz bilərəkdən onlardan məlumat toplamırıq. 13 yaşdan kiçik uşağın hesabı olduğunu düşünürsünüzsə, bizimlə əlaqə saxlayın, hesabı silək.</p>
+
+<h2>12. Dəyişikliklər</h2>
+<p>Bu siyasəti yenilədikdə yuxarıdakı tarixi dəyişirik və vacib dəyişiklikləri oyunda elan edirik.</p>
+</main>
+
+<main data-l="de">
+<h1>Datenschutzerklärung</h1>
+<p class="date">Gültig ab und zuletzt aktualisiert: 13. Dezember 2026</p>
+<p class="note trnote"></p>
+
+<p>Diese Erklärung beschreibt, welche personenbezogenen Daten verarbeitet werden, wenn du das Mobilspiel Tradehold (das „Spiel“) spielst, zu welchem Zweck, an wen sie weitergegeben werden, wie lange sie gespeichert werden und welche Rechte du hast. Wir verkaufen deine Daten nicht.</p>
+
+<h2>1. Wer wir sind</h2>
+<p>Das Spiel wird von Metin Akanay, einem Einzelentwickler mit Sitz in der Türkei, entwickelt; er ist der Verantwortliche. Kontakt: <a href="mailto:tradeholdgame@gmail.com">tradeholdgame@gmail.com</a></p>
+
+<h2>2. Welche Daten wir verarbeiten</h2>
+<ul>
+<li><b>Konto:</b> deine Spielkonto-ID. Beim Spielen als Gast wird nur diese ID erstellt. Wenn du dich mit Google (später auch Apple) anmeldest, die E-Mail-Adresse und der Name, die dieser Dienst mit uns teilt.</li>
+<li><b>Spieldaten:</b> Firmenname, Anzeigename, Spielercode, das bei der Registrierung gewählte Land, die Provinz und der Bezirk (kein GPS, keine Standortdienste), Spielgeld, Lagerbestand, Gebäude, Angebote, Lieferungen und der Verlauf der Transaktionen im Spiel.</li>
+<li><b>Transaktionsprotokoll:</b> jede Bewegung von Spielgeld und Gegenständen (was, wann, wie viel, neuer Kontostand) wird als manipulationssicherer Eintrag in Google Cloud Logging gespeichert und dient dazu, Betrug aufzuklären, Fehler rückgängig zu machen und Streitfälle zu klären.</li>
+<li><b>Support-Nachrichten</b>, die du über den Support-Chat im Spiel sendest.</li>
+<li><b>Ein Hash deiner Geräte-ID (Betrugsschutz):</b> ein nicht umkehrbarer SHA-256-Hash der ANDROID_ID auf Android bzw. auf dem iPhone einer zufälligen ID, die die App im Schlüsselbund (Keychain) des Geräts speichert. Die ID selbst speichern wir nicht. Siehe Abschnitt 4.</li>
+<li><b>Geräteintegritätsprüfungen:</b> Firebase App Check mit Google Play Integrity und Apple App Attest bestätigt, dass Anfragen von der echten App auf einem echten Gerät stammen.</li>
+<li><b>Technische Protokolle:</b> Absturzberichte (Firebase Crashlytics: Gerätemodell, Betriebssystemversion, technischer Zustand zum Zeitpunkt des Absturzes, Crashlytics-Installations-ID) und Server-Anfrageprotokolle (IP-Adresse, Zeitpunkt, Art der Anfrage).</li>
+<li><b>Nutzungsstatistiken (Firebase Analytics):</b> Ereignisse im Spiel (z. B. erster Verkauf, Levelaufstieg, Tutorial-Schritt, angesehenes Video), die Bildschirme, die du öffnest, und wie lange du dort bleibst, Anzahl und Dauer der Sitzungen, Geräte- und Betriebssystemtyp, App-Version und ungefähres Land (aus der IP-Adresse abgeleitet; kein genauer Standort). Ereignisse werden mit deiner Spielkonto-ID verknüpft; Name, E-Mail-Adresse und Firmenname werden nicht übermittelt. Die Werbe-ID wird zu diesem Zweck nicht erhoben.</li>
+<li><b>Benachrichtigungs-Token</b> von Firebase Cloud Messaging, damit wir Benachrichtigungen senden können (du kannst Benachrichtigungen deaktivieren).</li>
+<li><b>Werbedaten:</b> Videos mit Belohnung werden von Google AdMob und seinem Mediationspartner Unity Ads ausgeliefert, die deine Werbe-ID, IP-Adresse und Geräteinformationen verarbeiten können. Auf dem iPhone wird die Werbe-ID nur verwendet, wenn du es über App Tracking Transparency erlaubst. Unser Server prüft abgeschlossene Videos mit der signierten serverseitigen Verifizierung von AdMob.</li>
+<li><b>Käufe (sobald verfügbar):</b> der Kaufbeleg des Stores und Produktinformationen. Deine Karten- und Zahlungsdaten bleiben bei Apple, Google oder Huawei und erreichen uns nie.</li>
+</ul>
+
+<h2>3. Warum wir sie verarbeiten</h2>
+<ul>
+<li>Um dein Konto zu erstellen, das Spiel zu betreiben, deinen Fortschritt zu speichern und den Spielermarkt zu betreiben (Vertragserfüllung, Art. 6 Abs. 1 lit. b DSGVO).</li>
+<li>Um Cheating, Bots, gefälschte Anfragen und Betrug zu verhindern und die Rückkehr geschlossener Konten zu unterbinden (berechtigtes Interesse an einem fairen und sicheren Spiel, Art. 6 Abs. 1 lit. f DSGVO).</li>
+<li>Um Fehler zu beheben und die Server schnell und verfügbar zu halten (berechtigtes Interesse).</li>
+<li>Um das Spiel zu verbessern, indem wir mit Firebase Analytics verstehen, wo Spieler hängen bleiben, sich langweilen oder aufhören (berechtigtes Interesse).</li>
+<li>Um Support-Anfragen zu beantworten (Vertrag).</li>
+<li>Um Werbung mit Belohnung anzuzeigen (Vertrag); personalisierte Werbung und die Werbe-ID nur mit deiner Einwilligung, die du jederzeit widerrufen kannst (Art. 6 Abs. 1 lit. a DSGVO).</li>
+<li>Um Benachrichtigungen zu senden (deine Einwilligung über die Benachrichtigungsberechtigung des Telefons).</li>
+<li>Um gesetzliche Pflichten zu erfüllen und Streitfälle zu bearbeiten.</li>
+</ul>
+
+<h2>4. Betrugsschutz und Geräte-ID</h2>
+<div class="box">Um Cheating und Betrug zu verhindern, speichern wir einen nicht umkehrbaren Hash der System-ID deines Geräts; die ID selbst speichern wir nie. Der Hash wird nur verwendet, um zu verhindern, dass geschlossene Konten auf demselben Gerät neu erstellt werden, und um verdächtige Aktivitäten zu prüfen. Er wird nie für Werbung, Tracking oder Profilbildung verwendet und nie weitergegeben. Verdächtige Aktivitäten werden von einem Menschen geprüft; Konten, die eindeutig Cheat-Tools oder gefälschte Anfragen verwenden, können geschlossen werden, und der Grund wird dir im Spiel angezeigt. Du kannst per E-Mail Widerspruch einlegen.</div>
+
+<h2>5. An wen wir Daten weitergeben</h2>
+<p>Nur an Dienstleister, die wir für den Betrieb des Spiels nutzen: Google (Firebase, Google Cloud, Firebase Analytics, AdMob, Play Integrity; Nutzungsstatistiken werden nie für Werbung oder Targeting verwendet und nie verkauft; <a href="https://policies.google.com/privacy">Datenschutz</a>), Unity Technologies (Unity Ads; <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Datenschutz</a>) sowie Apple, Google Play und Huawei AppGallery für Vertrieb, Anmeldung und Käufe. Andere Spieler sehen nur deinen Firmennamen, Anzeigenamen, Spielercode, die gewählte Region und deine Marktangebote. Wenn das Gesetz es verlangt, können wir Daten an Behörden herausgeben.</p>
+
+<h2>6. Internationale Übermittlungen</h2>
+<p>Spielserver und Datenbank laufen in Google-Cloud-Rechenzentren in der Europäischen Union (Belgien, europe-west1); Werbe- und Absturzberichtsdienste können auch Server in anderen Ländern nutzen. Übermittlungen stützen sich auf die Standardvertragsklauseln der Anbieter.</p>
+
+<h2>7. Wie lange wir Daten speichern</h2>
+<ul>
+<li>Konto- und Spieldaten: solange dein Konto besteht; sie werden sofort gelöscht, wenn du dein Konto löschst.</li>
+<li>Sicherungen: Datenbanksicherungen und Wiederherstellungsdaten werden höchstens 7 Tage aufbewahrt und dann automatisch entfernt.</li>
+<li>Hash der Geräte-ID und Einträge über Kontoschließungen: bis zu 12 Monate, auch nach der Kontolöschung, zur Sicherheit des Spiels.</li>
+<li>Einträge im Transaktionsprotokoll: bis zu 12 Monate, dann automatisch entfernt.</li>
+<li>Support-Nachrichten: bis zu 12 Monate nach der letzten Nachricht.</li>
+<li>Server-Anfrageprotokolle: bis zu 30 Tage. Absturzberichte: bis zu 90 Tage.</li>
+<li>Nutzungsstatistiken (Firebase Analytics): detaillierte Ereignisdaten bis zu 2 Monate, dann automatisch entfernt. Zusammengefasste, nicht identifizierende Zahlen in Berichten (z. B. tägliche Spielerzahlen) können länger aufbewahrt werden.</li>
+</ul>
+
+<h2>8. Deine Rechte</h2>
+<p>Je nach Wohnort (zum Beispiel nach der DSGVO in der EU oder dem KVKK in der Türkei) hast du das Recht auf Auskunft, Berichtigung, Löschung und Datenübertragbarkeit, das Recht, der Verarbeitung zu widersprechen, und das Recht, eine Einwilligung zu widerrufen. Schreibe mit deinem Spielercode an <a href="mailto:tradeholdgame@gmail.com">tradeholdgame@gmail.com</a>; wir antworten kostenlos innerhalb von 30 Tagen. Du kannst dich außerdem bei deiner zuständigen Datenschutzaufsichtsbehörde beschweren.</p>
+
+<h2>9. Konto löschen</h2>
+<p>Gehe im Spiel zu <b>Einstellungen → Mein Konto löschen</b> oder folge den Schritten auf der <a href="delete-account.html?lang=de">Seite zur Kontolöschung</a>.</p>
+
+<h2>10. Sicherheit</h2>
+<p>Daten werden über verschlüsselte Verbindungen (HTTPS/TLS) übertragen. Alle Spielentscheidungen wie Geld, Bestand und Verkäufe werden auf dem Server getroffen, nicht auf dem Telefon. Nur der Server und autorisierte Admin-Konten haben Zugriff auf die Datenbank; Admin-Aktionen werden protokolliert.</p>
+
+<h2>11. Kinder</h2>
+<p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine Daten von ihnen. Wenn du glaubst, dass ein Kind unter 13 Jahren ein Konto hat, kontaktiere uns, und wir löschen es. In Ländern, in denen für die Einwilligung ein höheres Alter gilt (in Deutschland 16 Jahre), ist für Einwilligungen die Zustimmung der Eltern erforderlich.</p>
+
+<h2>12. Änderungen</h2>
+<p>Wenn wir diese Erklärung aktualisieren, ändern wir das obige Datum und kündigen wichtige Änderungen im Spiel an.</p>
+</main>
 </div>
-<script src="lang.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
