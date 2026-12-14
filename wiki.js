@@ -39,9 +39,9 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <tr><td>Adet fiyatı</td><td>Pahalı</td><td>Ucuz</td></tr><tr><td>Kargo ücreti</td><td>Düşük</td><td>Yüksek</td></tr><tr><td>Varış süresi</td><td>Kısa</td><td>Uzun</td></tr></table></div>
 <p>Mesafe gerçek kilometreye göre ve senin deponun yerine göre hesaplanır. Kimse hem yakından hem ucuza alamaz; kararı sen verirsin.</p>
 <h2>Araçlar</h2>
-<p>Siparişte malı hangi araçla taşıyacağını seçersin. Büyük araç tek seferde çok mal taşır ama dolu gitmesi gerekir.</p>
+<p>Siparişte malı hangi araçla taşıyacağını seçersin. Büyük araç tek seferde çok mal taşır ama dolu gitmesi gerekir. Başta kargo şirketi taşır; Seviye 6'da araç kiralayabilir, Seviye 8'de kendi aracını alabilirsin (bkz. Araçlar ve garajlar).</p>
 <div class="scroll"><table><tr><th>Araç</th><th>Kapasite</th><th>Açılış</th></tr>
-<tr><td>Hafif ticari</td><td>400 adet</td><td>Baştan açık</td></tr><tr><td>Kamyonet</td><td>1.500 adet</td><td>Seviye 5 + araştırma</td></tr><tr><td>Kamyon</td><td>4.000 adet</td><td>Seviye 10 + araştırma</td></tr><tr><td>Tır</td><td>9.000 adet</td><td>Seviye 16 + araştırma</td></tr></table></div>
+<tr><td>Kamyonet</td><td>400 adet</td><td>Baştan açık</td></tr><tr><td>Kamyonet (kasa II)</td><td>800 adet</td><td>Seviye 3 + araştırma</td></tr><tr><td>Kamyonet (kasa III)</td><td>1.500 adet</td><td>Seviye 5 + araştırma</td></tr><tr><td>Kamyon</td><td>4.000 adet</td><td>Seviye 10 + araştırma</td></tr><tr><td>Tır</td><td>9.000 adet</td><td>Seviye 16 + araştırma</td></tr></table></div>
 <div class="tip">Yoldaki bir kargoda kısa bir video izleyerek kalan süreyi yarıya indirebilirsin. VIP'te bu tek dokunuştur.</div>`],
 ["Depo ve dükkanlar",`<h1>Depo ve dükkanlar</h1>
 <h2>Depo</h2>
@@ -89,14 +89,16 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <!--v:levels-->
 <h2>Görevler</h2>
 <p><b>Ana görev</b> hiç bitmez: biri bitince yenisi gelir ve her zaman seni bir sonraki mantıklı adıma yönlendirir. "Git" düğmesi seni ilgili ekrana götürür. Ödülü para ve XP'dir, seviyen arttıkça büyür.</p>
-<p>Yanında her gün yenilenen küçük günlük görevler ve her pazartesi gelen haftalık görevler vardır.</p>
+<p>Yanında her gün yenilenen küçük günlük görevler ve Seviye 4'ten itibaren her pazartesi gelen haftalık görevler vardır. Görev ödülleri bilerek ölçülü tutulur: seni asıl büyüten ticarettir.</p>
+<h2>Sipariş panosu</h2>
+<p>Seviye 5'te sipariş panosu açılır. Otel, okul, butik gibi müşteriler belli bir üründen belli adet ister; malı deponda varsa teslim eder, para ve XP kazanırsın. Yeni sipariş birkaç saatte bir gelir. Pano tek siparişle başlar; Seviye 8, 10, 12 ve 15'te birer sipariş yeri daha açılır.</p>
 <div class="tip">Kilitli sistemlerin sadece adı ve kilidi görünür. İçini o seviyeye gelince keşfedersin.</div>`],
 ["Gelişim ağacı",`<h1>Gelişim ağacı</h1>
 <p>Seviye 5'te gelişim ağacı açılır. Araştırmalar şirketini kalıcı olarak güçlendirir: daha ucuz alım, daha hızlı kargo, daha çok dükkan, daha düşük komisyon gibi.</p>
 <!--v:rules-->
 <h2>Dallar</h2>
 <!--v:branches-->
-<h2>Örnek yol: araç ehliyetleri</h2>
+<h2>Örnek yol: Filo dalı</h2>
 <!--v:vtree-->
 <p>Bazı düğümler kademelidir: aynı araştırmayı birkaç kez yapıp etkisini büyütürsün. "Yakında" yazan düğümler ağaçta görünür ama henüz açılmaz.</p>`],
 ["Başarımlar",`<h1>Başarımlar</h1>
@@ -136,7 +138,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <li>Kurların nereye gideceğini kimse önceden bilemez; hesap sunucuda yapılır.</li></ul>
 <div class="tip">Döviz bekletmek bazen kazandırabilir, ama ticaret her zaman daha kârlıdır.</div>`],
 ["Banka",`<h1>Banka</h1>
-<p>Banka, gelişim yolunda erken açılır. Kredi alabilir ya da paranı faize yatırabilirsin. Faiz oranları her ülkede aynıdır.</p>
+<p>Banka Seviye 6'da açılır. Kredi alabilir ya da paranı faize yatırabilirsin. Faiz oranları her ülkede aynıdır.</p>
 <h2>Kredi</h2>
 <ul><li>Kredi limitin küçük başlar; seviyene ve net varlığına göre büyür. Zamanında kapattığın her kredi limitini biraz artırır.</li>
 <li>Vadeler gerçek gündür (ör. 1, 3, 7 gün) ve faiz baştan bellidir; kısa vade daha ucuzdur.</li>
@@ -151,7 +153,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Borcun tüm varlığından fazlaysa Banka ekranında İflas seçeneği çıkar. İflas edersen şirketin sıfırdan başlar. Bu bir sıfırlama sayılır: yeni oyuncu yardımları tekrar verilmez. Satın aldığın VIP ve elmaslar kalır.</p>
 <div class="tip">Bankaya borcun varken Baştan başla kullanılamaz.</div>`],
 ["Araçlar ve garajlar",`<h1>Araçlar ve garajlar</h1>
-<p>Başta mallarını kargo şirketi taşır. Seviye atladıkça günlük kiralık araç tutabilir, sonra kendi aracını alabilirsin.</p>
+<p>Başta mallarını kargo şirketi taşır. Seviye 6'da günlük kiralık araç tutabilir, Seviye 8'de kendi aracını alabilirsin.</p>
 <ul><li><b>Kargo şirketi:</b> Hep hazırdır; sefer ücreti ve km başı ücret ödersin.</li>
 <li><b>Kiralık araç:</b> Günlük kira ödersin, seferlerde sadece yakıt ödersin.</li>
 <li><b>Kendi aracın:</b> Bir kez satın alırsın, seferlerde yakıt ve bakım ödersin. Satarsan bedelinin bir kısmını geri alırsın.</li></ul>
@@ -160,10 +162,13 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Mal alırken ve depolar arası sevk yaparken kargo şirketi, kiralık aracın ya da kendi aracın arasından seçersin. Araçlar ekranında her aracın km başı ücreti, günlük kirası ve yakıtı açıkça yazar; hangisinin sana uygun olduğunu sen hesaplarsın.</p>
 <p>Araçlar sol menüdeki ayrı Araçlar sekmesindedir ve gelişim ağacının Filo dalından açılır.</p>
 <h2>Araç türleri</h2>
-<ul><li><b>Kara:</b> kamyonet, kamyon ve tır. Kamyonetin kasası gelişim ağacıyla büyür (400 → 800 → 1500).</li>
+<ul><li><b>Kara:</b> kamyonet, kamyon (Seviye 10) ve tır (Seviye 16). Kamyonetin kasası gelişim ağacıyla büyür (400 → 800 → 1.500).</li>
 <li><b>Tren, gemi ve uçak:</b> her birinin küçük, orta ve büyük boyu vardır. Sadece tren hattı, limanı ya da havaalanı olan illerde kullanılır; bu iller haritada küçük simgelerle gösterilir.</li>
 <li><b>Aktarma merkezi:</b> Filo dalında gemiden sonra açılır. Varış ilinde liman ya da havaalanı yoksa malın en yakın limana/havaalanına gider, oradan kara yoluyla devam eder.</li></ul>
-<p>Garajların 3 yerle başlar, geliştirince 5 ve 8 yere çıkar.</p>
+<p>Garajların 3 yerle başlar, geliştirince 5 (Seviye 10) ve 8 yere (Seviye 16) çıkar.</p>
+<div class="scroll"><table><tr><th>Araç</th><th>Küçük</th><th>Orta</th><th>Büyük</th></tr>
+<tr><td>Tren</td><td>Seviye 14</td><td>Seviye 16</td><td>Seviye 18</td></tr><tr><td>Gemi</td><td>Seviye 19</td><td>Seviye 21</td><td>Seviye 23</td></tr><tr><td>Kargo uçağı</td><td>Seviye 25</td><td>Seviye 27</td><td>Seviye 29</td></tr></table></div>
+<p>Her biri ayrıca gelişim ağacının Filo dalında bir araştırma ister. Aktarma merkezi Seviye 20'de açılır.</p>
 <h2>Seçim ekranı</h2>
 <p>Önce küçük düğmelerle kargo şirketi, kiralık araç ya da kendi aracın arasından seçersin; seçince altında km, günlük kira ve yakıt gibi ham bilgiler çıkar. Henüz açmadığın seçenekler soluk ve kilitli görünür.</p>`],
 ["Sıralama",`<h1>Sıralama</h1>
@@ -247,9 +252,9 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <tr><td>Unit price</td><td>Higher</td><td>Lower</td></tr><tr><td>Shipping cost</td><td>Lower</td><td>Higher</td></tr><tr><td>Delivery time</td><td>Short</td><td>Long</td></tr></table></div>
 <p>Distance is calculated in real kilometres from your own warehouse. Nobody can buy both near and cheap; the trade-off is yours.</p>
 <h2>Vehicles</h2>
-<p>You choose the vehicle for each order. Bigger vehicles carry more in one trip but need to travel well loaded.</p>
+<p>You choose the vehicle for each order. Bigger vehicles carry more in one trip but need to travel well loaded. At first a cargo company carries your goods; at Level 6 you can rent vehicles and at Level 8 buy your own (see Vehicles and garages).</p>
 <div class="scroll"><table><tr><th>Vehicle</th><th>Capacity</th><th>Unlock</th></tr>
-<tr><td>Light van</td><td>400 units</td><td>From the start</td></tr><tr><td>Pickup truck</td><td>1,500 units</td><td>Level 5 + research</td></tr><tr><td>Truck</td><td>4,000 units</td><td>Level 10 + research</td></tr><tr><td>Lorry</td><td>9,000 units</td><td>Level 16 + research</td></tr></table></div>
+<tr><td>Pickup</td><td>400 units</td><td>From the start</td></tr><tr><td>Pickup (bed II)</td><td>800 units</td><td>Level 3 + research</td></tr><tr><td>Pickup (bed III)</td><td>1,500 units</td><td>Level 5 + research</td></tr><tr><td>Truck</td><td>4,000 units</td><td>Level 10 + research</td></tr><tr><td>Semi-truck</td><td>9,000 units</td><td>Level 16 + research</td></tr></table></div>
 <div class="tip">Watch a short video on a shipment on the road to halve the remaining time. With VIP it is a single tap.</div>`],
 ["Warehouse and shops",`<h1>Warehouse and shops</h1>
 <h2>Warehouse</h2>
@@ -297,14 +302,16 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <!--v:levels-->
 <h2>Quests</h2>
 <p>The <b>main quest</b> never ends: when one step is done the next one arrives and always points you to a sensible next move. The "Go" button takes you to the right screen. Rewards are money and XP and grow with your level.</p>
-<p>Alongside it there are small daily quests that renew every day and weekly quests that arrive every Monday.</p>
+<p>Alongside it there are small daily quests that renew every day and, from Level 4, weekly quests that arrive every Monday. Quest rewards are kept modest on purpose: trading is what really grows your company.</p>
+<h2>Order board</h2>
+<p>The order board opens at Level 5. Customers such as hotels, schools and boutiques ask for a certain amount of a product; if you have it in your warehouse you deliver it and earn money and XP. A new order arrives every few hours. The board starts with one order slot; one more opens at Levels 8, 10, 12 and 15.</p>
 <div class="tip">Locked systems show only their name and a lock. You discover what's inside when you reach that level.</div>`],
 ["Tech tree",`<h1>Tech tree</h1>
 <p>The tech tree opens at level 5. Research makes your company permanently stronger: cheaper buying, faster shipping, more shops, lower commission and more.</p>
 <!--v:rules-->
 <h2>Branches</h2>
 <!--v:branches-->
-<h2>Example path: vehicle licences</h2>
+<h2>Example path: the Fleet branch</h2>
 <!--v:vtree-->
 <p>Some nodes have ranks: you research the same node several times to grow its effect. Nodes marked "Coming soon" are visible in the tree but can't be researched yet.</p>`],
 ["Achievements",`<h1>Achievements</h1>
@@ -344,7 +351,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <li>No one can know in advance where rates will go; they are calculated on the server.</li></ul>
 <div class="tip">Holding currency can sometimes pay off, but trading is always more profitable.</div>`],
 ["Bank",`<h1>Bank</h1>
-<p>The bank opens early in your progress. You can take a loan or deposit money for interest. Interest rates are the same in every country.</p>
+<p>The bank opens at Level 6. You can take a loan or deposit money for interest. Interest rates are the same in every country.</p>
 <h2>Loans</h2>
 <ul><li>Your credit limit starts small and grows with your level and net worth. Every loan you repay on time raises your limit a little.</li>
 <li>Terms are real days (e.g. 1, 3, 7 days) and the interest is known up front; shorter terms are cheaper.</li>
@@ -359,7 +366,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>If your debt is larger than everything you own, a Bankruptcy option appears on the Bank screen. Going bankrupt restarts your company from scratch. It counts as a reset: new-player help is not given again. VIP and diamonds you bought stay.</p>
 <div class="tip">You cannot use Start over while you owe the bank.</div>`],
 ["Vehicles and garages",`<h1>Vehicles and garages</h1>
-<p>At first a cargo company carries your goods. As you level up you can rent a vehicle by the day, and later buy your own.</p>
+<p>At first a cargo company carries your goods. At Level 6 you can rent a vehicle by the day, and at Level 8 buy your own.</p>
 <ul><li><b>Cargo company:</b> always available; you pay a trip fee and a per-km fee.</li>
 <li><b>Rented vehicle:</b> you pay a daily rent and only fuel on trips.</li>
 <li><b>Own vehicle:</b> you buy it once and pay fuel and maintenance on trips. If you sell it, you get part of the price back.</li></ul>
@@ -368,10 +375,13 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>When buying goods and when shipping between warehouses, you choose the cargo company, your rented vehicle or your own vehicle. The Vehicles screen clearly shows each vehicle's per-km fee, daily rent and fuel; you work out which one suits you.</p>
 <p>Vehicles have their own Vehicles tab in the left menu and are unlocked in the Fleet branch of the development tree.</p>
 <h2>Vehicle types</h2>
-<ul><li><b>Road:</b> van, truck and semi-truck. The van's cargo space grows with the development tree (400 → 800 → 1500).</li>
+<ul><li><b>Road:</b> pickup, truck (Level 10) and semi-truck (Level 16). The pickup's cargo bed grows with the development tree (400 → 800 → 1,500).</li>
 <li><b>Train, ship and plane:</b> each comes in small, medium and large. They can only be used in provinces with a rail line, port or airport; these provinces are marked on the map with small icons.</li>
 <li><b>Transfer hub:</b> unlocked in the Fleet branch after ships. If the destination has no port or airport, your goods go to the nearest one and continue by road.</li></ul>
-<p>Garages start with 3 spaces and can be upgraded to 5 and 8.</p>
+<p>Garages start with 3 spaces and can be upgraded to 5 (Level 10) and 8 (Level 16).</p>
+<div class="scroll"><table><tr><th>Vehicle</th><th>Small</th><th>Medium</th><th>Large</th></tr>
+<tr><td>Train</td><td>Level 14</td><td>Level 16</td><td>Level 18</td></tr><tr><td>Ship</td><td>Level 19</td><td>Level 21</td><td>Level 23</td></tr><tr><td>Cargo plane</td><td>Level 25</td><td>Level 27</td><td>Level 29</td></tr></table></div>
+<p>Each also needs a research in the Fleet branch of the development tree. The transfer hub opens at Level 20.</p>
 <h2>Choosing transport</h2>
 <p>First you pick carrier, rented vehicle or your own vehicle with small buttons; then the raw details appear below, such as km, daily rent and fuel. Options you haven't unlocked yet look faded and locked.</p>`],
 ["Leaderboards",`<h1>Leaderboards</h1>
@@ -423,7 +433,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Tradehold nədir?",`<div class="hero"><div><h1>Ucuz al, qazancla sat, holdinq qur.</h1><p>Tradehold Türkiyə, Almaniya, Birləşmiş Krallıq və Azərbaycan xəritələrində keçən çoxoyunçulu ticarət oyunudur. Ölkənin hər yerindən mal alırsan, anbarını və mağazalarını qurursan, real oyunçularla eyni canlı bazarda satırsan.</p><p>Qiymətlər telefonunda deyil, serverdə hamı üçün birlikdə müəyyən olunur. Sənin qərarların bazara, bazar da qazancına təsir edir.</p></div><img src="logo.png" alt="Tradehold loqosu"></div>
 <h2>Oyunun mahiyyəti</h2>
 <div class="cards">
-<a href="#tedarik"><b>Al</b><span>Hər məhsul hər ildə istehsal olunur. Yaxın baha, amma sürətli; uzaq ucuz, amma yavaşdır.</span></a>
+<a href="#tedarik"><b>Al</b><span>Hər məhsul hər bölgədə istehsal olunur. Yaxın baha, amma sürətli; uzaq ucuz, amma yavaşdır.</span></a>
 <a href="#depo-dukkan"><b>Daşı</b><span>Mal yüklə anbarına gəlir, oradan mağazalarına gedir.</span></a>
 <a href="#satis"><b>Sat</b><span>Onlayn və ya öz mağazalarında qiyməti sən qoyursan.</span></a>
 <a href="#piyasa"><b>Bazarı oxu</b><span>Oyunçular və gündəlik xəbərlər qiymətləri hər gün dəyişir.</span></a>
@@ -434,7 +444,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Başlanğıc",`<h1>Başlanğıc</h1>
 <p>Oyunu ilk açanda qısa xoş gəldin bələdçisi oyunun məntiqini beş addımda izah edir. Sonra iki seçim edirsən:</p>
 <ol><li><b>Kateqoriyanı seç.</b> Öz kateqoriyanda daha ucuz alırsan və gələcəkdə orada istehsal edirsən. Seçim ekranında hər kateqoriyada neçə tacir olduğu görünür.</li>
-<li><b>Mərkəzini qur.</b> Şirkət mərkəzini və ilk anbarı bir il və rayonda açırsan. Yerin mal alarkən yük məsafəsini və mağazalarının harada satacağını müəyyən edir.</li></ol>
+<li><b>Mərkəzini qur.</b> Şirkət mərkəzini və ilk anbarı bir bölgə və rayonda açırsan. Yerin mal alarkən yük məsafəsini və mağazalarının harada satacağını müəyyən edir.</li></ol>
 <p>Sonra oyun səni addım-addım ilk alışına və ilk satışına aparır: Təchizat bölməsində məhsul seçirsən, təchizatçını və sayı müəyyən edirsən, mal anbarına gəlir, Satış bölməsində qiyməti seçib satışa qoyursan.</p>
 <h2>Hesab</h2>
 <p>Qonaq kimi dərhal başlaya bilərsən. İrəliləyişin itməsin deyə hesabını Google ilə bağlamağın tövsiyə olunur. Oyunçu bazarında ticarət üçün bağlı hesab lazımdır.</p>
@@ -455,9 +465,9 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <tr><td>Vahid qiyməti</td><td>Baha</td><td>Ucuz</td></tr><tr><td>Yük haqqı</td><td>Aşağı</td><td>Yüksək</td></tr><tr><td>Çatma müddəti</td><td>Qısa</td><td>Uzun</td></tr></table></div>
 <p>Məsafə real kilometrlə və sənin anbarının yerinə görə hesablanır. Heç kim həm yaxından, həm də ucuz ala bilməz; qərar sənindir.</p>
 <h2>Nəqliyyat</h2>
-<p>Sifarişdə malı hansı maşınla daşıyacağını seçirsən. Böyük maşın bir dəfəyə çox mal daşıyır, amma dolu getməlidir.</p>
+<p>Sifarişdə malı hansı maşınla daşıyacağını seçirsən. Böyük maşın bir dəfəyə çox mal daşıyır, amma dolu getməlidir. Əvvəlcə malını kargo şirkəti daşıyır; Səviyyə 6-da maşın icarəyə götürə, Səviyyə 8-də öz maşınını ala bilərsən (bax: Nəqliyyat və qarajlar).</p>
 <div class="scroll"><table><tr><th>Maşın</th><th>Tutum</th><th>Açılma</th></tr>
-<tr><td>Yüngül furqon</td><td>400 ədəd</td><td>Əvvəldən açıq</td></tr><tr><td>Pikap</td><td>1.500 ədəd</td><td>Səviyyə 5 + araşdırma</td></tr><tr><td>Yük maşını</td><td>4.000 ədəd</td><td>Səviyyə 10 + araşdırma</td></tr><tr><td>Tır</td><td>9.000 ədəd</td><td>Səviyyə 16 + araşdırma</td></tr></table></div>
+<tr><td>Pikap</td><td>400 ədəd</td><td>Əvvəldən açıq</td></tr><tr><td>Pikap (kuza II)</td><td>800 ədəd</td><td>Səviyyə 3 + tədqiqat</td></tr><tr><td>Pikap (kuza III)</td><td>1.500 ədəd</td><td>Səviyyə 5 + tədqiqat</td></tr><tr><td>Yük maşını</td><td>4.000 ədəd</td><td>Səviyyə 10 + tədqiqat</td></tr><tr><td>Tır</td><td>9.000 ədəd</td><td>Səviyyə 16 + tədqiqat</td></tr></table></div>
 <div class="tip">Yolda olan yükdə qısa video izləyərək qalan müddəti yarıya endirə bilərsən. VIP-də bu bir toxunuşdur.</div>`],
 ["Anbar və mağazalar",`<h1>Anbar və mağazalar</h1>
 <h2>Anbar</h2>
@@ -470,7 +480,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Satış",`<h1>Satış</h1>
 <p>Satış ekranında hər kart bir satış yeridir: elektron ticarət və ya mağazaların. Əlinə keçəcək pul və təxmini müddət əvvəlcədən göstərilir.</p>
 <h2>Elektron ticarət</h2>
-<p>Onlayn alıcıları oyun idarə edir və olduğun il fərq etmir. Hər satışdan komissiya tutulur.</p>
+<p>Onlayn alıcıları oyun idarə edir və olduğun bölgə fərq etmir. Hər satışdan komissiya tutulur.</p>
 <h2>Qiymət və sürət</h2>
 <ul><li>Bazar qiymətinə yaxın: tarazlı satış.</li><li>Baha qiymət: qazanc çox, satış yavaş.</li><li>Ucuz qiymət: sürətli satış, amma zərər edə bilərsən.</li></ul>
 <p>Alıcılar malı hissə-hissə alır, pul avtomatik kassana keçir. Elanın qiyməti sabit qalır, bazar isə dəyişir: bazar qalxsa elanın ucuz qalır və sürətlənir, düşsə yavaşlayır. "Bazara uyğunlaşdır" ilə qiyməti bugünkü bazara görə yenidən qura bilərsən.</p>
@@ -483,7 +493,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Tradehold-da qiymətlər serverdə, bütün oyunçular üçün ortaq müəyyən olunur.</p>
 <ul><li>Oyunçular bir məhsulu çox satsa qiyməti düşür, çox alsa qalxır.</li><li>Hər məhsul öz yolu ilə gedir: köynək düşərkən çətir qalxa bilər.</li><li>Oyunçu az olanda da bazar boş qalmasın deyə qiymətlər yüngülcə dalğalanır.</li></ul>
 <h2>Gündəlik xəbərlər</h2>
-<p>Hər gün yeni hadisələr olur: bir ildə qıtlıq, bir məhsulda tələb partlayışı kimi. Xəbərlər ekranında bugünkü hadisələri və bazar hesabatını görürsən. Xəbəri ilk oxuyan fürsəti ilk tutur.</p>
+<p>Hər gün yeni hadisələr olur: bir bölgədə qıtlıq, bir məhsulda tələb partlayışı kimi. Xəbərlər ekranında bugünkü hadisələri və bazar hesabatını görürsən. Xəbəri ilk oxuyan fürsəti ilk tutur.</p>
 <h2>Tələb sürüşməsi</h2>
 <p>Bir məhsulun qiyməti çox düşərsə, müştərilərinin bir hissəsi eyni kateqoriyada daha az satılan məhsullara keçir. Ona görə hamının qaçdığı məhsul bəzən fürsət olur. Bu təsir kiçikdir və tavanlıdır.</p>
 <p>Gəlir-xərc hesabatında şirkətinin haradan qazanıb haraya xərclədiyini görə bilərsən.</p>`],
@@ -505,14 +515,16 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <!--v:levels-->
 <h2>Tapşırıqlar</h2>
 <p><b>Əsas tapşırıq</b> heç bitmir: biri bitəndə yenisi gəlir və səni həmişə növbəti məntiqli addıma yönləndirir. "Get" düyməsi səni lazımi ekrana aparır. Mükafatı pul və XP-dir, səviyyən artdıqca böyüyür.</p>
-<p>Yanında hər gün yenilənən kiçik gündəlik tapşırıqlar və hər bazar ertəsi gələn həftəlik tapşırıqlar var.</p>
+<p>Yanında hər gün yenilənən kiçik gündəlik tapşırıqlar və Səviyyə 4-dən etibarən hər bazar ertəsi gələn həftəlik tapşırıqlar var. Tapşırıq mükafatları bilərəkdən ölçülü saxlanılır: səni əsl böyüdən ticarətdir.</p>
+<h2>Sifariş lövhəsi</h2>
+<p>Səviyyə 5-də sifariş lövhəsi açılır. Otel, məktəb, butik kimi müştərilər müəyyən məhsuldan müəyyən say istəyir; mal anbarında varsa təhvil verirsən, pul və XP qazanırsan. Yeni sifariş bir neçə saatdan bir gəlir. Lövhə bir sifarişlə başlayır; Səviyyə 8, 10, 12 və 15-də bir sifariş yeri də açılır.</p>
 <div class="tip">Kilidli sistemlərin yalnız adı və kilidi görünür. İçini o səviyyəyə çatanda kəşf edirsən.</div>`],
 ["İnkişaf ağacı",`<h1>İnkişaf ağacı</h1>
 <p>Səviyyə 5-də inkişaf ağacı açılır. Tədqiqatlar şirkətini daimi olaraq gücləndirir: daha ucuz alış, daha sürətli daşıma, daha çox mağaza, daha aşağı komissiya və s.</p>
 <!--v:rules-->
 <h2>Budaqlar</h2>
 <!--v:branches-->
-<h2>Nümunə yol: maşın vəsiqələri</h2>
+<h2>Nümunə yol: Nəqliyyat parkı qolu</h2>
 <!--v:vtree-->
 <p>Bəzi düyünlər mərhələlidir: eyni tədqiqatı bir neçə dəfə edib təsirini artırırsan. "Tezliklə" yazılan düyünlər ağacda görünür, amma hələ açılmır.</p>`],
 ["Nailiyyətlər",`<h1>Nailiyyətlər</h1>
@@ -552,7 +564,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <li>Məzənnələrin hara gedəcəyini heç kim əvvəlcədən bilə bilməz; hesablama serverdə aparılır.</li></ul>
 <div class="tip">Valyuta saxlamaq bəzən qazandıra bilər, amma ticarət həmişə daha gəlirlidir.</div>`],
 ["Bank",`<h1>Bank</h1>
-<p>Bank inkişaf yolunda erkən açılır. Kredit götürə və ya pulunu faizə qoya bilərsən. Faiz dərəcələri hər ölkədə eynidir.</p>
+<p>Bank Səviyyə 6-da açılır. Kredit götürə və ya pulunu faizə qoya bilərsən. Faiz dərəcələri hər ölkədə eynidir.</p>
 <h2>Kredit</h2>
 <ul><li>Kredit limitin kiçik başlayır; səviyyənə və xalis aktivlərinə görə böyüyür. Vaxtında bağladığın hər kredit limitini bir az artırır.</li>
 <li>Müddətlər real gündür (məs. 1, 3, 7 gün) və faiz əvvəlcədən bəllidir; qısa müddət daha ucuzdur.</li>
@@ -567,7 +579,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Borcun bütün varlığından çoxdursa, Bank ekranında İflas seçimi çıxır. İflas etsən şirkətin sıfırdan başlayır. Bu sıfırlama sayılır: yeni oyunçu yardımları yenidən verilmir. Aldığın VIP və almazlar qalır.</p>
 <div class="tip">Banka borcun olanda Yenidən başla istifadə edilə bilməz.</div>`],
 ["Nəqliyyat və qarajlar",`<h1>Nəqliyyat və qarajlar</h1>
-<p>Əvvəlcə mallarını kargo şirkəti daşıyır. Səviyyə qalxdıqca günlük icarə avtomobili götürə, sonra öz nəqliyyatını ala bilərsən.</p>
+<p>Əvvəlcə mallarını kargo şirkəti daşıyır. Səviyyə 6-da günlük icarə maşını götürə, Səviyyə 8-də öz nəqliyyatını ala bilərsən.</p>
 <ul><li><b>Kargo şirkəti:</b> həmişə hazırdır; reys haqqı və km başına haqq ödəyirsən.</li>
 <li><b>İcarə nəqliyyatı:</b> günlük icarə ödəyirsən, reyslərdə yalnız yanacaq ödəyirsən.</li>
 <li><b>Öz nəqliyyatın:</b> bir dəfə alırsan, reyslərdə yanacaq və texniki xidmət ödəyirsən. Satsan, qiymətinin bir hissəsini geri alırsan.</li></ul>
@@ -576,10 +588,13 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Mal alanda və anbarlar arası göndəriş edəndə kargo şirkəti, icarə nəqliyyatın və ya öz nəqliyyatın arasından seçirsən. Nəqliyyat ekranında hər nəqliyyatın km başına haqqı, günlük icarəsi və yanacağı açıq yazılıb; hansının sənə uyğun olduğunu özün hesablayırsan.</p>
 <p>Nəqliyyat sol menyudakı ayrıca Nəqliyyat bölməsindədir və inkişaf ağacının Donanma qolundan açılır.</p>
 <h2>Nəqliyyat növləri</h2>
-<ul><li><b>Quru:</b> furqon, yük maşını və tır. Furqonun yük yeri inkişaf ağacı ilə böyüyür (400 → 800 → 1500).</li>
-<li><b>Qatar, gəmi və təyyarə:</b> hər birinin kiçik, orta və böyük ölçüsü var. Yalnız dəmir yolu, liman və ya hava limanı olan illərdə istifadə olunur; bu illər xəritədə kiçik işarələrlə göstərilir.</li>
-<li><b>Aktarma mərkəzi:</b> Donanma qolunda gəmidən sonra açılır. Çatdırılma ilində liman və ya hava limanı yoxdursa, malın ən yaxın limana/hava limanına gedir, oradan quru yolla davam edir.</li></ul>
-<p>Qarajlar 3 yerlə başlayır, inkişaf etdirəndə 5 və 8 yerə çıxır.</p>
+<ul><li><b>Quru:</b> pikap, yük maşını (Səviyyə 10) və tır (Səviyyə 16). Pikapın kuzası inkişaf ağacı ilə böyüyür (400 → 800 → 1.500).</li>
+<li><b>Qatar, gəmi və təyyarə:</b> hər birinin kiçik, orta və böyük ölçüsü var. Yalnız dəmir yolu, liman və ya hava limanı olan bölgələrdə istifadə olunur; bu bölgələr xəritədə kiçik işarələrlə göstərilir.</li>
+<li><b>Aktarma mərkəzi:</b> Nəqliyyat parkı qolunda gəmidən sonra açılır. Çatdırılma bölgəsində liman və ya hava limanı yoxdursa, malın ən yaxın limana/hava limanına gedir, oradan quru yolla davam edir.</li></ul>
+<p>Qarajlar 3 yerlə başlayır, inkişaf etdirəndə 5 (Səviyyə 10) və 8 yerə (Səviyyə 16) çıxır.</p>
+<div class="scroll"><table><tr><th>Nəqliyyat</th><th>Kiçik</th><th>Orta</th><th>Böyük</th></tr>
+<tr><td>Qatar</td><td>Səviyyə 14</td><td>Səviyyə 16</td><td>Səviyyə 18</td></tr><tr><td>Gəmi</td><td>Səviyyə 19</td><td>Səviyyə 21</td><td>Səviyyə 23</td></tr><tr><td>Yük təyyarəsi</td><td>Səviyyə 25</td><td>Səviyyə 27</td><td>Səviyyə 29</td></tr></table></div>
+<p>Hər biri inkişaf ağacının Nəqliyyat parkı qolunda bir tədqiqat da istəyir. Aktarma mərkəzi Səviyyə 20-də açılır.</p>
 <h2>Seçim ekranı</h2>
 <p>Əvvəlcə kiçik düymələrlə kargo şirkəti, icarə maşını və ya öz nəqliyyatın arasında seçirsən; seçəndə altında km, günlük icarə və yanacaq kimi xam məlumatlar çıxır. Hələ açmadığın seçimlər solğun və kilidli görünür.</p>`],
 ["Reytinq",`<h1>Reytinq</h1>
@@ -663,15 +678,15 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <tr><td>Stückpreis</td><td>Höher</td><td>Niedriger</td></tr><tr><td>Transportkosten</td><td>Niedriger</td><td>Höher</td></tr><tr><td>Lieferzeit</td><td>Kurz</td><td>Lang</td></tr></table></div>
 <p>Die Entfernung wird in echten Kilometern ab deinem eigenen Lager berechnet. Niemand kann zugleich nah und günstig kaufen; die Abwägung liegt bei dir.</p>
 <h2>Fahrzeuge</h2>
-<p>Für jede Bestellung wählst du das Fahrzeug. Größere Fahrzeuge transportieren mehr auf einmal, müssen aber gut beladen fahren.</p>
+<p>Für jede Bestellung wählst du das Fahrzeug. Größere Fahrzeuge transportieren mehr auf einmal, müssen aber gut beladen fahren. Anfangs transportiert eine Spedition deine Ware; ab Level 6 kannst du Fahrzeuge mieten, ab Level 8 eigene kaufen (siehe Fahrzeuge und Garagen).</p>
 <div class="scroll"><table><tr><th>Fahrzeug</th><th>Kapazität</th><th>Freischaltung</th></tr>
-<tr><td>Kleintransporter</td><td>400 Stück</td><td>Von Anfang an</td></tr><tr><td>Pick-up</td><td>1.500 Stück</td><td>Stufe 5 + Forschung</td></tr><tr><td>Lkw</td><td>4.000 Stück</td><td>Stufe 10 + Forschung</td></tr><tr><td>Sattelzug</td><td>9.000 Stück</td><td>Stufe 16 + Forschung</td></tr></table></div>
+<tr><td>Pick-up</td><td>400 Stück</td><td>Von Anfang an</td></tr><tr><td>Pick-up (Ladefläche II)</td><td>800 Stück</td><td>Level 3 + Forschung</td></tr><tr><td>Pick-up (Ladefläche III)</td><td>1.500 Stück</td><td>Level 5 + Forschung</td></tr><tr><td>Lkw</td><td>4.000 Stück</td><td>Level 10 + Forschung</td></tr><tr><td>Sattelzug</td><td>9.000 Stück</td><td>Level 16 + Forschung</td></tr></table></div>
 <div class="tip">Mit einem kurzen Video halbierst du die Restzeit einer Lieferung unterwegs. Mit VIP genügt ein Tippen.</div>`],
 ["Lager und Läden",`<h1>Lager und Läden</h1>
 <h2>Lager</h2>
 <p>Dein Lager liegt auf Provinzebene. Alles, was du kaufst, kommt zuerst dort an. Der Platz ist begrenzt: Ist es voll, kannst du erst wieder kaufen, wenn du verkaufst. Das Spiel warnt dich vorher.</p>
 <h2>Läden</h2>
-<p>Ab Stufe 4 kannst du Läden in Bezirken eröffnen. Ein Laden wird einmal gekauft, Miete gibt es nicht. Ladenverkäufe kosten keine Provision, aber ein Laden zahlt stündlich Rechnungen; ein leerer Laden macht Verlust. Halte die Regale voll.</p>
+<p>Ab Level 4 kannst du Läden in Bezirken eröffnen. Ein Laden wird einmal gekauft, Miete gibt es nicht. Ladenverkäufe kosten keine Provision, aber ein Laden zahlt stündlich Rechnungen; ein leerer Laden macht Verlust. Halte die Regale voll.</p>
 <ul><li>Mit Autozahlung werden Rechnungen aus dem Tresor bezahlt. Schaltest du sie aus, wachsen Schulden; übersteigen sie die Kosten von zwei Tagen, stoppt der Verkauf des Ladens.</li>
 <li>Der Ladenverkauf hängt von der Einwohnerzahl des Bezirks ab: Größere Bezirke verkaufen mehr. Läden im selben Bezirk teilen sich die Nachfrage.</li>
 <li>Waren gehen vom Lager in die Läden. Ein Laden in einem fernen Bezirk bedeutet höhere Transportkosten und längere Wege.</li></ul>`],
@@ -713,14 +728,16 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <!--v:levels-->
 <h2>Aufgaben</h2>
 <p>Die <b>Hauptaufgabe</b> endet nie: Ist ein Schritt erledigt, kommt der nächste und zeigt dir immer einen sinnvollen nächsten Zug. Der Button „Los“ bringt dich zum passenden Bildschirm. Belohnung sind Geld und XP, beides wächst mit deinem Level.</p>
-<p>Dazu gibt es kleine Tagesaufgaben, die sich täglich erneuern, und Wochenaufgaben, die jeden Montag kommen.</p>
+<p>Dazu gibt es kleine Tagesaufgaben, die sich täglich erneuern, und ab Level 4 Wochenaufgaben, die jeden Montag kommen. Die Belohnungen sind bewusst maßvoll: Wachsen lässt dich vor allem der Handel.</p>
+<h2>Auftragsbrett</h2>
+<p>Ab Level 5 öffnet sich das Auftragsbrett. Kunden wie Hotels, Schulen und Boutiquen wollen eine bestimmte Menge eines Produkts; hast du es im Lager, lieferst du und bekommst Geld und XP. Alle paar Stunden kommt ein neuer Auftrag. Das Brett startet mit einem Auftragsplatz; auf Level 8, 10, 12 und 15 kommt je einer dazu.</p>
 <div class="tip">Gesperrte Systeme zeigen nur ihren Namen und ein Schloss. Was drin ist, entdeckst du, wenn du das Level erreichst.</div>`],
 ["Technologiebaum",`<h1>Technologiebaum</h1>
 <p>Ab Level 5 öffnet sich der Technologiebaum. Forschung macht deine Firma dauerhaft stärker: günstigerer Einkauf, schnellere Lieferungen, mehr Läden, niedrigere Provision und mehr.</p>
 <!--v:rules-->
 <h2>Zweige</h2>
 <!--v:branches-->
-<h2>Beispielpfad: Fahrzeuglizenzen</h2>
+<h2>Beispielpfad: Zweig Flotte</h2>
 <!--v:vtree-->
 <p>Manche Knoten haben Stufen: Du erforschst denselben Knoten mehrmals und verstärkst seine Wirkung. Mit „Bald“ markierte Knoten sind im Baum sichtbar, aber noch nicht erforschbar.</p>`],
 ["Erfolge",`<h1>Erfolge</h1>
@@ -760,7 +777,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <li>Niemand kann vorher wissen, wohin die Kurse gehen; berechnet wird auf dem Server.</li></ul>
 <div class="tip">Devisen zu halten kann sich manchmal lohnen, aber Handel ist immer profitabler.</div>`],
 ["Bank",`<h1>Bank</h1>
-<p>Die Bank öffnet früh im Spielverlauf. Du kannst einen Kredit aufnehmen oder Geld verzinst anlegen. Die Zinssätze sind in jedem Land gleich.</p>
+<p>Die Bank öffnet ab Level 6. Du kannst einen Kredit aufnehmen oder Geld verzinst anlegen. Die Zinssätze sind in jedem Land gleich.</p>
 <h2>Kredit</h2>
 <ul><li>Dein Kreditrahmen beginnt klein und wächst mit Level und Nettovermögen. Jeder pünktlich zurückgezahlte Kredit erhöht ihn ein wenig.</li>
 <li>Laufzeiten sind echte Tage (z. B. 1, 3, 7 Tage), die Zinsen stehen vorher fest; kürzere Laufzeiten sind günstiger.</li>
@@ -775,7 +792,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Sind deine Schulden größer als dein gesamtes Vermögen, erscheint im Bank-Bildschirm die Option Insolvenz. Damit startet deine Firma von vorn. Das zählt als Neustart: Hilfen für neue Spieler gibt es nicht noch einmal. Gekauftes VIP und Diamanten bleiben.</p>
 <div class="tip">Solange du Bankschulden hast, kannst du Neu anfangen nicht nutzen.</div>`],
 ["Fahrzeuge und Garagen",`<h1>Fahrzeuge und Garagen</h1>
-<p>Anfangs transportiert eine Spedition deine Waren. Mit steigendem Level kannst du Fahrzeuge tageweise mieten und später eigene kaufen.</p>
+<p>Anfangs transportiert eine Spedition deine Waren. Ab Level 6 kannst du Fahrzeuge tageweise mieten, ab Level 8 eigene kaufen.</p>
 <ul><li><b>Spedition:</b> immer verfügbar; du zahlst eine Fahrtgebühr und eine Gebühr pro km.</li>
 <li><b>Mietfahrzeug:</b> Du zahlst Tagesmiete und auf Fahrten nur Treibstoff.</li>
 <li><b>Eigenes Fahrzeug:</b> einmal gekauft, auf Fahrten zahlst du Treibstoff und Wartung. Beim Verkauf bekommst du einen Teil des Preises zurück.</li></ul>
@@ -784,10 +801,13 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Beim Einkauf und beim Versand zwischen Lagern wählst du Spedition, Mietfahrzeug oder eigenes Fahrzeug. Der Fahrzeug-Bildschirm zeigt für jedes Fahrzeug Gebühr pro km, Tagesmiete und Treibstoff; was sich für dich lohnt, rechnest du selbst.</p>
 <p>Fahrzeuge haben einen eigenen Tab „Fahrzeuge“ im linken Menü und werden im Zweig Flotte des Entwicklungsbaums freigeschaltet.</p>
 <h2>Fahrzeugarten</h2>
-<ul><li><b>Straße:</b> Transporter, Lkw und Sattelzug. Der Laderaum des Transporters wächst mit dem Entwicklungsbaum (400 → 800 → 1500).</li>
+<ul><li><b>Straße:</b> Pick-up, Lkw (Level 10) und Sattelzug (Level 16). Die Ladefläche des Pick-ups wächst mit dem Entwicklungsbaum (400 → 800 → 1.500).</li>
 <li><b>Zug, Schiff und Flugzeug:</b> jeweils klein, mittel und groß. Nur in Provinzen mit Bahnstrecke, Hafen oder Flughafen nutzbar; diese Provinzen sind auf der Karte mit kleinen Symbolen markiert.</li>
 <li><b>Umschlagzentrum:</b> im Zweig Flotte nach den Schiffen. Hat das Ziel keinen Hafen oder Flughafen, geht die Ware zum nächsten und fährt per Straße weiter.</li></ul>
-<p>Garagen starten mit 3 Plätzen und lassen sich auf 5 und 8 ausbauen.</p>
+<p>Garagen starten mit 3 Plätzen und lassen sich auf 5 (Level 10) und 8 (Level 16) ausbauen.</p>
+<div class="scroll"><table><tr><th>Fahrzeug</th><th>Klein</th><th>Mittel</th><th>Groß</th></tr>
+<tr><td>Zug</td><td>Level 14</td><td>Level 16</td><td>Level 18</td></tr><tr><td>Schiff</td><td>Level 19</td><td>Level 21</td><td>Level 23</td></tr><tr><td>Frachtflugzeug</td><td>Level 25</td><td>Level 27</td><td>Level 29</td></tr></table></div>
+<p>Jedes braucht außerdem eine Forschung im Zweig Flotte des Entwicklungsbaums. Das Umschlagzentrum öffnet ab Level 20.</p>
 <h2>Transport wählen</h2>
 <p>Zuerst wählst du mit kleinen Buttons Spedition, Mietfahrzeug oder eigenes Fahrzeug; danach erscheinen darunter die reinen Angaben wie km, Tagesmiete und Kraftstoff. Noch nicht freigeschaltete Optionen sind blass und gesperrt.</p>`],
 ["Ranglisten",`<h1>Ranglisten</h1>
