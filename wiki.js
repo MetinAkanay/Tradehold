@@ -32,7 +32,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <div class="scroll"><table><tr><th>Kategori</th><th>Kategori</th></tr>
 <tr><td>Tekstil</td><td>Elektronik</td></tr><tr><td>Kozmetik</td><td>Mobilya</td></tr><tr><td>Oyuncak</td><td>Ayakkabı ve Çanta</td></tr><tr><td>Spor ve Outdoor</td><td>Ev ve Mutfak</td></tr><tr><td>Kırtasiye ve Kitap</td><td>Evcil Hayvan</td></tr><tr><td>Anne ve Bebek</td><td>Takı ve Aksesuar</td></tr></table></div>
 <h2>Rekabet</h2>
-<p>Kalabalık kategoride aynı ürünü satan çok kişi olur, fiyatlar baskılanır. Az tüccarlı kategoride pazar daha rahattır. Kendi kategorinin dışındaki ürünleri de alıp satabilirsin, sadece biraz daha pahalıya alırsın.</p>`],
+<p>Kalabalık kategoride aynı ürünü satan çok kişi olur, fiyatlar baskılanır. Az tüccarlı kategoride pazar daha rahattır. Kendi kategorinin dışındaki ürünleri de alıp satabilirsin, sadece biraz daha pahalıya alırsın.</p>
+<div class="tip">Bir ürünü çok kişi satıyorsa ürünün yanında kırmızı <b>Piyasa doydu</b> etiketi çıkar. Alırken kapıdaki maliyetin piyasa fiyatını geçiyorsa al ekranında kırmızı bir uyarı satırı görürsün. O ürünle zararına satarsın, kârı yüksek başka bir ürüne bak.</div>`],
 ["Tedarik ve kargo",`<h1>Tedarik ve kargo</h1>
 <p>Her ürün ülkenin dört bir yanında üretilir. Hangi tedarikçiden alacağını sen seçersin, varsayılan bir seçim yoktur.</p>
 <div class="scroll"><table><tr><th></th><th>Yakından almak</th><th>Uzaktan almak</th></tr>
@@ -140,7 +141,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Banka",`<h1>Banka</h1>
 <p>Banka Seviye 6'da açılır. Kredi alabilir ya da paranı faize yatırabilirsin. Faiz oranları her ülkede aynıdır.</p>
 <h2>Kredi</h2>
-<ul><li>Kredi limitin küçük başlar; seviyene ve net varlığına göre büyür. Zamanında kapattığın her kredi limitini biraz artırır.</li>
+<ul><li>Kredi limitin küçük başlar; seviyene ve net varlığına göre büyür. İlk kredide limitin yarısı açıktır (güven %50). Zamanında kapattığın her kredi güveni 15 puan artırır, en çok %150'ye kadar. Ödemezsen limit yarıya iner.</li>
 <li>Vadeler gerçek gündür (ör. 1, 3, 7 gün) ve faiz baştan bellidir; kısa vade daha ucuzdur.</li>
 <li><b>Otomatik ödeme:</b> Vade dolunca borç kasandan kendiliğinden ödenir, sana bildirim gelir.</li>
 <li><b>Ödenemezse:</b> Kalan borca %10 gecikme cezası eklenir ve 24 saat ek süre tanınır; bildirim gelir.</li>
@@ -186,7 +187,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["VIP, video ve elmas",`<h1>VIP, video ve elmas</h1>
 <p>Tradehold'da oyun parası satılmaz. Kazanmak her zaman senin kararlarına bağlıdır; para harcamak sadece bekleme süresini kısaltır.</p>
 <h2>Videolar (isteğe bağlı)</h2>
-<ul><li>Yoldaki kargonun süresini yarıya indirir.</li><li>Satıştaki ilanın yarısını hemen satar.</li></ul>
+<ul><li>Yoldaki kargonun süresini yarıya indirir.</li><li>Satıştaki ilanın yarısını hemen satar.</li><li>Video bitince üstte kısa bir özet çıkar: kaç dakika kazandın, hemen ne kadar para geldi ve piyasa fiyatından ne kadar fazla sattın.</li></ul>
 <h2>VIP <span class="tag">Abonelik</span></h2>
 <ul><li>Reklam yok; hızlandırmalar video izlemeden, tek dokunuşla olur.</li><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li>
 <li><b>Piyasa ekranı:</b> Açtığın ülkelerde en çok satanlar, doymuş ürünler, yükselen ve düşenler, son 24 saat ve 1 haftalık ülke ekonomisi. Bu ekran sadece herkesin görebildiği bilgiyi toplar, kâr hesabı yapmaz. VIP olmayan oyuncu kendi ülkesinin ilk 3 satırını görür.</li></ul>
@@ -245,7 +246,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <div class="scroll"><table><tr><th>Category</th><th>Category</th></tr>
 <tr><td>Textiles</td><td>Electronics</td></tr><tr><td>Cosmetics</td><td>Furniture</td></tr><tr><td>Toys</td><td>Shoes and Bags</td></tr><tr><td>Sports and Outdoor</td><td>Home and Kitchen</td></tr><tr><td>Stationery and Books</td><td>Pets</td></tr><tr><td>Mother and Baby</td><td>Jewellery and Accessories</td></tr></table></div>
 <h2>Competition</h2>
-<p>A crowded category means many sellers of the same products and pressure on prices. A quieter category is easier. You can also trade products outside your category; you just buy them at a slightly higher price.</p>`],
+<p>A crowded category means many sellers of the same products and pressure on prices. A quieter category is easier. You can also trade products outside your category; you just buy them at a slightly higher price.</p>
+<div class="tip">When many traders sell the same product, a red <b>Market saturated</b> tag appears next to it. If your landed cost is above the market price, the buy screen shows a red warning line. You would sell that product at a loss, so look for one with a better margin.</div>`],
 ["Supply and shipping",`<h1>Supply and shipping</h1>
 <p>Every product is made all over the country. You choose which supplier to buy from; nothing is preselected.</p>
 <div class="scroll"><table><tr><th></th><th>Buying near</th><th>Buying far</th></tr>
@@ -353,7 +355,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["Bank",`<h1>Bank</h1>
 <p>The bank opens at Level 6. You can take a loan or deposit money for interest. Interest rates are the same in every country.</p>
 <h2>Loans</h2>
-<ul><li>Your credit limit starts small and grows with your level and net worth. Every loan you repay on time raises your limit a little.</li>
+<ul><li>Your credit limit starts small and grows with your level and net worth. On your first loan half the limit is open (trust 50%). Every loan repaid on time adds 15 points of trust, up to 150%. Defaulting halves the limit.</li>
 <li>Terms are real days (e.g. 1, 3, 7 days) and the interest is known up front; shorter terms are cheaper.</li>
 <li><b>Auto-pay:</b> When a loan is due it is paid from your cash automatically and you get a notification.</li>
 <li><b>If it cannot be paid:</b> a 10% late fee is added to the remaining debt and you get 24 hours of extra time, with a notification.</li>
@@ -399,7 +401,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["VIP, videos and gems",`<h1>VIP, videos and gems</h1>
 <p>Tradehold never sells in-game money. Earning always depends on your decisions; spending money only shortens waiting times.</p>
 <h2>Videos (optional)</h2>
-<ul><li>Halve the travel time of a shipment on the road.</li><li>Instantly sell half of a listing.</li></ul>
+<ul><li>Halve the travel time of a shipment on the road.</li><li>Instantly sell half of a listing.</li><li>After the video a short summary appears at the top: minutes saved, money received now and how much above the market price you sold.</li></ul>
 <h2>VIP <span class="tag">Subscription</span></h2>
 <ul><li>No ads; speed-ups work with one tap, without videos.</li><li>Automatic market tracking: your listing price follows the market by itself.</li>
 <li><b>Market screen:</b> best sellers, saturated goods, risers and fallers, and the country economy for the last 24 hours and 1 week in the countries you have opened. It only gathers information everyone can see and does no profit calculation. Non-VIP players see the first 3 rows for their own country.</li></ul>
@@ -458,7 +460,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <div class="scroll"><table><tr><th>Kateqoriya</th><th>Kateqoriya</th></tr>
 <tr><td>Tekstil</td><td>Elektronika</td></tr><tr><td>Kosmetika</td><td>Mebel</td></tr><tr><td>Oyuncaq</td><td>Ayaqqabı və çanta</td></tr><tr><td>İdman və açıq hava</td><td>Ev və mətbəx</td></tr><tr><td>Dəftərxana və kitab</td><td>Ev heyvanları</td></tr><tr><td>Ana və körpə</td><td>Zinət və aksesuar</td></tr></table></div>
 <h2>Rəqabət</h2>
-<p>Sıx kateqoriyada eyni məhsulu satan çox olur, qiymətlər sıxılır. Az tacirli kateqoriyada bazar daha rahatdır. Öz kateqoriyandan kənar məhsulları da ala-sata bilərsən, sadəcə bir az baha alırsan.</p>`],
+<p>Sıx kateqoriyada eyni məhsulu satan çox olur, qiymətlər sıxılır. Az tacirli kateqoriyada bazar daha rahatdır. Öz kateqoriyandan kənar məhsulları da ala-sata bilərsən, sadəcə bir az baha alırsan.</p>
+<div class="tip">Bir məhsulu çox tacir satırsa yanında qırmızı <b>Bazar doydu</b> etiketi çıxır. Qapıdakı maliyyətin bazar qiymətindən yüksəkdirsə alış ekranında qırmızı xəbərdarlıq sətri görünür. O məhsulu zərərinə satarsan, gəliri yüksək başqa məhsula bax.</div>`],
 ["Təchizat və yükdaşıma",`<h1>Təchizat və yükdaşıma</h1>
 <p>Hər məhsul ölkənin hər yerində istehsal olunur. Hansı təchizatçıdan alacağını sən seçirsən, əvvəlcədən seçilmiş variant yoxdur.</p>
 <div class="scroll"><table><tr><th></th><th>Yaxından almaq</th><th>Uzaqdan almaq</th></tr>
@@ -566,7 +569,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Bank",`<h1>Bank</h1>
 <p>Bank Səviyyə 6-da açılır. Kredit götürə və ya pulunu faizə qoya bilərsən. Faiz dərəcələri hər ölkədə eynidir.</p>
 <h2>Kredit</h2>
-<ul><li>Kredit limitin kiçik başlayır; səviyyənə və xalis aktivlərinə görə böyüyür. Vaxtında bağladığın hər kredit limitini bir az artırır.</li>
+<ul><li>Kredit limitin kiçik başlayır; səviyyənə və xalis aktivlərinə görə böyüyür. İlk kreditdə limitin yarısı açıqdır (etibar 50%). Vaxtında bağladığın hər kredit etibarı 15 bal artırır, ən çox 150%-ə qədər. Ödəməsən limit yarıya düşür.</li>
 <li>Müddətlər real gündür (məs. 1, 3, 7 gün) və faiz əvvəlcədən bəllidir; qısa müddət daha ucuzdur.</li>
 <li><b>Avtomatik ödəniş:</b> Müddət bitəndə borc kassandan özü ödənir, sənə bildiriş gəlir.</li>
 <li><b>Ödənilməsə:</b> Qalan borca 10% gecikmə cəriməsi əlavə olunur və 24 saat əlavə vaxt verilir; bildiriş gəlir.</li>
@@ -612,7 +615,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["VIP, video və almaz",`<h1>VIP, video və almaz</h1>
 <p>Tradehold-da oyun pulu satılmır. Qazanc həmişə sənin qərarlarından asılıdır; pul xərcləmək yalnız gözləmə müddətini qısaldır.</p>
 <h2>Videolar (istəyə bağlı)</h2>
-<ul><li>Yoldakı yükün müddətini yarıya endirir.</li><li>Satışdakı elanın yarısını dərhal satır.</li></ul>
+<ul><li>Yoldakı yükün müddətini yarıya endirir.</li><li>Satışdakı elanın yarısını dərhal satır.</li><li>Video bitəndə yuxarıda qısa xülasə çıxır: neçə dəqiqə qazandın, dərhal nə qədər pul gəldi və bazar qiymətindən nə qədər baha satdın.</li></ul>
 <h2>VIP <span class="tag">Abunəlik</span></h2>
 <ul><li>Reklam yoxdur; sürətləndirmələr video izləmədən, bir toxunuşla olur.</li><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li>
 <li><b>Bazar ekranı:</b> açdığın ölkələrdə ən çox satılanlar, doymuş mallar, qalxan və düşənlər, son 24 saat və 1 həftəlik ölkə iqtisadiyyatı. Bu ekran yalnız hamının görə bildiyi məlumatı toplayır, gəlir hesablamır. VIP olmayan oyunçu öz ölkəsinin ilk 3 sətrini görür.</li></ul>
@@ -671,7 +674,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <div class="scroll"><table><tr><th>Kategorie</th><th>Kategorie</th></tr>
 <tr><td>Textilien</td><td>Elektronik</td></tr><tr><td>Kosmetik</td><td>Möbel</td></tr><tr><td>Spielzeug</td><td>Schuhe und Taschen</td></tr><tr><td>Sport und Outdoor</td><td>Haushalt und Küche</td></tr><tr><td>Schreibwaren und Bücher</td><td>Haustiere</td></tr><tr><td>Mutter und Baby</td><td>Schmuck und Accessoires</td></tr></table></div>
 <h2>Wettbewerb</h2>
-<p>In einer vollen Kategorie verkaufen viele dieselben Produkte, und die Preise geraten unter Druck. In einer ruhigeren Kategorie ist es leichter. Du kannst auch Produkte außerhalb deiner Kategorie handeln, kaufst sie aber etwas teurer ein.</p>`],
+<p>In einer vollen Kategorie verkaufen viele dieselben Produkte, und die Preise geraten unter Druck. In einer ruhigeren Kategorie ist es leichter. Du kannst auch Produkte außerhalb deiner Kategorie handeln, kaufst sie aber etwas teurer ein.</p>
+<div class="tip">Verkaufen viele Händler dasselbe Produkt, erscheint daneben ein rotes <b>Markt gesättigt</b>-Schild. Liegt dein Einstandspreis über dem Marktpreis, zeigt der Kaufbildschirm eine rote Warnzeile. Du würdest mit Verlust verkaufen, such dir ein Produkt mit besserer Marge.</div>`],
 ["Einkauf und Transport",`<h1>Einkauf und Transport</h1>
 <p>Jedes Produkt wird im ganzen Land hergestellt. Bei welchem Lieferanten du kaufst, entscheidest du; nichts ist vorausgewählt.</p>
 <div class="scroll"><table><tr><th></th><th>Nah kaufen</th><th>Fern kaufen</th></tr>
@@ -779,7 +783,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["Bank",`<h1>Bank</h1>
 <p>Die Bank öffnet ab Level 6. Du kannst einen Kredit aufnehmen oder Geld verzinst anlegen. Die Zinssätze sind in jedem Land gleich.</p>
 <h2>Kredit</h2>
-<ul><li>Dein Kreditrahmen beginnt klein und wächst mit Level und Nettovermögen. Jeder pünktlich zurückgezahlte Kredit erhöht ihn ein wenig.</li>
+<ul><li>Dein Kreditrahmen beginnt klein und wächst mit Level und Nettovermögen. Beim ersten Kredit ist die Hälfte frei (Vertrauen 50 %). Jeder pünktlich getilgte Kredit bringt 15 Punkte Vertrauen, bis 150 %. Bei Ausfall halbiert sich der Rahmen.</li>
 <li>Laufzeiten sind echte Tage (z. B. 1, 3, 7 Tage), die Zinsen stehen vorher fest; kürzere Laufzeiten sind günstiger.</li>
 <li><b>Automatische Zahlung:</b> Bei Fälligkeit wird die Schuld automatisch aus deiner Kasse bezahlt, und du bekommst eine Benachrichtigung.</li>
 <li><b>Wenn das nicht reicht:</b> Auf die Restschuld kommen 10 % Verzugsgebühr, und du bekommst 24 Stunden Aufschub, mit Benachrichtigung.</li>
@@ -825,7 +829,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["VIP, Videos und Edelsteine",`<h1>VIP, Videos und Edelsteine</h1>
 <p>In Tradehold wird kein Spielgeld verkauft. Gewinn hängt immer von deinen Entscheidungen ab; Geld auszugeben verkürzt nur Wartezeiten.</p>
 <h2>Videos (freiwillig)</h2>
-<ul><li>Halbieren die Fahrzeit einer Lieferung unterwegs.</li><li>Verkaufen sofort die Hälfte eines Angebots.</li></ul>
+<ul><li>Halbieren die Fahrzeit einer Lieferung unterwegs.</li><li>Verkaufen sofort die Hälfte eines Angebots.</li><li>Nach dem Video erscheint oben eine kurze Übersicht: gesparte Minuten, sofort erhaltenes Geld und wie viel über dem Marktpreis du verkauft hast.</li></ul>
 <h2>VIP <span class="tag">Abo</span></h2>
 <ul><li>Keine Werbung; Beschleunigungen mit einem Tipp, ohne Video.</li><li>Automatische Marktverfolgung: Dein Angebotspreis folgt dem Markt von selbst.</li>
 <li><b>Markt-Bildschirm:</b> Bestseller, gesättigte Waren, Gewinner und Verlierer sowie die Landeswirtschaft der letzten 24 Stunden und 1 Woche in deinen geöffneten Ländern. Er sammelt nur Informationen, die jeder sehen kann, und rechnet keinen Gewinn aus. Ohne VIP siehst du die ersten 3 Zeilen deines eigenen Landes.</li></ul>
