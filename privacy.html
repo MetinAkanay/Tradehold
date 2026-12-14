@@ -34,7 +34,7 @@
 <li><b>Bildirim anahtarı:</b> bildirim gönderebilmek için cihazına ait Firebase Cloud Messaging anahtarı (bildirim iznini kapatabilirsin).</li>
 <li><b>Davet bilgisi:</b> bir arkadaşının davetiyle geldiysen onun oyuncu kodu. Android'de oyunu davet sayfasından kurarsan bu kod Google Play kurulum bilgisinden (Install Referrer) okunur; bunun dışında kurulum bilgisi kullanılmaz.</li>
 <li><b>Reklam verileri:</b> Ödüllü videolar Google AdMob ve aracılık ortağı Unity Ads ile gösterilir. Bu hizmetler reklam kimliği, IP adresi ve cihaz bilgisi işleyebilir. iPhone'da izin vermezsen (App Tracking Transparency) reklam kimliği kullanılmaz. Videonun sonuna kadar izlendiğini sunucumuz, AdMob'un imzalı doğrulamasıyla kontrol eder.</li>
-<li><b>Satın almalar (eklendiğinde):</b> mağazanın verdiği satın alma makbuzu ve ürün bilgisi. Kart ve ödeme bilgilerin Apple, Google ya da Huawei'de kalır, bize gelmez.</li>
+<li><b>Satın almalar:</b> mağazanın verdiği satın alma makbuzu, ürün bilgisi ve aboneliğin bitiş tarihi. Satın almayı doğru hesaba bağlamak için mağazaya oyun hesabının tek yönlü şifrelenmiş bir özeti gönderilir (adın ya da e-postan gönderilmez). Kart ve ödeme bilgilerin Apple, Google ya da Huawei'de kalır, bize gelmez.</li>
 </ul>
 
 <h2>3. Neden ve hangi hukuki sebeple?</h2>
@@ -114,7 +114,7 @@
 <li><b>Notification token</b> from Firebase Cloud Messaging, so we can send notifications (you can turn notifications off).</li>
 <li><b>Invite info:</b> if you joined through a friend's invite, their player code. On Android, if you install the game from the invite page, this code is read from the Google Play install referrer; the referrer is not used for anything else.</li>
 <li><b>Advertising data:</b> rewarded videos are served by Google AdMob and its mediation partner Unity Ads, which may process your advertising ID, IP address and device information. On iPhone, the advertising ID is not used unless you allow it through App Tracking Transparency. Our server verifies completed videos with AdMob's signed server-side verification.</li>
-<li><b>Purchases (when added):</b> the store receipt and product information. Your card and payment details stay with Apple, Google or Huawei and never reach us.</li>
+<li><b>Purchases:</b> the store receipt, product information and the subscription end date. To link a purchase to the right account, the store receives a one-way hashed code of your game account (never your name or email). Your card and payment details stay with Apple, Google or Huawei and never reach us.</li>
 </ul>
 
 <h2>3. Why we process it</h2>
@@ -188,7 +188,7 @@
 <li>Bildiriş göndərə bilməyimiz üçün Firebase Cloud Messaging-in <b>bildiriş tokeni</b> (bildirişləri söndürə bilərsiniz).</li>
 <li><b>Dəvət məlumatı:</b> dostunun dəvəti ilə gəlmisənsə, onun oyunçu kodu. Android-də oyunu dəvət səhifəsindən qursan, bu kod Google Play quraşdırma məlumatından (Install Referrer) oxunur; bundan başqa istifadə olunmur.</li>
 <li><b>Reklam məlumatları:</b> mükafatlı videolar Google AdMob və onun vasitəçilik tərəfdaşı Unity Ads tərəfindən göstərilir; onlar reklam identifikatorunuzu, IP ünvanınızı və cihaz məlumatlarınızı emal edə bilər. iPhone-da reklam identifikatoru App Tracking Transparency vasitəsilə icazə vermədikcə istifadə olunmur. Serverimiz tamamlanmış videoları AdMob-un imzalı server tərəfi yoxlaması ilə təsdiqləyir.</li>
-<li><b>Satınalmalar (əlavə olunduqda):</b> mağaza qəbzi və məhsul məlumatı. Kart və ödəniş məlumatlarınız Apple, Google və ya Huawei-də qalır və heç vaxt bizə çatmır.</li>
+<li><b>Satınalmalar:</b> mağaza qəbzi, məhsul məlumatı və abunəliyin bitmə tarixi. Alışı düzgün hesaba bağlamaq üçün mağazaya oyun hesabının birtərəfli şifrələnmiş xülasəsi göndərilir (adın və ya e-poçtun göndərilmir). Kart və ödəniş məlumatlarınız Apple, Google və ya Huawei-də qalır və heç vaxt bizə çatmır.</li>
 </ul>
 
 <h2>3. Nə üçün emal edirik</h2>
@@ -262,7 +262,7 @@
 <li><b>Benachrichtigungs-Token</b> von Firebase Cloud Messaging, damit wir Benachrichtigungen senden können (du kannst Benachrichtigungen deaktivieren).</li>
 <li><b>Einladungsdaten:</b> wenn du über die Einladung eines Freundes gekommen bist, dessen Spielercode. Unter Android wird dieser Code beim Installieren über die Einladungsseite aus dem Google-Play-Install-Referrer gelesen; der Referrer wird für nichts anderes genutzt.</li>
 <li><b>Werbedaten:</b> Videos mit Belohnung werden von Google AdMob und seinem Mediationspartner Unity Ads ausgeliefert, die deine Werbe-ID, IP-Adresse und Geräteinformationen verarbeiten können. Auf dem iPhone wird die Werbe-ID nur verwendet, wenn du es über App Tracking Transparency erlaubst. Unser Server prüft abgeschlossene Videos mit der signierten serverseitigen Verifizierung von AdMob.</li>
-<li><b>Käufe (sobald verfügbar):</b> der Kaufbeleg des Stores und Produktinformationen. Deine Karten- und Zahlungsdaten bleiben bei Apple, Google oder Huawei und erreichen uns nie.</li>
+<li><b>Käufe:</b> der Kaufbeleg des Stores, Produktinformationen und das Ablaufdatum des Abos. Damit ein Kauf dem richtigen Konto zugeordnet wird, erhält der Store einen einseitig verschlüsselten Code deines Spielkontos (nie deinen Namen oder deine E-Mail). Deine Karten- und Zahlungsdaten bleiben bei Apple, Google oder Huawei und erreichen uns nie.</li>
 </ul>
 
 <h2>3. Warum wir sie verarbeiten</h2>
