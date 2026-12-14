@@ -68,6 +68,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <ul><li>Oyuncular bir ürünü çok satarsa fiyatı düşer, çok alırsa yükselir.</li><li>Her ürün kendi yolunda gider: tişört düşerken şemsiye yükselebilir.</li><li>Oyuncu azken de piyasa boş kalmasın diye fiyatlar hafifçe dalgalanır.</li></ul>
 <h2>Günlük haberler</h2>
 <p>Her gün yeni olaylar olur: bir ilde kıtlık, bir üründe talep patlaması gibi. Haberler ekranında bugünün olaylarını ve piyasa raporunu görürsün. Haberi önce okuyan fırsatı önce yakalar.</p>
+<h2>Talep kayması</h2>
+<p>Bir ürünün fiyatı çok düşerse müşterilerinin bir kısmı aynı kategorideki daha az satılan ürünlere yönelir. Bu yüzden herkesin kaçtığı ürün bazen fırsat olur. Bu etki küçüktür ve tavanlıdır.</p>
 <p>Gelir-gider raporunda kendi şirketinin nereden kazanıp nereye harcadığını görebilirsin.</p>`],
 ["Oyuncu pazarı",`<h1>Oyuncu pazarı</h1>
 <p>Oyuncu pazarı tüm ülkeler için tek bir dünya pazarıdır. Diğer tüccarların ilanlarından mal alır, kendi malını onlara satarsın. Pazarı gelişim ağacının e-ticaret dalından açarsın (Seviye 5'ten sonra).</p>
@@ -85,6 +87,9 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Satıştan gelen XP sattığın adete değil cirona bağlıdır. Böylece ucuz ürün satan da pahalı ürün satan da aynı adil hızla ilerler.</p>
 <h2>Seviyeyle neler açılır?</h2>
 <!--v:levels-->
+<h2>Görevler</h2>
+<p><b>Ana görev</b> hiç bitmez: biri bitince yenisi gelir ve her zaman seni bir sonraki mantıklı adıma yönlendirir. "Git" düğmesi seni ilgili ekrana götürür. Ödülü para ve XP'dir, seviyen arttıkça büyür.</p>
+<p>Yanında her gün yenilenen küçük günlük görevler ve her pazartesi gelen haftalık görevler vardır.</p>
 <div class="tip">Kilitli sistemlerin sadece adı ve kilidi görünür. İçini o seviyeye gelince keşfedersin.</div>`],
 ["Gelişim ağacı",`<h1>Gelişim ağacı</h1>
 <p>Seviye 5'te gelişim ağacı açılır. Araştırmalar şirketini kalıcı olarak güçlendirir: daha ucuz alım, daha hızlı kargo, daha çok dükkan, daha düşük komisyon gibi.</p>
@@ -142,6 +147,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Paranı 24 saat kilitli olarak faize yatırabilirsin. Faiz düşüktür; ticaret her zaman daha kârlıdır.</p>
 <h2>Geçmiş ve grafik</h2>
 <p>Banka ekranındaki Geçmiş sekmesinde borcunu ve birikimini grafik olarak, aldığın kredileri, ödemeleri ve mevduatlarını tek listede görürsün.</p>
+<h2>İflas</h2>
+<p>Borcun tüm varlığından fazlaysa Banka ekranında İflas seçeneği çıkar. İflas edersen şirketin sıfırdan başlar. Bu bir sıfırlama sayılır: yeni oyuncu yardımları tekrar verilmez. Satın aldığın VIP ve elmaslar kalır.</p>
 <div class="tip">Bankaya borcun varken Baştan başla kullanılamaz.</div>`],
 ["Araçlar ve garajlar",`<h1>Araçlar ve garajlar</h1>
 <p>Başta mallarını kargo şirketi taşır. Seviye atladıkça günlük kiralık araç tutabilir, sonra kendi aracını alabilirsin.</p>
@@ -151,14 +158,21 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Araçlar garajda durur: tırlar garajda, trenler tren deposunda, gemiler tersanede, uçaklar hangarda. Garajı günlük kirayla tutabilir ya da satın alabilirsin. Her garajın sınırlı yeri vardır.</p>
 <h2>Taşıma seçimi</h2>
 <p>Mal alırken ve depolar arası sevk yaparken kargo şirketi, kiralık aracın ya da kendi aracın arasından seçersin. Araçlar ekranında her aracın km başı ücreti, günlük kirası ve yakıtı açıkça yazar; hangisinin sana uygun olduğunu sen hesaplarsın.</p>
-<p>Ülkeler arası sevkte tren, gemi ve uçak da kullanılabilir; her birinin küçük, orta ve büyük boyu vardır.</p>`],
+<p>Araçlar sol menüdeki ayrı Araçlar sekmesindedir ve gelişim ağacının Filo dalından açılır.</p>
+<h2>Araç türleri</h2>
+<ul><li><b>Kara:</b> kamyonet, kamyon ve tır. Kamyonetin kasası gelişim ağacıyla büyür (400 → 800 → 1500).</li>
+<li><b>Tren, gemi ve uçak:</b> her birinin küçük, orta ve büyük boyu vardır. Sadece tren hattı, limanı ya da havaalanı olan illerde kullanılır; bu iller haritada küçük simgelerle gösterilir.</li>
+<li><b>Aktarma merkezi:</b> Filo dalında gemiden sonra açılır. Varış ilinde liman ya da havaalanı yoksa malın en yakın limana/havaalanına gider, oradan kara yoluyla devam eder.</li></ul>
+<p>Garajların 3 yerle başlar, geliştirince 5 ve 8 yere çıkar.</p>
+<h2>Seçim ekranı</h2>
+<p>Önce küçük düğmelerle kargo şirketi, kiralık araç ya da kendi aracın arasından seçersin; seçince altında km, günlük kira ve yakıt gibi ham bilgiler çıkar. Henüz açmadığın seçenekler soluk ve kilitli görünür.</p>`],
 ["Sıralama",`<h1>Sıralama</h1>
 <p>Dört sıralama vardır: dünya zenginlik, dünya seviye, ülke zenginlik ve ülke seviye. Ana sıralama dünya zenginliğidir.</p>
 <p>Zenginlik, net varlığındır: nakit paran, depodaki, yoldaki ve satıştaki malın, araçların, depoların ve dükkanların. Farklı paralar ortak oyun değeriyle karşılaştırılır, böylece hangi ülkeden oynadığın sıranı değiştirmez.</p>
 <div class="tip">Her sıralamada ilk 100 tüccar görünür.</div>`],
 ["Davet ve paylaşım",`<h1>Davet ve paylaşım</h1>
 <h2>Arkadaş daveti</h2>
-<p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıttan sonra senin ID'ni davet koduna yazar.</p>
+<p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıt olurken isteğe bağlı Davet kodu alanına senin ID'ni yazar. Oyundan paylaştığın davet bağlantısı bir sayfa açar: Android'de bu sayfadan oyunu kuranın kodu kendiliğinden gelir, iPhone'da kodu kopyalayıp yapıştırmak yeterlidir.</p>
 <ul><li>Arkadaşın Seviye 5'e gelip hesabını Google ya da Apple ile bağlayınca ikinize de ödül verilir.</li>
 <li>Misafir hesaplar ve aynı telefondaki hesaplar sayılmaz.</li>
 <li>Ödüller posta kutuna düşer; "Al" ile alırsın. 1, 3, 5, 7 ve 10 davette ek kademe ödülleri vardır.</li></ul>
@@ -193,7 +207,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Hesabımı nasıl silerim?</h2><p>Ayarlar > Hesabımı sil. Ayrıntı: <a href="delete-account.html">Hesap silme</a>.</p>
 <h2>Bir hata buldum ya da önerim var.</h2><p>Oyundaki destek sohbetinden ya da <a href="support.html">Destek</a> sayfasındaki e-postadan bize ulaş.</p>
 <h2>Başka ülkeden başlarsam dezavantajlı olur muyum?</h2><p>Hayır. Ülkeler eşittir ve sıralama ortak oyun değeriyle yapılır.</p>
-<h2>Kredimi ödeyemezsem ne olur?</h2><p>%10 gecikme cezası eklenir ve 24 saat ek süre verilir. Ayrıntı: Banka bölümü.</p>`]
+<h2>Kredimi ödeyemezsem ne olur?</h2><p>%10 gecikme cezası eklenir ve 24 saat ek süre verilir. Ayrıntı: Banka bölümü.</p>
+<h2>Üstten çıkan bildirimleri kapatabilir miyim?</h2><p>Evet. Kargo gelince, ilan bitince, araştırma bitince ve banka işlemlerinde üstten kısa bir bildirim iner; aynı türdekiler birleşir. Ayarlar > Bildirimler'den tür tür kapatabilirsin.</p>`]
 ]};
 
 W.en={side:"Sections",prev:"Previous",next:"Next",s:[
@@ -261,6 +276,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <ul><li>When players sell a lot of a product its price falls; when they buy a lot it rises.</li><li>Each product moves its own way: T-shirts can fall while umbrellas rise.</li><li>Prices also drift gently so the market stays alive when few players are online.</li></ul>
 <h2>Daily news</h2>
 <p>New events happen every day, such as a shortage in a province or a demand boom for a product. The News screen shows today's events and the market report. Whoever reads the news first catches the opportunity first.</p>
+<h2>Demand shift</h2>
+<p>If a product's price drops a lot, some of its customers move to less-sold products in the same category. So the product everyone avoids can sometimes be an opportunity. The effect is small and capped.</p>
 <p>The income and expense report shows where your company earns and spends.</p>`],
 ["Player market",`<h1>Player market</h1>
 <p>The player market is a single world market for all countries. You buy from other traders' listings and sell your own goods to them. You unlock it in the e-commerce branch of the tech tree (after level 5).</p>
@@ -278,6 +295,9 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>XP from sales depends on your revenue, not the number of items sold. Selling cheap or expensive goods moves you forward at the same fair pace.</p>
 <h2>What do levels unlock?</h2>
 <!--v:levels-->
+<h2>Quests</h2>
+<p>The <b>main quest</b> never ends: when one step is done the next one arrives and always points you to a sensible next move. The "Go" button takes you to the right screen. Rewards are money and XP and grow with your level.</p>
+<p>Alongside it there are small daily quests that renew every day and weekly quests that arrive every Monday.</p>
 <div class="tip">Locked systems show only their name and a lock. You discover what's inside when you reach that level.</div>`],
 ["Tech tree",`<h1>Tech tree</h1>
 <p>The tech tree opens at level 5. Research makes your company permanently stronger: cheaper buying, faster shipping, more shops, lower commission and more.</p>
@@ -335,6 +355,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>You can lock money for 24 hours to earn interest. The rate is low; trading is always more profitable.</p>
 <h2>History and chart</h2>
 <p>The History tab of the Bank screen shows your debt and savings on a chart, and your loans, payments and deposits in one list.</p>
+<h2>Bankruptcy</h2>
+<p>If your debt is larger than everything you own, a Bankruptcy option appears on the Bank screen. Going bankrupt restarts your company from scratch. It counts as a reset: new-player help is not given again. VIP and diamonds you bought stay.</p>
 <div class="tip">You cannot use Start over while you owe the bank.</div>`],
 ["Vehicles and garages",`<h1>Vehicles and garages</h1>
 <p>At first a cargo company carries your goods. As you level up you can rent a vehicle by the day, and later buy your own.</p>
@@ -344,14 +366,21 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Vehicles are kept in garages: trucks in a garage, trains in a rail depot, ships in a shipyard, planes in a hangar. You can rent a garage by the day or buy it. Each garage has limited space.</p>
 <h2>Choosing transport</h2>
 <p>When buying goods and when shipping between warehouses, you choose the cargo company, your rented vehicle or your own vehicle. The Vehicles screen clearly shows each vehicle's per-km fee, daily rent and fuel; you work out which one suits you.</p>
-<p>For shipments between countries you can also use trains, ships and planes, each in small, medium and large sizes.</p>`],
+<p>Vehicles have their own Vehicles tab in the left menu and are unlocked in the Fleet branch of the development tree.</p>
+<h2>Vehicle types</h2>
+<ul><li><b>Road:</b> van, truck and semi-truck. The van's cargo space grows with the development tree (400 → 800 → 1500).</li>
+<li><b>Train, ship and plane:</b> each comes in small, medium and large. They can only be used in provinces with a rail line, port or airport; these provinces are marked on the map with small icons.</li>
+<li><b>Transfer hub:</b> unlocked in the Fleet branch after ships. If the destination has no port or airport, your goods go to the nearest one and continue by road.</li></ul>
+<p>Garages start with 3 spaces and can be upgraded to 5 and 8.</p>
+<h2>Choosing transport</h2>
+<p>First you pick carrier, rented vehicle or your own vehicle with small buttons; then the raw details appear below, such as km, daily rent and fuel. Options you haven't unlocked yet look faded and locked.</p>`],
 ["Leaderboards",`<h1>Leaderboards</h1>
 <p>There are four leaderboards: world wealth, world level, country wealth and country level. The main one is world wealth.</p>
 <p>Wealth is your net worth: your cash, your goods in warehouses, on the road and on sale, your vehicles, warehouses and shops. Different currencies are compared by a common game value, so the country you play from does not change your rank.</p>
 <div class="tip">Each leaderboard shows the top 100 traders.</div>`],
 ["Invites and sharing",`<h1>Invites and sharing</h1>
 <h2>Invite a friend</h2>
-<p>Your invite code is your player ID. After signing up, your friend enters your ID as their invite code.</p>
+<p>Your invite code is your player ID. When signing up, your friend enters your ID in the optional Invite code field. The invite link you share from the game opens a page: on Android the code is filled in automatically when the game is installed from that page; on iPhone just copy and paste the code.</p>
 <ul><li>When your friend reaches level 5 and links their account to Google or Apple, you both get a reward.</li>
 <li>Guest accounts and accounts on the same phone do not count.</li>
 <li>Rewards land in your mailbox; tap "Claim" to collect them. There are extra tier rewards at 1, 3, 5, 7 and 10 invites.</li></ul>
@@ -386,7 +415,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>How do I delete my account?</h2><p>Settings > Delete my account. Details: <a href="delete-account.html">Account deletion</a>.</p>
 <h2>I found a bug or have an idea.</h2><p>Use the in-game support chat or the email on the <a href="support.html">Support</a> page.</p>
 <h2>Am I at a disadvantage if I start in another country?</h2><p>No. The countries are equal and rankings use a common game value.</p>
-<h2>What happens if I can't repay a loan?</h2><p>A 10% late fee is added and you get 24 extra hours. Details: the Bank section.</p>`]
+<h2>What happens if I can't repay a loan?</h2><p>A 10% late fee is added and you get 24 extra hours. Details: the Bank section.</p>
+<h2>Can I turn off the pop-up notices at the top?</h2><p>Yes. A short notice drops from the top when cargo arrives, a listing ends, research finishes or something happens at the bank; notices of the same kind are merged. You can turn each kind off in Settings > Notifications.</p>`]
 ]};
 
 W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
@@ -454,6 +484,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <ul><li>Oyunçular bir məhsulu çox satsa qiyməti düşür, çox alsa qalxır.</li><li>Hər məhsul öz yolu ilə gedir: köynək düşərkən çətir qalxa bilər.</li><li>Oyunçu az olanda da bazar boş qalmasın deyə qiymətlər yüngülcə dalğalanır.</li></ul>
 <h2>Gündəlik xəbərlər</h2>
 <p>Hər gün yeni hadisələr olur: bir ildə qıtlıq, bir məhsulda tələb partlayışı kimi. Xəbərlər ekranında bugünkü hadisələri və bazar hesabatını görürsən. Xəbəri ilk oxuyan fürsəti ilk tutur.</p>
+<h2>Tələb sürüşməsi</h2>
+<p>Bir məhsulun qiyməti çox düşərsə, müştərilərinin bir hissəsi eyni kateqoriyada daha az satılan məhsullara keçir. Ona görə hamının qaçdığı məhsul bəzən fürsət olur. Bu təsir kiçikdir və tavanlıdır.</p>
 <p>Gəlir-xərc hesabatında şirkətinin haradan qazanıb haraya xərclədiyini görə bilərsən.</p>`],
 ["Oyunçu bazarı",`<h1>Oyunçu bazarı</h1>
 <p>Oyunçu bazarı bütün ölkələr üçün vahid dünya bazarıdır. Digər tacirlərin elanlarından mal alır, öz malını onlara satırsan. Bazarı inkişaf ağacının e-ticarət qolundan açırsan (5-ci səviyyədən sonra).</p>
@@ -471,6 +503,9 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Satışdan gələn XP satdığın ədədə deyil, dövriyyənə bağlıdır. Belə ki, ucuz məhsul satan da, baha məhsul satan da eyni ədalətli sürətlə irəliləyir.</p>
 <h2>Səviyyə ilə nələr açılır?</h2>
 <!--v:levels-->
+<h2>Tapşırıqlar</h2>
+<p><b>Əsas tapşırıq</b> heç bitmir: biri bitəndə yenisi gəlir və səni həmişə növbəti məntiqli addıma yönləndirir. "Get" düyməsi səni lazımi ekrana aparır. Mükafatı pul və XP-dir, səviyyən artdıqca böyüyür.</p>
+<p>Yanında hər gün yenilənən kiçik gündəlik tapşırıqlar və hər bazar ertəsi gələn həftəlik tapşırıqlar var.</p>
 <div class="tip">Kilidli sistemlərin yalnız adı və kilidi görünür. İçini o səviyyəyə çatanda kəşf edirsən.</div>`],
 ["İnkişaf ağacı",`<h1>İnkişaf ağacı</h1>
 <p>Səviyyə 5-də inkişaf ağacı açılır. Tədqiqatlar şirkətini daimi olaraq gücləndirir: daha ucuz alış, daha sürətli daşıma, daha çox mağaza, daha aşağı komissiya və s.</p>
@@ -528,6 +563,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Pulunu 24 saat kilidli şəkildə faizə qoya bilərsən. Faiz aşağıdır; ticarət həmişə daha gəlirlidir.</p>
 <h2>Tarixçə və qrafik</h2>
 <p>Bank ekranının Tarixçə bölməsində borcunu və yığımını qrafikdə, kreditlərini, ödənişlərini və əmanətlərini bir siyahıda görürsən.</p>
+<h2>İflas</h2>
+<p>Borcun bütün varlığından çoxdursa, Bank ekranında İflas seçimi çıxır. İflas etsən şirkətin sıfırdan başlayır. Bu sıfırlama sayılır: yeni oyunçu yardımları yenidən verilmir. Aldığın VIP və almazlar qalır.</p>
 <div class="tip">Banka borcun olanda Yenidən başla istifadə edilə bilməz.</div>`],
 ["Nəqliyyat və qarajlar",`<h1>Nəqliyyat və qarajlar</h1>
 <p>Əvvəlcə mallarını kargo şirkəti daşıyır. Səviyyə qalxdıqca günlük icarə avtomobili götürə, sonra öz nəqliyyatını ala bilərsən.</p>
@@ -537,14 +574,21 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Nəqliyyat qarajda saxlanılır: yük maşınları qarajda, qatarlar depoda, gəmilər tərsanədə, təyyarələr anqarda. Qarajı günlük icarə ilə götürə və ya ala bilərsən. Hər qarajın yeri məhduddur.</p>
 <h2>Daşıma seçimi</h2>
 <p>Mal alanda və anbarlar arası göndəriş edəndə kargo şirkəti, icarə nəqliyyatın və ya öz nəqliyyatın arasından seçirsən. Nəqliyyat ekranında hər nəqliyyatın km başına haqqı, günlük icarəsi və yanacağı açıq yazılıb; hansının sənə uyğun olduğunu özün hesablayırsan.</p>
-<p>Ölkələr arası göndərişdə qatar, gəmi və təyyarə də istifadə oluna bilər; hər birinin kiçik, orta və böyük ölçüsü var.</p>`],
+<p>Nəqliyyat sol menyudakı ayrıca Nəqliyyat bölməsindədir və inkişaf ağacının Donanma qolundan açılır.</p>
+<h2>Nəqliyyat növləri</h2>
+<ul><li><b>Quru:</b> furqon, yük maşını və tır. Furqonun yük yeri inkişaf ağacı ilə böyüyür (400 → 800 → 1500).</li>
+<li><b>Qatar, gəmi və təyyarə:</b> hər birinin kiçik, orta və böyük ölçüsü var. Yalnız dəmir yolu, liman və ya hava limanı olan illərdə istifadə olunur; bu illər xəritədə kiçik işarələrlə göstərilir.</li>
+<li><b>Aktarma mərkəzi:</b> Donanma qolunda gəmidən sonra açılır. Çatdırılma ilində liman və ya hava limanı yoxdursa, malın ən yaxın limana/hava limanına gedir, oradan quru yolla davam edir.</li></ul>
+<p>Qarajlar 3 yerlə başlayır, inkişaf etdirəndə 5 və 8 yerə çıxır.</p>
+<h2>Seçim ekranı</h2>
+<p>Əvvəlcə kiçik düymələrlə kargo şirkəti, icarə maşını və ya öz nəqliyyatın arasında seçirsən; seçəndə altında km, günlük icarə və yanacaq kimi xam məlumatlar çıxır. Hələ açmadığın seçimlər solğun və kilidli görünür.</p>`],
 ["Reytinq",`<h1>Reytinq</h1>
 <p>Dörd reytinq var: dünya sərvəti, dünya səviyyəsi, ölkə sərvəti və ölkə səviyyəsi. Əsas reytinq dünya sərvətidir.</p>
 <p>Sərvət xalis aktivlərindir: nağd pulun, anbardakı, yoldakı və satışdakı malın, nəqliyyatın, anbarların və mağazaların. Fərqli pullar ortaq oyun dəyəri ilə müqayisə olunur, beləliklə hansı ölkədən oynadığın yerini dəyişmir.</p>
 <div class="tip">Hər reytinqdə ilk 100 tacir görünür.</div>`],
 ["Dəvət və paylaşım",`<h1>Dəvət və paylaşım</h1>
 <h2>Dost dəvəti</h2>
-<p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyatdan sonra sənin ID-ni dəvət koduna yazır.</p>
+<p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyat zamanı istəyə bağlı Dəvət kodu sahəsinə sənin ID-ni yazır. Oyundan paylaşdığın dəvət linki bir səhifə açır: Android-də oyunu bu səhifədən quranın kodu özü gəlir, iPhone-da kodu kopyalayıb yapışdırmaq kifayətdir.</p>
 <ul><li>Dostun 5-ci səviyyəyə çatıb hesabını Google və ya Apple ilə bağlayanda ikinizə də mükafat verilir.</li>
 <li>Qonaq hesablar və eyni telefondakı hesablar sayılmır.</li>
 <li>Mükafatlar poçt qutuna düşür; "Al" ilə götürürsən. 1, 3, 5, 7 və 10 dəvətdə əlavə pillə mükafatları var.</li></ul>
@@ -579,7 +623,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Hesabımı necə silim?</h2><p>Ayarlar > Hesabımı sil. Ətraflı: <a href="delete-account.html">Hesabı silmək</a>.</p>
 <h2>Xəta tapdım və ya təklifim var.</h2><p>Oyundakı dəstək söhbətindən və ya <a href="support.html">Dəstək</a> səhifəsindəki e-poçtdan bizə yaz.</p>
 <h2>Başqa ölkədən başlasam, dezavantajlı olaram?</h2><p>Xeyr. Ölkələr bərabərdir və reytinq ortaq oyun dəyəri ilə aparılır.</p>
-<h2>Krediti ödəyə bilməsəm nə olar?</h2><p>10% gecikmə cəriməsi əlavə olunur və 24 saat əlavə vaxt verilir. Ətraflı: Bank bölməsi.</p>`]
+<h2>Krediti ödəyə bilməsəm nə olar?</h2><p>10% gecikmə cəriməsi əlavə olunur və 24 saat əlavə vaxt verilir. Ətraflı: Bank bölməsi.</p>
+<h2>Yuxarıdan çıxan bildirişləri bağlaya bilərəm?</h2><p>Bəli. Kargo gələndə, elan bitəndə, araşdırma bitəndə və bank əməliyyatlarında yuxarıdan qısa bildiriş enir; eyni növdən olanlar birləşir. Parametrlər > Bildirişlər bölməsindən növbənöv bağlaya bilərsən.</p>`]
 ]};
 
 W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
@@ -647,6 +692,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <ul><li>Verkaufen Spieler viel von einem Produkt, fällt der Preis; kaufen sie viel, steigt er.</li><li>Jedes Produkt geht seinen eigenen Weg: T-Shirts können fallen, während Regenschirme steigen.</li><li>Die Preise schwanken auch leicht, damit der Markt lebendig bleibt, wenn wenige online sind.</li></ul>
 <h2>Tägliche Nachrichten</h2>
 <p>Jeden Tag passiert etwas Neues, etwa eine Knappheit in einer Provinz oder ein Nachfrageboom bei einem Produkt. Unter Nachrichten siehst du die heutigen Ereignisse und den Marktbericht. Wer zuerst liest, nutzt die Chance zuerst.</p>
+<h2>Nachfrageverschiebung</h2>
+<p>Fällt der Preis eines Produkts stark, wechselt ein Teil seiner Kunden zu weniger verkauften Produkten derselben Kategorie. Das Produkt, das alle meiden, kann daher manchmal eine Chance sein. Der Effekt ist klein und gedeckelt.</p>
 <p>Der Einnahmen-Ausgaben-Bericht zeigt, wo dein Unternehmen verdient und ausgibt.</p>`],
 ["Spielermarkt",`<h1>Spielermarkt</h1>
 <p>Der Spielermarkt ist ein gemeinsamer Weltmarkt für alle Länder. Du kaufst aus den Angeboten anderer Händler und verkaufst ihnen deine Waren. Freigeschaltet wird er im E-Commerce-Zweig des Technologiebaums (ab Level 5).</p>
@@ -664,6 +711,9 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>XP aus Verkäufen hängen vom Umsatz ab, nicht von der Stückzahl. So kommst du mit günstiger wie mit teurer Ware gleich fair voran.</p>
 <h2>Was schaltet welches Level frei?</h2>
 <!--v:levels-->
+<h2>Aufgaben</h2>
+<p>Die <b>Hauptaufgabe</b> endet nie: Ist ein Schritt erledigt, kommt der nächste und zeigt dir immer einen sinnvollen nächsten Zug. Der Button „Los“ bringt dich zum passenden Bildschirm. Belohnung sind Geld und XP, beides wächst mit deinem Level.</p>
+<p>Dazu gibt es kleine Tagesaufgaben, die sich täglich erneuern, und Wochenaufgaben, die jeden Montag kommen.</p>
 <div class="tip">Gesperrte Systeme zeigen nur ihren Namen und ein Schloss. Was drin ist, entdeckst du, wenn du das Level erreichst.</div>`],
 ["Technologiebaum",`<h1>Technologiebaum</h1>
 <p>Ab Level 5 öffnet sich der Technologiebaum. Forschung macht deine Firma dauerhaft stärker: günstigerer Einkauf, schnellere Lieferungen, mehr Läden, niedrigere Provision und mehr.</p>
@@ -721,6 +771,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Du kannst Geld 24 Stunden gesperrt verzinst anlegen. Der Zins ist niedrig; Handel ist immer profitabler.</p>
 <h2>Verlauf und Diagramm</h2>
 <p>Im Tab Verlauf des Bank-Bildschirms siehst du Schulden und Ersparnisse als Diagramm sowie Kredite, Zahlungen und Einlagen in einer Liste.</p>
+<h2>Insolvenz</h2>
+<p>Sind deine Schulden größer als dein gesamtes Vermögen, erscheint im Bank-Bildschirm die Option Insolvenz. Damit startet deine Firma von vorn. Das zählt als Neustart: Hilfen für neue Spieler gibt es nicht noch einmal. Gekauftes VIP und Diamanten bleiben.</p>
 <div class="tip">Solange du Bankschulden hast, kannst du Neu anfangen nicht nutzen.</div>`],
 ["Fahrzeuge und Garagen",`<h1>Fahrzeuge und Garagen</h1>
 <p>Anfangs transportiert eine Spedition deine Waren. Mit steigendem Level kannst du Fahrzeuge tageweise mieten und später eigene kaufen.</p>
@@ -730,14 +782,21 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Fahrzeuge stehen in Garagen: Lkw in der Garage, Züge im Bahndepot, Schiffe in der Werft, Flugzeuge im Hangar. Garagen kannst du tageweise mieten oder kaufen. Jede Garage hat begrenzten Platz.</p>
 <h2>Transport wählen</h2>
 <p>Beim Einkauf und beim Versand zwischen Lagern wählst du Spedition, Mietfahrzeug oder eigenes Fahrzeug. Der Fahrzeug-Bildschirm zeigt für jedes Fahrzeug Gebühr pro km, Tagesmiete und Treibstoff; was sich für dich lohnt, rechnest du selbst.</p>
-<p>Für Lieferungen zwischen Ländern gibt es auch Züge, Schiffe und Flugzeuge, jeweils klein, mittel und groß.</p>`],
+<p>Fahrzeuge haben einen eigenen Tab „Fahrzeuge“ im linken Menü und werden im Zweig Flotte des Entwicklungsbaums freigeschaltet.</p>
+<h2>Fahrzeugarten</h2>
+<ul><li><b>Straße:</b> Transporter, Lkw und Sattelzug. Der Laderaum des Transporters wächst mit dem Entwicklungsbaum (400 → 800 → 1500).</li>
+<li><b>Zug, Schiff und Flugzeug:</b> jeweils klein, mittel und groß. Nur in Provinzen mit Bahnstrecke, Hafen oder Flughafen nutzbar; diese Provinzen sind auf der Karte mit kleinen Symbolen markiert.</li>
+<li><b>Umschlagzentrum:</b> im Zweig Flotte nach den Schiffen. Hat das Ziel keinen Hafen oder Flughafen, geht die Ware zum nächsten und fährt per Straße weiter.</li></ul>
+<p>Garagen starten mit 3 Plätzen und lassen sich auf 5 und 8 ausbauen.</p>
+<h2>Transport wählen</h2>
+<p>Zuerst wählst du mit kleinen Buttons Spedition, Mietfahrzeug oder eigenes Fahrzeug; danach erscheinen darunter die reinen Angaben wie km, Tagesmiete und Kraftstoff. Noch nicht freigeschaltete Optionen sind blass und gesperrt.</p>`],
 ["Ranglisten",`<h1>Ranglisten</h1>
 <p>Es gibt vier Ranglisten: Weltvermögen, Weltlevel, Landesvermögen und Landeslevel. Die wichtigste ist das Weltvermögen.</p>
 <p>Vermögen ist dein Nettovermögen: Bargeld, Waren im Lager, unterwegs und im Verkauf, Fahrzeuge, Lager und Läden. Verschiedene Währungen werden über einen gemeinsamen Spielwert verglichen, dein Land ändert also nichts an deinem Rang.</p>
 <div class="tip">Jede Rangliste zeigt die besten 100 Händler.</div>`],
 ["Einladen und teilen",`<h1>Einladen und teilen</h1>
 <h2>Freunde einladen</h2>
-<p>Dein Einladungscode ist deine Spieler-ID. Nach der Anmeldung gibt dein Freund deine ID als Einladungscode ein.</p>
+<p>Dein Einladungscode ist deine Spieler-ID. Bei der Anmeldung trägt dein Freund deine ID in das optionale Feld Einladungscode ein. Der Einladungslink, den du aus dem Spiel teilst, öffnet eine Seite: Unter Android wird der Code automatisch übernommen, wenn das Spiel über diese Seite installiert wird; auf dem iPhone kopierst du den Code einfach und fügst ihn ein.</p>
 <ul><li>Wenn dein Freund Level 5 erreicht und sein Konto mit Google oder Apple verknüpft, bekommt ihr beide eine Belohnung.</li>
 <li>Gastkonten und Konten auf demselben Telefon zählen nicht.</li>
 <li>Belohnungen landen in deinem Postfach; mit „Abholen“ nimmst du sie. Bei 1, 3, 5, 7 und 10 Einladungen gibt es zusätzliche Stufenbelohnungen.</li></ul>
@@ -772,7 +831,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Wie lösche ich mein Konto?</h2><p>Einstellungen > Konto löschen. Details: <a href="delete-account.html">Konto löschen</a>.</p>
 <h2>Ich habe einen Fehler gefunden oder eine Idee.</h2><p>Nutze den Support-Chat im Spiel oder die E-Mail auf der <a href="support.html">Support</a>-Seite.</p>
 <h2>Habe ich Nachteile, wenn ich in einem anderen Land starte?</h2><p>Nein. Die Länder sind gleichwertig, und Ranglisten nutzen einen gemeinsamen Spielwert.</p>
-<h2>Was passiert, wenn ich einen Kredit nicht zurückzahlen kann?</h2><p>Es kommen 10 % Verzugsgebühr dazu, und du bekommst 24 Stunden Aufschub. Details: Abschnitt Bank.</p>`]
+<h2>Was passiert, wenn ich einen Kredit nicht zurückzahlen kann?</h2><p>Es kommen 10 % Verzugsgebühr dazu, und du bekommst 24 Stunden Aufschub. Details: Abschnitt Bank.</p>
+<h2>Kann ich die Hinweise oben ausschalten?</h2><p>Ja. Wenn Ware ankommt, ein Angebot endet, eine Forschung fertig ist oder bei der Bank etwas passiert, erscheint oben kurz ein Hinweis; gleiche Hinweise werden zusammengefasst. Unter Einstellungen > Benachrichtigungen kannst du jede Art einzeln ausschalten.</p>`]
 ]};
 
 const side=document.getElementById("side"),main=document.getElementById("main"),sel=document.getElementById("secsel");
