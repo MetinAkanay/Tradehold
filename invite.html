@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tradehold · Davet / Invite</title>
+<meta name="description" content="Tradehold davet sayfası: arkadaşının kodunu kopyala, oyunu indir, kayıtta davet kodu kutusuna yapıştır. Tradehold invite: copy your friend's code, install, paste it at sign-up.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.code{display:inline-block;font:800 34px/1 Nunito,sans-serif;letter-spacing:3px;background:#fff;border:2px dashed var(--navy);border-radius:14px;padding:14px 22px;margin:8px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.btns a,.btns button{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;background:var(--navy);color:#fff!important;text-decoration:none;font:800 16px Nunito,sans-serif;padding:12px 18px;border-radius:12px}
+.btns .soon{opacity:.45;pointer-events:none}
+.ok{color:#1a8a4a;font-weight:800;min-height:1.4em}
+</style>
+</head>
+<body data-page="invite">
+<div class="wrap doc">
+
+<main data-l="tr">
+<h1>Tradehold'a davet edildin</h1>
+<p>Arkadaşının davet kodu:</p>
+<div class="code" data-code>—</div>
+<div class="btns"><button data-copy>Kodu kopyala</button></div>
+<p class="ok" data-copied hidden>Kopyalandı. Oyunda kayıt olurken “Davet kodu” kutusuna yapıştır.</p>
+<div class="btns"><a data-play href="#">Google Play'den indir</a><a data-ios class="soon" href="#">App Store (yakında)</a></div>
+<h2>Nasıl çalışır?</h2>
+<ul><li>Android'de Google Play düğmesiyle indirirsen kod kayıt ekranına kendiliğinden gelir.</li><li>iPhone'da kodu kopyala, oyunu kurunca kayıt ekranındaki “Davet kodu” kutusuna yapıştır.</li><li>Seviye 5 olup hesabını Google ya da Apple'a bağlayınca ikinize de ödül posta kutusuna gelir. Misafir hesap sayılmaz.</li></ul>
+</main>
+
+<main data-l="en">
+<h1>You're invited to Tradehold</h1>
+<p>Your friend's invite code:</p>
+<div class="code" data-code>—</div>
+<div class="btns"><button data-copy>Copy code</button></div>
+<p class="ok" data-copied hidden>Copied. Paste it into the “Invite code” box when you sign up in the game.</p>
+<div class="btns"><a data-play href="#">Get it on Google Play</a><a data-ios class="soon" href="#">App Store (soon)</a></div>
+<h2>How it works</h2>
+<ul><li>On Android, install with the Google Play button and the code is filled in for you at sign-up.</li><li>On iPhone, copy the code and paste it into the “Invite code” box at sign-up.</li><li>When you reach level 5 and link your account to Google or Apple, you both get a reward in your mailbox. Guest accounts don't count.</li></ul>
+</main>
+
+<main data-l="az">
+<h1>Tradehold-a dəvət olundun</h1>
+<p>Dostunun dəvət kodu:</p>
+<div class="code" data-code>—</div>
+<div class="btns"><button data-copy>Kodu kopyala</button></div>
+<p class="ok" data-copied hidden>Kopyalandı. Oyunda qeydiyyat zamanı “Dəvət kodu” xanasına yapışdır.</p>
+<div class="btns"><a data-play href="#">Google Play-dən yüklə</a><a data-ios class="soon" href="#">App Store (tezliklə)</a></div>
+<h2>Necə işləyir?</h2>
+<ul><li>Android-də Google Play düyməsi ilə yükləsən, kod qeydiyyat ekranına özü gəlir.</li><li>iPhone-da kodu kopyala və qeydiyyatda “Dəvət kodu” xanasına yapışdır.</li><li>Səviyyə 5 olub hesabını Google və ya Apple-a bağlayanda ikinizə də mükafat poçt qutusuna gəlir. Qonaq hesab sayılmır.</li></ul>
+</main>
+
+<main data-l="de">
+<h1>Du wurdest zu Tradehold eingeladen</h1>
+<p>Der Einladungscode deines Freundes:</p>
+<div class="code" data-code>—</div>
+<div class="btns"><button data-copy>Code kopieren</button></div>
+<p class="ok" data-copied hidden>Kopiert. Füge ihn bei der Anmeldung im Spiel in das Feld „Einladungscode“ ein.</p>
+<div class="btns"><a data-play href="#">Bei Google Play laden</a><a data-ios class="soon" href="#">App Store (bald)</a></div>
+<h2>So funktioniert's</h2>
+<ul><li>Auf Android mit dem Google-Play-Button installieren: Der Code wird bei der Anmeldung automatisch eingetragen.</li><li>Auf dem iPhone den Code kopieren und bei der Anmeldung in „Einladungscode“ einfügen.</li><li>Sobald du Level 5 erreichst und dein Konto mit Google oder Apple verknüpfst, bekommt ihr beide eine Belohnung ins Postfach. Gastkonten zählen nicht.</li></ul>
+</main>
+
+</div>
+<script src="site.js"></script>
+<script>
+(function () {
+  // Kod = oyuncunun ID'si (sadece harf/rakam). Sayfa hicbir veri gondermez, sayac yok.
+  var PKG = 'com.metinakanay.ecommercesim';
+  var IOS = ''; // App Store adresi yayinda eklenecek
+  var raw = new URLSearchParams(location.search).get('c') || '';
+  var code = raw.replace(/[^A-Za-z0-9]/g, '').toUpperCase().slice(0, 16);
+  var shown = code.length > 4 ? code.slice(0, 4) + '-' + code.slice(4) : code || '—';
+  document.querySelectorAll('[data-code]').forEach(function (el) { el.textContent = shown; });
+  var play = 'https://play.google.com/store/apps/details?id=' + PKG +
+    (code ? '&referrer=' + encodeURIComponent('invite=' + code) : '');
+  document.querySelectorAll('[data-play]').forEach(function (a) { a.href = play; });
+  if (IOS) document.querySelectorAll('[data-ios]').forEach(function (a) {
+    a.href = IOS; a.classList.remove('soon'); a.textContent = 'App Store';
+  });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var done = function () {
+        document.querySelectorAll('[data-copied]').forEach(function (p) { p.hidden = false; });
+      };
+      if (navigator.clipboard && code) navigator.clipboard.writeText(code).then(done, done);
+      else done();
+    });
+  });
+})();
+</script>
+</body>
+</html>
