@@ -141,7 +141,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Banka",`<h1>Banka</h1>
 <p>Banka Seviye 6'da açılır. Kredi alabilir ya da paranı faize yatırabilirsin. Faiz oranları her ülkede aynıdır.</p>
 <h2>Kredi</h2>
-<ul><li>Kredi limitin küçük başlar; seviyene ve net varlığına göre büyür. İlk kredide limitin yarısı açıktır (güven %50). Zamanında kapattığın her kredi güveni 15 puan artırır, en çok %150'ye kadar. Ödemezsen limit yarıya iner.</li>
+<ul><li>Kredi limitin küçük başlar; seviyene ve net varlığına göre büyür. Kredi puanın 0'dan başlar ve 0'dayken limitin yarısı açıktır. Zamanında kapattığın her kredi puanı yavaşça doldurur (limitine göre küçük krediler daha az puan verir). Puan 100'e yaklaştıkça limit %150'ye çıkar ve faiz %25'e kadar düşer. Geciktirirsen ya da ödemezsen puan düşer; ödemezsen limit ayrıca yarıya iner.</li>
 <li>Vadeler gerçek gündür (ör. 1, 3, 7 gün) ve faiz baştan bellidir; kısa vade daha ucuzdur.</li>
 <li><b>Otomatik ödeme:</b> Vade dolunca borç kasandan kendiliğinden ödenir, sana bildirim gelir.</li>
 <li><b>Ödenemezse:</b> Kalan borca %10 gecikme cezası eklenir ve 24 saat ek süre tanınır; bildirim gelir.</li>
@@ -187,7 +187,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["VIP, video ve elmas",`<h1>VIP, video ve elmas</h1>
 <p>Tradehold'da oyun parası satılmaz. Kazanmak her zaman senin kararlarına bağlıdır; para harcamak sadece bekleme süresini kısaltır.</p>
 <h2>Videolar (isteğe bağlı)</h2>
-<ul><li>Yoldaki kargonun süresini yarıya indirir.</li><li>Satıştaki ilanın yarısını hemen satar.</li><li>Video bitince üstte kısa bir özet çıkar: kaç dakika kazandın, hemen ne kadar para geldi ve piyasa fiyatından ne kadar fazla sattın.</li></ul>
+<ul><li>Yoldaki kargonun süresini yarıya indirir.</li><li>Satıştaki ilanın yarısını hemen satar.</li><li>Süren araştırmayı 30 dakika kısaltır; 30 dakikadan az kaldıysa bitirir. İki video arası 15 dakika.</li><li>Günlük hediyeyi aldıktan sonra bir video ile aynı hediyeyi bir kez daha alırsın (günde bir).</li><li>Uzun aradan sonra gelen dönüş paketinin süresini bir kez ikiye katlar.</li><li>Video bitince üstte kısa bir özet çıkar: kaç dakika kazandın, hemen ne kadar para geldi ve piyasa fiyatından ne kadar fazla sattın.</li></ul>
 <h2>VIP <span class="tag">Abonelik</span></h2>
 <ul><li>Reklam yok; hızlandırmalar video izlemeden, tek dokunuşla olur.</li><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li>
 <li><b>Piyasa ekranı:</b> Açtığın ülkelerde en çok satanlar, doymuş ürünler, yükselen ve düşenler, son 24 saat ve 1 haftalık ülke ekonomisi. Bu ekran sadece herkesin görebildiği bilgiyi toplar, kâr hesabı yapmaz. VIP olmayan oyuncu kendi ülkesinin ilk 3 satırını görür.</li></ul>
@@ -355,7 +355,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["Bank",`<h1>Bank</h1>
 <p>The bank opens at Level 6. You can take a loan or deposit money for interest. Interest rates are the same in every country.</p>
 <h2>Loans</h2>
-<ul><li>Your credit limit starts small and grows with your level and net worth. On your first loan half the limit is open (trust 50%). Every loan repaid on time adds 15 points of trust, up to 150%. Defaulting halves the limit.</li>
+<ul><li>Your credit limit starts small and grows with your level and net worth. Your credit score starts at 0, and at 0 half the limit is open. Every loan repaid on time fills the score slowly (loans that are small for your limit give fewer points). As the score nears 100 the limit rises to 150% and interest drops by up to 25%. Paying late or defaulting lowers the score; defaulting also halves the limit.</li>
 <li>Terms are real days (e.g. 1, 3, 7 days) and the interest is known up front; shorter terms are cheaper.</li>
 <li><b>Auto-pay:</b> When a loan is due it is paid from your cash automatically and you get a notification.</li>
 <li><b>If it cannot be paid:</b> a 10% late fee is added to the remaining debt and you get 24 hours of extra time, with a notification.</li>
@@ -401,7 +401,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["VIP, videos and gems",`<h1>VIP, videos and gems</h1>
 <p>Tradehold never sells in-game money. Earning always depends on your decisions; spending money only shortens waiting times.</p>
 <h2>Videos (optional)</h2>
-<ul><li>Halve the travel time of a shipment on the road.</li><li>Instantly sell half of a listing.</li><li>After the video a short summary appears at the top: minutes saved, money received now and how much above the market price you sold.</li></ul>
+<ul><li>Halve the travel time of a shipment on the road.</li><li>Instantly sell half of a listing.</li><li>Cut a running research by 30 minutes; if less than 30 minutes are left it finishes. 15 minutes between videos.</li><li>After claiming the daily gift, one video gets you the same gift once more (once a day).</li><li>Double the duration of the welcome-back pack once.</li><li>After the video a short summary appears at the top: minutes saved, money received now and how much above the market price you sold.</li></ul>
 <h2>VIP <span class="tag">Subscription</span></h2>
 <ul><li>No ads; speed-ups work with one tap, without videos.</li><li>Automatic market tracking: your listing price follows the market by itself.</li>
 <li><b>Market screen:</b> best sellers, saturated goods, risers and fallers, and the country economy for the last 24 hours and 1 week in the countries you have opened. It only gathers information everyone can see and does no profit calculation. Non-VIP players see the first 3 rows for their own country.</li></ul>
@@ -569,7 +569,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Bank",`<h1>Bank</h1>
 <p>Bank Səviyyə 6-da açılır. Kredit götürə və ya pulunu faizə qoya bilərsən. Faiz dərəcələri hər ölkədə eynidir.</p>
 <h2>Kredit</h2>
-<ul><li>Kredit limitin kiçik başlayır; səviyyənə və xalis aktivlərinə görə böyüyür. İlk kreditdə limitin yarısı açıqdır (etibar 50%). Vaxtında bağladığın hər kredit etibarı 15 bal artırır, ən çox 150%-ə qədər. Ödəməsən limit yarıya düşür.</li>
+<ul><li>Kredit limitin kiçik başlayır; səviyyənə və xalis aktivlərinə görə böyüyür. Kredit balın 0-dan başlayır və 0-da limitin yarısı açıqdır. Vaxtında bağladığın hər kredit balı yavaş-yavaş doldurur (limitinə görə kiçik kreditlər daha az bal verir). Bal 100-ə yaxınlaşdıqca limit 150%-ə çıxır, faiz 25%-ə qədər düşür. Gecikdirsən və ya ödəməsən bal düşür; ödəməsən limit həm də yarıya düşür.</li>
 <li>Müddətlər real gündür (məs. 1, 3, 7 gün) və faiz əvvəlcədən bəllidir; qısa müddət daha ucuzdur.</li>
 <li><b>Avtomatik ödəniş:</b> Müddət bitəndə borc kassandan özü ödənir, sənə bildiriş gəlir.</li>
 <li><b>Ödənilməsə:</b> Qalan borca 10% gecikmə cəriməsi əlavə olunur və 24 saat əlavə vaxt verilir; bildiriş gəlir.</li>
@@ -615,7 +615,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["VIP, video və almaz",`<h1>VIP, video və almaz</h1>
 <p>Tradehold-da oyun pulu satılmır. Qazanc həmişə sənin qərarlarından asılıdır; pul xərcləmək yalnız gözləmə müddətini qısaldır.</p>
 <h2>Videolar (istəyə bağlı)</h2>
-<ul><li>Yoldakı yükün müddətini yarıya endirir.</li><li>Satışdakı elanın yarısını dərhal satır.</li><li>Video bitəndə yuxarıda qısa xülasə çıxır: neçə dəqiqə qazandın, dərhal nə qədər pul gəldi və bazar qiymətindən nə qədər baha satdın.</li></ul>
+<ul><li>Yoldakı yükün müddətini yarıya endirir.</li><li>Satışdakı elanın yarısını dərhal satır.</li><li>Gedən araşdırmanı 30 dəqiqə qısaldır; 30 dəqiqədən az qalıbsa bitirir. İki video arası 15 dəqiqə.</li><li>Gündəlik hədiyyəni aldıqdan sonra bir video ilə eyni hədiyyəni bir dəfə də alırsan (gündə bir).</li><li>Uzun fasilədən sonra gələn qayıdış paketinin müddətini bir dəfə iki qat edir.</li><li>Video bitəndə yuxarıda qısa xülasə çıxır: neçə dəqiqə qazandın, dərhal nə qədər pul gəldi və bazar qiymətindən nə qədər baha satdın.</li></ul>
 <h2>VIP <span class="tag">Abunəlik</span></h2>
 <ul><li>Reklam yoxdur; sürətləndirmələr video izləmədən, bir toxunuşla olur.</li><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li>
 <li><b>Bazar ekranı:</b> açdığın ölkələrdə ən çox satılanlar, doymuş mallar, qalxan və düşənlər, son 24 saat və 1 həftəlik ölkə iqtisadiyyatı. Bu ekran yalnız hamının görə bildiyi məlumatı toplayır, gəlir hesablamır. VIP olmayan oyunçu öz ölkəsinin ilk 3 sətrini görür.</li></ul>
@@ -783,7 +783,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["Bank",`<h1>Bank</h1>
 <p>Die Bank öffnet ab Level 6. Du kannst einen Kredit aufnehmen oder Geld verzinst anlegen. Die Zinssätze sind in jedem Land gleich.</p>
 <h2>Kredit</h2>
-<ul><li>Dein Kreditrahmen beginnt klein und wächst mit Level und Nettovermögen. Beim ersten Kredit ist die Hälfte frei (Vertrauen 50 %). Jeder pünktlich getilgte Kredit bringt 15 Punkte Vertrauen, bis 150 %. Bei Ausfall halbiert sich der Rahmen.</li>
+<ul><li>Dein Kreditrahmen beginnt klein und wächst mit Level und Nettovermögen. Deine Kreditwürdigkeit startet bei 0, dann ist die Hälfte des Rahmens frei. Jeder pünktlich getilgte Kredit füllt sie langsam (für deinen Rahmen kleine Kredite bringen weniger Punkte). Nahe 100 steigt der Rahmen auf 150 % und der Zins sinkt um bis zu 25 %. Verspätung oder Ausfall senken die Punkte; bei Ausfall halbiert sich zudem der Rahmen.</li>
 <li>Laufzeiten sind echte Tage (z. B. 1, 3, 7 Tage), die Zinsen stehen vorher fest; kürzere Laufzeiten sind günstiger.</li>
 <li><b>Automatische Zahlung:</b> Bei Fälligkeit wird die Schuld automatisch aus deiner Kasse bezahlt, und du bekommst eine Benachrichtigung.</li>
 <li><b>Wenn das nicht reicht:</b> Auf die Restschuld kommen 10 % Verzugsgebühr, und du bekommst 24 Stunden Aufschub, mit Benachrichtigung.</li>
@@ -829,7 +829,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["VIP, Videos und Edelsteine",`<h1>VIP, Videos und Edelsteine</h1>
 <p>In Tradehold wird kein Spielgeld verkauft. Gewinn hängt immer von deinen Entscheidungen ab; Geld auszugeben verkürzt nur Wartezeiten.</p>
 <h2>Videos (freiwillig)</h2>
-<ul><li>Halbieren die Fahrzeit einer Lieferung unterwegs.</li><li>Verkaufen sofort die Hälfte eines Angebots.</li><li>Nach dem Video erscheint oben eine kurze Übersicht: gesparte Minuten, sofort erhaltenes Geld und wie viel über dem Marktpreis du verkauft hast.</li></ul>
+<ul><li>Halbieren die Fahrzeit einer Lieferung unterwegs.</li><li>Verkaufen sofort die Hälfte eines Angebots.</li><li>Verkürzen eine laufende Forschung um 30 Minuten; bei weniger als 30 Minuten ist sie sofort fertig. 15 Minuten zwischen Videos.</li><li>Nach dem Tagesgeschenk bringt ein Video dasselbe Geschenk noch einmal (einmal am Tag).</li><li>Verdoppeln einmal die Dauer des Willkommen-zurück-Pakets.</li><li>Nach dem Video erscheint oben eine kurze Übersicht: gesparte Minuten, sofort erhaltenes Geld und wie viel über dem Marktpreis du verkauft hast.</li></ul>
 <h2>VIP <span class="tag">Abo</span></h2>
 <ul><li>Keine Werbung; Beschleunigungen mit einem Tipp, ohne Video.</li><li>Automatische Marktverfolgung: Dein Angebotspreis folgt dem Markt von selbst.</li>
 <li><b>Markt-Bildschirm:</b> Bestseller, gesättigte Waren, Gewinner und Verlierer sowie die Landeswirtschaft der letzten 24 Stunden und 1 Woche in deinen geöffneten Ländern. Er sammelt nur Informationen, die jeder sehen kann, und rechnet keinen Gewinn aus. Ohne VIP siehst du die ersten 3 Zeilen deines eigenen Landes.</li></ul>
