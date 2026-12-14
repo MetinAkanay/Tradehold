@@ -173,7 +173,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Davet ve paylaşım",`<h1>Davet ve paylaşım</h1>
 <h2>Arkadaş daveti</h2>
 <p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıt olurken isteğe bağlı Davet kodu alanına senin ID'ni yazar. Oyundan paylaştığın davet bağlantısı bir sayfa açar: Android'de bu sayfadan oyunu kuranın kodu kendiliğinden gelir, iPhone'da kodu kopyalayıp yapıştırmak yeterlidir.</p>
-<ul><li>Arkadaşın Seviye 5'e gelip hesabını Google ya da Apple ile bağlayınca ikinize de ödül verilir.</li>
+<ul><li>Arkadaşın Seviye 6'ya gelip hesabını Google ya da Apple ile bağlayınca ikinize de ödül verilir.</li>
 <li>Misafir hesaplar ve aynı telefondaki hesaplar sayılmaz.</li>
 <li>Ödüller posta kutuna düşer; "Al" ile alırsın. 1, 3, 5, 7 ve 10 davette ek kademe ödülleri vardır.</li></ul>
 <h2>Paylaşım etkinliği</h2>
@@ -381,7 +381,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["Invites and sharing",`<h1>Invites and sharing</h1>
 <h2>Invite a friend</h2>
 <p>Your invite code is your player ID. When signing up, your friend enters your ID in the optional Invite code field. The invite link you share from the game opens a page: on Android the code is filled in automatically when the game is installed from that page; on iPhone just copy and paste the code.</p>
-<ul><li>When your friend reaches level 5 and links their account to Google or Apple, you both get a reward.</li>
+<ul><li>When your friend reaches level 6 and links their account to Google or Apple, you both get a reward.</li>
 <li>Guest accounts and accounts on the same phone do not count.</li>
 <li>Rewards land in your mailbox; tap "Claim" to collect them. There are extra tier rewards at 1, 3, 5, 7 and 10 invites.</li></ul>
 <h2>Sharing event</h2>
@@ -589,7 +589,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Dəvət və paylaşım",`<h1>Dəvət və paylaşım</h1>
 <h2>Dost dəvəti</h2>
 <p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyat zamanı istəyə bağlı Dəvət kodu sahəsinə sənin ID-ni yazır. Oyundan paylaşdığın dəvət linki bir səhifə açır: Android-də oyunu bu səhifədən quranın kodu özü gəlir, iPhone-da kodu kopyalayıb yapışdırmaq kifayətdir.</p>
-<ul><li>Dostun 5-ci səviyyəyə çatıb hesabını Google və ya Apple ilə bağlayanda ikinizə də mükafat verilir.</li>
+<ul><li>Dostun 6-cı səviyyəyə çatıb hesabını Google və ya Apple ilə bağlayanda ikinizə də mükafat verilir.</li>
 <li>Qonaq hesablar və eyni telefondakı hesablar sayılmır.</li>
 <li>Mükafatlar poçt qutuna düşür; "Al" ilə götürürsən. 1, 3, 5, 7 və 10 dəvətdə əlavə pillə mükafatları var.</li></ul>
 <h2>Paylaşım tədbiri</h2>
@@ -797,7 +797,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["Einladen und teilen",`<h1>Einladen und teilen</h1>
 <h2>Freunde einladen</h2>
 <p>Dein Einladungscode ist deine Spieler-ID. Bei der Anmeldung trägt dein Freund deine ID in das optionale Feld Einladungscode ein. Der Einladungslink, den du aus dem Spiel teilst, öffnet eine Seite: Unter Android wird der Code automatisch übernommen, wenn das Spiel über diese Seite installiert wird; auf dem iPhone kopierst du den Code einfach und fügst ihn ein.</p>
-<ul><li>Wenn dein Freund Level 5 erreicht und sein Konto mit Google oder Apple verknüpft, bekommt ihr beide eine Belohnung.</li>
+<ul><li>Wenn dein Freund Level 6 erreicht und sein Konto mit Google oder Apple verknüpft, bekommt ihr beide eine Belohnung.</li>
 <li>Gastkonten und Konten auf demselben Telefon zählen nicht.</li>
 <li>Belohnungen landen in deinem Postfach; mit „Abholen“ nimmst du sie. Bei 1, 3, 5, 7 und 10 Einladungen gibt es zusätzliche Stufenbelohnungen.</li></ul>
 <h2>Teilen-Aktion</h2>
