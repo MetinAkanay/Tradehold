@@ -112,7 +112,7 @@ mA:"Händler A",mAS:"Stellt ein Angebot ein",mM:"Spielermarkt",mMS:"Ein Weltmark
 req:["Level 5 + Forschung","Onlineshop-Lizenz des Landes für ausländische Verkäufer","Mit Google oder Apple verknüpftes Konto","Mindest- und Höchstpreis"],
 lv:"Lv",tl:[[1,"Start","Onlineshop, Lager, Pick-up"],[3,"Pick-up-Ladefläche II","800 Plätze"],[4,"Läden","Läden in Bezirken, Wochenaufgaben"],[5,"Markt und Forschung","Spielermarkt, Entwicklungsbaum, Auftragsbrett"],[6,"Bank und Miete","Kredit, Einlage, Tagesmiete"],[8,"Eigene Flotte","Fahrzeuge kaufen, Garage"],[10,"Lkw","4.000 Plätze"],[14,"2. Land und Zug","Gebühr ≈ 200 Tsd. TL"],[15,"Produktion","Anlagen, Fabriken, Rezepte"],[16,"Sattelzug","9.000 Plätze"],[19,"3. Land und Schiff","Gebühr ≈ 2,5 Mio. TL"],[25,"4. Land und Flugzeug","Gebühr ≈ 10 Mio. TL"]],
 prod:"Produktionsketten (Level 15)",raw:"Rohstoff",fac:"Anlage",fab:"Fabrik",out:"Produkt",
-tr0:"Türkei",trS:"Startland · 81 Provinzen",az0:"Aserbaidschan",de0:"Deutschland",gb0:"Vereinigtes Königreich",lvl:"Level {n}",
+tr0:"Türkei",trS:"Startland · 81 Provinzen",az0:"Aserbaidschan",de0:"Deutschland",gb0:"Großbritannien",lvl:"Level {n}",
 steps:["Land öffnen: Onlineshop sofort offen","Lagergenehmigung","Ladengenehmigung"],stepS:"Jeder Schritt kostet etwas und hat eine Wartezeit",
 vid:"Video",vidS:"Kostenlos und freiwillig. Keine Zwangswerbung.",vip:"VIP",vipS:"Monatsabo. Keine Werbung, Beschleunigen mit einem Tippen, automatische Marktbeobachtung.",gem:"Diamanten",gemS:"Fracht sofort liefern, Angebot sofort verkaufen oder VIP freischalten. Spielgeld wird nie verkauft.",
 soon:"Bald"}};

@@ -643,7 +643,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ]};
 
 W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
-["Was ist Tradehold?",`<div class="hero"><div><h1>Günstig kaufen, teuer verkaufen, eine Holding aufbauen.</h1><p>Tradehold ist ein Mehrspieler-Handelsspiel auf den Karten der Türkei, Deutschlands, des Vereinigten Königreichs und Aserbaidschans. Du kaufst Waren aus dem ganzen Land, baust dein Lager und deine Läden auf und verkaufst auf demselben Live-Markt wie echte Spieler.</p><p>Die Preise werden auf dem Server für alle gemeinsam bestimmt, nicht auf deinem Handy. Deine Entscheidungen bewegen den Markt, und der Markt bewegt deinen Gewinn.</p></div><img src="logo.png" alt="Tradehold-Logo"></div>
+["Was ist Tradehold?",`<div class="hero"><div><h1>Günstig kaufen, teuer verkaufen, eine Holding aufbauen.</h1><p>Tradehold ist ein Mehrspieler-Handelsspiel auf den Karten der Türkei, Deutschlands, Großbritanniens und Aserbaidschans. Du kaufst Waren aus dem ganzen Land, baust dein Lager und deine Läden auf und verkaufst auf demselben Live-Markt wie echte Spieler.</p><p>Die Preise werden auf dem Server für alle gemeinsam bestimmt, nicht auf deinem Handy. Deine Entscheidungen bewegen den Markt, und der Markt bewegt deinen Gewinn.</p></div><img src="logo.png" alt="Tradehold-Logo"></div>
 <h2>Das Spielprinzip</h2>
 <div class="cards">
 <a href="#tedarik"><b>Kaufen</b><span>Jedes Produkt wird in jeder Provinz hergestellt. Nah ist teuer, aber schnell; fern ist günstig, aber langsam.</span></a>
@@ -663,7 +663,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Du kannst sofort als Gast starten. Damit dein Fortschritt nie verloren geht, verknüpfe dein Konto am besten mit Google. Für den Handel mit anderen Spielern auf dem Spielermarkt ist ein verknüpftes Konto nötig.</p>
 <div class="tip">Etwas vergessen? Tippe auf das Fragezeichen auf einem Bildschirm, dann wird die Erklärung erneut gezeigt. Die ganze Anleitung findest du unter Einstellungen > Hilfe.</div>
 <h2>Startland</h2>
-<p>Du kannst in der Türkei, in Deutschland, im Vereinigten Königreich oder in Aserbaidschan starten. Die Länder sind gleichwertig: Keines ist leichter oder schwerer. Jedes hat eigene Währung, Karte und Markt.</p>
+<p>Du kannst in der Türkei, in Deutschland, in Großbritannien oder in Aserbaidschan starten. Die Länder sind gleichwertig: Keines ist leichter oder schwerer. Jedes hat eigene Währung, Karte und Markt.</p>
 <h2>Neu anfangen</h2>
 <p>Deine Wahl ist nicht endgültig. In den ersten 72 Stunden kannst du über Einstellungen > Neu anfangen einmal kostenlos neu starten; danach müssen zwischen zwei Neustarts 7 Tage liegen. Solange du Bankschulden hast, ist kein Neustart möglich. Gekauftes VIP und Edelsteine bleiben; Hilfen für neue Spieler gibt es pro Konto und Gerät nur einmal.</p>`],
 ["Kategorien",`<h1>Kategorien</h1>
@@ -758,7 +758,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Die Produktion wird der größte Teil des Spiels. Ein Produkt wird mehrere Rohstoffe und Zwischenprodukte brauchen, zum Beispiel Stoff aus Baumwolle und Farbe aus Blumen für ein T-Shirt. Mit der Zeit bekommt jede Kategorie Produktion.</p>
 <!--v:future-->`],
 ["Länder",`<h1>Länder</h1>
-<p>Es gibt vier Länder: Türkei (Lira), Deutschland (Euro), Vereinigtes Königreich (Pfund) und Aserbaidschan (Manat). Jedes hat eigene Karte, Nachrichten und Markt. Neue Länder kommen mit Updates.</p>
+<p>Es gibt vier Länder: Türkei (Lira), Deutschland (Euro), Großbritannien (Pfund) und Aserbaidschan (Manat). Jedes hat eigene Karte, Nachrichten und Markt. Neue Länder kommen mit Updates.</p>
 <h2>Warum ins Ausland?</h2>
 <p>Jedes Land stellt manche Waren günstig her und kauft andere teuer ein. Eine Ware dort zu verkaufen, wo sie teuer ist, bringt meist etwas mehr als zu Hause; doch wenn sich der Markt bewegt, kann sich der Unterschied schließen oder sogar umkehren. Das Ausland ergänzt dein Heimatland um Markt und Angebotsplätze, es ersetzt es nicht.</p>
 <h2>Ein neues Land eröffnen</h2>
