@@ -1,10 +1,10 @@
 {
 /* Oyun rehberi içeriği. Her dil aynı bölüm sırasını kullanır. Yeni dil eklerken bu nesneye bir anahtar ekle. */
 const W={};
-const IDS=["genel","baslangic","kategoriler","tedarik","depo-dukkan","satis","piyasa","pazar","seviye","gelisim","basarimlar","uretim","ulkeler","vip","yakinda","sss"];
+const IDS=["genel","baslangic","kategoriler","tedarik","depo-dukkan","satis","piyasa","pazar","seviye","gelisim","basarimlar","uretim","ulkeler","doviz","banka","araclar","siralama","davet","vip","yakinda","sss"];
 
 W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
-["Tradehold nedir?",`<div class="hero"><div><h1>Ucuza al, kârla sat, holding ol.</h1><p>Tradehold, Türkiye haritasında geçen çok oyunculu bir ticaret oyunu. Ülkenin dört bir yanından mal alırsın, deponu ve dükkanlarını kurarsın, gerçek oyuncularla aynı canlı piyasada satarsın.</p><p>Fiyatlar telefonunda değil, sunucuda herkes için birlikte belirlenir. Senin kararların piyasayı, piyasa da senin kazancını etkiler.</p></div><img src="logo.png" alt="Tradehold logosu"></div>
+["Tradehold nedir?",`<div class="hero"><div><h1>Ucuza al, kârla sat, holding ol.</h1><p>Tradehold, Türkiye, Almanya, İngiltere ve Azerbaycan haritalarında geçen çok oyunculu bir ticaret oyunu. Ülkenin dört bir yanından mal alırsın, deponu ve dükkanlarını kurarsın, gerçek oyuncularla aynı canlı piyasada satarsın.</p><p>Fiyatlar telefonunda değil, sunucuda herkes için birlikte belirlenir. Senin kararların piyasayı, piyasa da senin kazancını etkiler.</p></div><img src="logo.png" alt="Tradehold logosu"></div>
 <h2>Oyunun özü</h2>
 <div class="cards">
 <a href="#tedarik"><b>Al</b><span>Her ürün her ilde üretilir. Yakın pahalı ama hızlı, uzak ucuz ama yavaş.</span></a>
@@ -22,7 +22,11 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Ardından oyun seni adım adım ilk alışına ve ilk satışına götürür: Tedarik sekmesinden bir ürün seçersin, tedarikçiyi ve adedi belirlersin, mal kargoyla deponuna gelir, Satış sekmesinden fiyatını seçip satışa koyarsın.</p>
 <h2>Hesap</h2>
 <p>Misafir olarak hemen başlayabilirsin. İlerlemen kaybolmasın diye hesabını Google ile bağlaman önerilir. Oyuncu pazarında diğer oyuncularla ticaret için bağlı bir hesap gerekir.</p>
-<div class="tip">Unuttuğun bir şey olursa ekranlardaki soru işaretine dokun, o anlatım tekrar açılır. Rehberin tamamını Ayarlar > Yardım'dan yeniden izleyebilirsin.</div>`],
+<div class="tip">Unuttuğun bir şey olursa ekranlardaki soru işaretine dokun, o anlatım tekrar açılır. Rehberin tamamını Ayarlar > Yardım'dan yeniden izleyebilirsin.</div>
+<h2>Başlangıç ülkesi</h2>
+<p>Türkiye, Almanya, İngiltere ya da Azerbaycan'dan istediğinle başlarsın. Ülkeler eşittir: hiçbiri daha kolay ya da daha zor değildir. Her ülkenin kendi parası, haritası ve piyasası vardır.</p>
+<h2>Baştan başla</h2>
+<p>Seçimin kesin değil. İlk 72 saatte Ayarlar > Baştan başla ile bir kez ücretsiz olarak yeniden başlayabilirsin; sonrasında iki sıfırlama arasında 7 gün beklenir. Bankaya borcun varken sıfırlama yapılamaz. Satın aldığın VIP ve elmaslar kalır; yeni oyuncu yardımları her hesap ve cihaz için sadece bir kez verilir.</p>`],
 ["Kategoriler",`<h1>Kategoriler</h1>
 <p>Oyunda 12 kategori var. Başta birini seçersin; o kategoride alış fiyatın daha düşüktür ve gelişim ağacında sana özel araştırmalar açılır.</p>
 <div class="scroll"><table><tr><th>Kategori</th><th>Kategori</th></tr>
@@ -56,7 +60,9 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Müşteriler malını parça parça alır, para kendiliğinden kasana geçer. İlanın fiyatı sabit kalır ama piyasa oynar: piyasa yükselirse ilanın ucuz kalır ve hızlanır, düşerse yavaşlar. "Piyasaya uyarla" ile fiyatını bugünkü piyasaya göre yeniden ayarlayabilirsin.</p>
 <h2>Yarısını hemen sat</h2>
 <p>Satıştaki bir ilanda kısa bir video izlersen malın yarısı hemen satılır, kalan yarı da yarı sürede biter. Hemen satılan kısım senin fiyatından satılır, ama en fazla piyasanın %10 üstünden.</p>
-<div class="tip">Bu özelliği kullandığın ilan kilitlenir ve kaldırılamaz. Fiyatını da sadece piyasanın o zamandan beri oynadığı kadar, aynı yönde değiştirebilirsin.</div>`],
+<div class="tip">Bu özelliği kullandığın ilan kilitlenir ve kaldırılamaz. Fiyatını da sadece piyasanın o zamandan beri oynadığı kadar, aynı yönde değiştirebilirsin.</div>
+<h2>İlan başına adet</h2>
+<p>Bir ilana başta en fazla 50 adet koyarsın. Gelişim ağacının e-ticaret dalındaki adımlarla bu sınır 500'e kadar çıkar.</p>`],
 ["Canlı piyasa ve haberler",`<h1>Canlı piyasa ve haberler</h1>
 <p>Tradehold'da fiyatlar sunucuda, tüm oyuncular için ortak belirlenir.</p>
 <ul><li>Oyuncular bir ürünü çok satarsa fiyatı düşer, çok alırsa yükselir.</li><li>Her ürün kendi yolunda gider: tişört düşerken şemsiye yükselebilir.</li><li>Oyuncu azken de piyasa boş kalmasın diye fiyatlar hafifçe dalgalanır.</li></ul>
@@ -64,9 +70,14 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Her gün yeni olaylar olur: bir ilde kıtlık, bir üründe talep patlaması gibi. Haberler ekranında bugünün olaylarını ve piyasa raporunu görürsün. Haberi önce okuyan fırsatı önce yakalar.</p>
 <p>Gelir-gider raporunda kendi şirketinin nereden kazanıp nereye harcadığını görebilirsin.</p>`],
 ["Oyuncu pazarı",`<h1>Oyuncu pazarı</h1>
-<p>Seviye 5'te oyuncu pazarı açılır. Burada diğer tüccarların koyduğu ilanlardan mal alır, kendi malını onlara satarsın. Pazarda alıp satmak için o ülkenin oyuncu pazarı lisansı gerekir.</p>
-<ul><li>Pazardan aldığın mal depona gelir. Onu e-ticarette satabilir ya da dükkanının rafına gönderebilirsin.</li><li>Kendi ilanını alamazsın.</li><li>İlan fiyatları belirli bir alt ve üst sınır içinde olmalıdır.</li><li>Oyuncular arası ticaret için hesabın Google (ileride Apple) ile bağlı olmalıdır.</li></ul>
-<div class="tip">Pazarda adil oyun için şüpheli işlemler bir insan tarafından incelenir. Ayrıntı için Kullanım Koşulları'na bak.</div>`],
+<p>Oyuncu pazarı tüm ülkeler için tek bir dünya pazarıdır. Diğer tüccarların ilanlarından mal alır, kendi malını onlara satarsın. Pazarı gelişim ağacının e-ticaret dalından açarsın (Seviye 5'ten sonra).</p>
+<ul><li>Her ilanda satıcının bayrağı ve deposunun bulunduğu şehir görünür.</li>
+<li>Satıcı fiyatı kendi parasıyla koyar; sen fiyatı kendi paranla, bozdurma dahil görürsün. Para çevirmeyi oyun kendisi yapar, ücretsizdir.</li>
+<li>Başka bir ülkedeki oyuncudan almak için o ülkenin e-ticaret lisansın olmalıdır.</li>
+<li>Pazardan aldığın mal depona gelir. Onu e-ticarette satabilir ya da dükkanının rafına gönderebilirsin.</li>
+<li>Kendi ilanını alamazsın. İlan fiyatları piyasa fiyatının belli bir alt ve üst aralığında olmalıdır.</li>
+<li>Oyuncular arası ticaret için hesabın Google ya da Apple ile bağlı olmalıdır.</li></ul>
+<div class="tip">Hep aynı kişiyle alışveriş yapan hesaplar gibi şüpheli işlemler bir insan tarafından incelenir; otomatik ceza verilmez. Ayrıntı için Kullanım Koşulları'na bak.</div>`],
 ["Seviye ve deneyim",`<h1>Seviye ve deneyim</h1>
 <p>Ticaret yaptıkça deneyim puanı (XP) kazanır ve seviye atlarsın. Oyunda 60 seviye var ve ilerleme bilerek yavaş tutulur: imparatorluk birkaç günde değil, haftalar ve aylar içinde kurulur.</p>
 <h2>Deneyim nereden gelir?</h2>
@@ -101,18 +112,65 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Üretim, oyunun en büyük bölümü olacak. Bir ürün birden fazla hammadde ve ara ürün isteyecek; örneğin tişört için pamuktan kumaş, çiçekten boya. Zamanla tüm kategorilere üretim gelecek.</p>
 <!--v:future-->`],
 ["Ülkeler",`<h1>Ülkeler</h1>
-<p>Her şirket Türkiye'de başlar: 81 il ve ilçeleriyle tam harita. Kendi ülkende e-ticaret ve depo hazırdır.</p>
-<p>Seviye atladıkça yurt dışı pazarlarına açılırsın. Yabancı pazarda fiyatlar daha yüksektir ama gümrük ve komisyon da vardır.</p>
-<div class="scroll"><table><tr><th>Ülke</th><th>Açılış seviyesi</th></tr><tr><td>Azerbaycan</td><td>8</td></tr><tr><td>Almanya</td><td>10</td></tr><tr><td>İngiltere</td><td>15</td></tr></table></div>
-<h2>Dört adım</h2>
-<p>Her ülke sırayla açılır: ülkeye giriş, e-ticaret lisansı, depo izni, dükkan izni. Her adımın bir bedeli ve bekleme süresi vardır; süre dolunca izin kendiliğinden gelir.</p>
-<div class="tip">Yeni ülkeler güncellemelerle eklenir.</div>`],
+<p>Oyunda dört ülke var: Türkiye (TL), Almanya (Euro), İngiltere (Sterlin) ve Azerbaycan (Manat). Her birinin kendi haritası, haberleri ve piyasası vardır. Yeni ülkeler güncellemelerle eklenir.</p>
+<h2>Neden yurt dışı?</h2>
+<p>Her ülke bazı ürünleri ucuza üretir, bazılarını pahalıya alır. Bir ülkede ucuz olan ürünü pahalı olduğu ülkede satmak genelde evde satmaktan biraz daha kârlıdır; ama piyasa oynadıkça bu fark kapanabilir, hatta tersine dönebilir. Yurt dışı ana ülkenin yerine değil yanına ek pazar ve ek ilan yeri açar.</p>
+<h2>Yeni ülke açmak</h2>
+<div class="scroll"><table><tr><th>Kaçıncı ülken</th><th>Seviye</th><th>Bedel (yaklaşık, TL karşılığı)</th></tr><tr><td>2.</td><td>14</td><td>200 bin</td></tr><tr><td>3.</td><td>19</td><td>2,5 milyon</td></tr><tr><td>4.</td><td>25</td><td>10 milyon</td></tr></table></div>
+<p>Bedel kendi paranla ödenir ve her ülkenin parasında aynı değerdir. Ülke açılınca o ülkede e-ticaret hemen açılır; depo ve dükkan izinleri sonra gelir.</p>
+<h2>Mal nasıl gider?</h2>
+<ul><li><b>Doğrudan satış:</b> Depo açmadan, kendi ülkendeki depodan o ülkenin e-ticaretinde satabilirsin. Gümrük ve yol ücreti satıştan kesilir, teslim daha uzun sürer.</li>
+<li><b>Depodan depoya sevk:</b> O ülkede depo açınca malı topluca gönderir, orada yerel olarak satarsın. Adet başına daha kârlıdır; ilk parti yavaş gelir.</li></ul>
+<p>Uluslararası taşıma ücreti mal değerinin küçük bir yüzdesidir ve mesafeyle artar. Uçak çok daha hızlı ama daha pahalıdır.</p>
+<div class="tip">Yabancı satıcılar bir ülkenin yerli piyasasını ancak sınırlı ölçüde etkileyebilir. Hiçbir ülkenin dengesi dışarıdan bozulamaz.</div>`],
+["Döviz",`<h1>Döviz</h1>
+<p>TL, Euro, Sterlin ve Manat oyunda birbirine yakın değerlerdedir (gerçek hayattaki kurlar değil). Kurlar canlıdır: zamanla ve oyuncuların alış-satışıyla oynar, bazen biri diğerini geçer, ama hep ortalama bir değer çevresinde kalır.</p>
+<ul><li>Banka ekranındaki Döviz bölümünde her paranın senin paranla grafiğini görürsün.</li>
+<li>Para bozdururken küçük bir alış-satış farkı vardır. Çok büyük tutarları kısa sürede bozdurmak ek fark doğurur.</li>
+<li>Çok alınan para değer kazanır, çok satılan değer kaybeder. Etkiyi tek kişinin tutarı değil, o paranın toplam hacmi içindeki payı belirler.</li>
+<li>Kurların nereye gideceğini kimse önceden bilemez; hesap sunucuda yapılır.</li></ul>
+<div class="tip">Döviz bekletmek bazen kazandırabilir, ama ticaret her zaman daha kârlıdır.</div>`],
+["Banka",`<h1>Banka</h1>
+<p>Banka, gelişim yolunda erken açılır. Kredi alabilir ya da paranı faize yatırabilirsin. Faiz oranları her ülkede aynıdır.</p>
+<h2>Kredi</h2>
+<ul><li>Kredi limitin küçük başlar; seviyene ve net varlığına göre büyür. Zamanında kapattığın her kredi limitini biraz artırır.</li>
+<li>Vadeler gerçek gündür (ör. 1, 3, 7 gün) ve faiz baştan bellidir; kısa vade daha ucuzdur.</li>
+<li><b>Otomatik ödeme:</b> Vade dolunca borç kasandan kendiliğinden ödenir, sana bildirim gelir.</li>
+<li><b>Ödenemezse:</b> Kalan borca %10 gecikme cezası eklenir ve 24 saat ek süre tanınır; bildirim gelir.</li>
+<li>Ek süre de dolarsa depodaki malın ucuza satılarak borca sayılır; kalan borç gelirinden kesilir.</li></ul>
+<h2>Mevduat</h2>
+<p>Paranı 24 saat kilitli olarak faize yatırabilirsin. Faiz düşüktür; ticaret her zaman daha kârlıdır.</p>
+<h2>Geçmiş ve grafik</h2>
+<p>Banka ekranındaki Geçmiş sekmesinde borcunu ve birikimini grafik olarak, aldığın kredileri, ödemeleri ve mevduatlarını tek listede görürsün.</p>
+<div class="tip">Bankaya borcun varken Baştan başla kullanılamaz.</div>`],
+["Araçlar ve garajlar",`<h1>Araçlar ve garajlar</h1>
+<p>Başta mallarını kargo şirketi taşır. Seviye atladıkça günlük kiralık araç tutabilir, sonra kendi aracını alabilirsin.</p>
+<ul><li><b>Kargo şirketi:</b> Hep hazırdır; sefer ücreti ve km başı ücret ödersin.</li>
+<li><b>Kiralık araç:</b> Günlük kira ödersin, seferlerde sadece yakıt ödersin.</li>
+<li><b>Kendi aracın:</b> Bir kez satın alırsın, seferlerde yakıt ve bakım ödersin. Satarsan bedelinin bir kısmını geri alırsın.</li></ul>
+<p>Araçlar garajda durur: tırlar garajda, trenler tren deposunda, gemiler tersanede, uçaklar hangarda. Garajı günlük kirayla tutabilir ya da satın alabilirsin. Her garajın sınırlı yeri vardır.</p>
+<h2>Taşıma seçimi</h2>
+<p>Mal alırken ve depolar arası sevk yaparken kargo şirketi, kiralık aracın ya da kendi aracın arasından seçersin. Araçlar ekranında her aracın km başı ücreti, günlük kirası ve yakıtı açıkça yazar; hangisinin sana uygun olduğunu sen hesaplarsın.</p>
+<p>Ülkeler arası sevkte tren, gemi ve uçak da kullanılabilir; her birinin küçük, orta ve büyük boyu vardır.</p>`],
+["Sıralama",`<h1>Sıralama</h1>
+<p>Dört sıralama vardır: dünya zenginlik, dünya seviye, ülke zenginlik ve ülke seviye. Ana sıralama dünya zenginliğidir.</p>
+<p>Zenginlik, net varlığındır: nakit paran, depodaki, yoldaki ve satıştaki malın, araçların, depoların ve dükkanların. Farklı paralar ortak oyun değeriyle karşılaştırılır, böylece hangi ülkeden oynadığın sıranı değiştirmez.</p>
+<div class="tip">Her sıralamada ilk 100 tüccar görünür.</div>`],
+["Davet ve paylaşım",`<h1>Davet ve paylaşım</h1>
+<h2>Arkadaş daveti</h2>
+<p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıttan sonra senin ID'ni davet koduna yazar.</p>
+<ul><li>Arkadaşın Seviye 5'e gelip hesabını Google ya da Apple ile bağlayınca ikinize de ödül verilir.</li>
+<li>Misafir hesaplar ve aynı telefondaki hesaplar sayılmaz.</li>
+<li>Ödüller posta kutuna düşer; "Al" ile alırsın. 1, 3, 5, 7 ve 10 davette ek kademe ödülleri vardır.</li></ul>
+<h2>Paylaşım etkinliği</h2>
+<p>Oyunu sosyal medyada hazır metinle paylaşıp @tradeholdgame hesabını etiketlersen, paylaşımını gördüğümüzde ödülünü ID'ne göndeririz. Bu etkinlik süreklidir.</p>`],
 ["VIP, video ve elmas",`<h1>VIP, video ve elmas</h1>
 <p>Tradehold'da oyun parası satılmaz. Kazanmak her zaman senin kararlarına bağlıdır; para harcamak sadece bekleme süresini kısaltır.</p>
 <h2>Videolar (isteğe bağlı)</h2>
 <ul><li>Yoldaki kargonun süresini yarıya indirir.</li><li>Satıştaki ilanın yarısını hemen satar.</li></ul>
 <h2>VIP <span class="tag">Abonelik</span></h2>
-<ul><li>Reklam yok; hızlandırmalar video izlemeden, tek dokunuşla olur.</li><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li></ul>
+<ul><li>Reklam yok; hızlandırmalar video izlemeden, tek dokunuşla olur.</li><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li>
+<li><b>Piyasa ekranı:</b> Açtığın ülkelerde en çok satanlar, doymuş ürünler, yükselen ve düşenler, son 24 saat ve 1 haftalık ülke ekonomisi. Bu ekran sadece herkesin görebildiği bilgiyi toplar, kâr hesabı yapmaz. VIP olmayan oyuncu kendi ülkesinin ilk 3 satırını görür.</li></ul>
 <p>İlanlarını kendin takip edersen aynı kazancı VIP olmadan da alırsın.</p>
 <h2>Elmas</h2>
 <p>Elmasla yoldaki kargoyu hemen getirebilir, ilandaki malı hemen satabilir ya da VIP açabilirsin. Elmasla oyun parası alınmaz. Elmas paketleri mağazaya eklendiğinde fiyatlar uygulama içinde gösterilir.</p>
@@ -123,7 +181,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <a href="#yakinda"><b>Franchise <span class="tag">Yakında</span></b><span>Markanı başkalarına aç. Onlar işletir, sen pay alırsın.</span></a>
 <a href="#yakinda"><b>Yeni ülkeler <span class="tag">Yakında</span></b><span>Her ülkenin fiyatı ve talebi farklı.</span></a>
 <a href="#yakinda"><b>Yeni üretim hatları <span class="tag">Yakında</span></b><span>Hammaddeden rafa kendi zincirin.</span></a>
-<a href="#yakinda"><b>Araç filosu ve kargo <span class="tag">Yakında</span></b><span>Kendi araçlarını al, başkalarının yükünü taşı.</span></a>
+<a href="#yakinda"><b>Taşımacılık işi <span class="tag">Yakında</span></b><span>Araçlarınla başkalarının yükünü taşı.</span></a>
 <a href="#yakinda"><b>Bayilik <span class="tag">Yakında</span></b><span>Bir markanın bölge bayisi ol.</span></a>
 <a href="#yakinda"><b>Ortaklık <span class="tag">Yakında</span></b><span>Başka tüccarlarla birlikte büyük işler yap.</span></a>
 </div>`],
@@ -133,11 +191,13 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>İlerlemem kaybolur mu?</h2><p>Misafir hesap cihaza bağlıdır (telefon ya da tablet). Hesabını Google ile bağlarsan ilerlemen hesabında saklanır.</p>
 <h2>Satın aldığım VIP veya elmas görünmüyor.</h2><p>Ayarlar'daki "Satın alımları geri yükle" düğmesini dene. Olmazsa <a href="support.html">Destek</a> sayfasından bize yaz.</p>
 <h2>Hesabımı nasıl silerim?</h2><p>Ayarlar > Hesabımı sil. Ayrıntı: <a href="delete-account.html">Hesap silme</a>.</p>
-<h2>Bir hata buldum ya da önerim var.</h2><p>Oyundaki destek sohbetinden ya da <a href="support.html">Destek</a> sayfasındaki e-postadan bize ulaş.</p>`]
+<h2>Bir hata buldum ya da önerim var.</h2><p>Oyundaki destek sohbetinden ya da <a href="support.html">Destek</a> sayfasındaki e-postadan bize ulaş.</p>
+<h2>Başka ülkeden başlarsam dezavantajlı olur muyum?</h2><p>Hayır. Ülkeler eşittir ve sıralama ortak oyun değeriyle yapılır.</p>
+<h2>Kredimi ödeyemezsem ne olur?</h2><p>%10 gecikme cezası eklenir ve 24 saat ek süre verilir. Ayrıntı: Banka bölümü.</p>`]
 ]};
 
 W.en={side:"Sections",prev:"Previous",next:"Next",s:[
-["What is Tradehold?",`<div class="hero"><div><h1>Buy low, sell high, build a holding.</h1><p>Tradehold is a multiplayer trading game set on the map of Türkiye. Source goods from all over the country, build your warehouse and shops, and sell in the same live market as real players.</p><p>Prices are set on the server for everyone together, not on your phone. Your choices move the market, and the market moves your profit.</p></div><img src="logo.png" alt="Tradehold logo"></div>
+["What is Tradehold?",`<div class="hero"><div><h1>Buy low, sell high, build a holding.</h1><p>Tradehold is a multiplayer trading game set on the maps of Türkiye, Germany, the UK and Azerbaijan. Source goods from all over the country, build your warehouse and shops, and sell in the same live market as real players.</p><p>Prices are set on the server for everyone together, not on your phone. Your choices move the market, and the market moves your profit.</p></div><img src="logo.png" alt="Tradehold logo"></div>
 <h2>The core loop</h2>
 <div class="cards">
 <a href="#tedarik"><b>Buy</b><span>Every product is made in every province. Near is pricey but fast, far is cheap but slow.</span></a>
@@ -155,7 +215,11 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>The game then walks you through your first purchase and sale: pick a product in Supply, choose a supplier and quantity, the goods ship to your warehouse, and you list them in Sales at the price you choose.</p>
 <h2>Account</h2>
 <p>You can start right away as a guest. Linking your account to Google is recommended so you never lose progress. Trading with other players on the player market needs a linked account.</p>
-<div class="tip">Forgot something? Tap the question mark on a screen to replay that guide. You can replay the whole guide from Settings > Help.</div>`],
+<div class="tip">Forgot something? Tap the question mark on a screen to replay that guide. You can replay the whole guide from Settings > Help.</div>
+<h2>Starting country</h2>
+<p>You can start in Türkiye, Germany, the United Kingdom or Azerbaijan. The countries are equal: none is easier or harder. Each has its own currency, map and market.</p>
+<h2>Start over</h2>
+<p>Your choice is not final. In the first 72 hours you can start over once for free from Settings > Start over; after that, 7 days must pass between resets. You cannot reset while you owe the bank. Purchased VIP and gems stay; new-player help is given only once per account and device.</p>`],
 ["Categories",`<h1>Categories</h1>
 <p>There are 12 categories. You pick one at the start: you buy cheaper there and unlock research made for your sector.</p>
 <div class="scroll"><table><tr><th>Category</th><th>Category</th></tr>
@@ -189,7 +253,9 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Customers buy your goods a few at a time and the money goes into your safe automatically. Your listing price stays fixed while the market moves: if the market rises your listing looks cheap and speeds up; if it falls it slows down. Use "Match market" to reset the price to today's market.</p>
 <h2>Sell half now</h2>
 <p>Watch a short video on a listing and half the goods sell immediately; the other half sells in half the time. The instant half sells at your price, capped at 10% above the market.</p>
-<div class="tip">A listing that used this feature is locked and cannot be removed. You can only move its price as far as the market has moved since then, in the same direction.</div>`],
+<div class="tip">A listing that used this feature is locked and cannot be removed. You can only move its price as far as the market has moved since then, in the same direction.</div>
+<h2>Units per listing</h2>
+<p>At first a listing holds up to 50 units. Steps in the e-commerce branch of the tech tree raise this up to 500.</p>`],
 ["Live market and news",`<h1>Live market and news</h1>
 <p>In Tradehold prices are set on the server and shared by all players.</p>
 <ul><li>When players sell a lot of a product its price falls; when they buy a lot it rises.</li><li>Each product moves its own way: T-shirts can fall while umbrellas rise.</li><li>Prices also drift gently so the market stays alive when few players are online.</li></ul>
@@ -197,9 +263,14 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>New events happen every day, such as a shortage in a province or a demand boom for a product. The News screen shows today's events and the market report. Whoever reads the news first catches the opportunity first.</p>
 <p>The income and expense report shows where your company earns and spends.</p>`],
 ["Player market",`<h1>Player market</h1>
-<p>The player market opens at level 5. Buy goods from other traders' listings and sell your own to them. Trading there needs that country's player market licence.</p>
-<ul><li>Goods you buy arrive at your warehouse. Sell them online or send them to your shop shelves.</li><li>You cannot buy your own listing.</li><li>Listing prices must stay within a lower and an upper limit.</li><li>Trading between players needs an account linked to Google (Apple later).</li></ul>
-<div class="tip">For fair play, suspicious trades are reviewed by a person. See the Terms of Use for details.</div>`],
+<p>The player market is a single world market for all countries. You buy from other traders' listings and sell your own goods to them. You unlock it in the e-commerce branch of the tech tree (after level 5).</p>
+<ul><li>Each listing shows the seller's flag and the city of their warehouse.</li>
+<li>Sellers set prices in their own currency; you see the price in yours, conversion included. The game converts for you, free of charge.</li>
+<li>To buy from a player in another country you need that country's e-commerce license.</li>
+<li>Goods you buy arrive at your warehouse. You can sell them online or send them to a shop shelf.</li>
+<li>You cannot buy your own listing. Listing prices must stay within a range around the market price.</li>
+<li>Trading with other players requires an account linked to Google or Apple.</li></ul>
+<div class="tip">Suspicious activity, such as accounts that always trade with the same person, is reviewed by a human; there are no automatic penalties. See the Terms of Use for details.</div>`],
 ["Levels and XP",`<h1>Levels and XP</h1>
 <p>Trading earns you experience points (XP), and XP raises your level. There are 60 levels and progress is deliberately slow: an empire is built over weeks and months, not a few days.</p>
 <h2>Where does XP come from?</h2>
@@ -234,31 +305,78 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Production will become the biggest part of the game. A product will need several raw materials and intermediate goods, for example fabric from cotton and dye from flowers for a T-shirt. Over time every category will get production.</p>
 <!--v:future-->`],
 ["Countries",`<h1>Countries</h1>
-<p>Every company starts in Türkiye, with the full map of 81 provinces and their districts. At home, e-commerce and your warehouse are ready.</p>
-<p>As you level up you can expand into foreign markets. Prices there are higher, but customs and commission apply.</p>
-<div class="scroll"><table><tr><th>Country</th><th>Opens at level</th></tr><tr><td>Azerbaijan</td><td>8</td></tr><tr><td>Germany</td><td>10</td></tr><tr><td>United Kingdom</td><td>15</td></tr></table></div>
-<h2>Four steps</h2>
-<p>Each country opens in order: market entry, e-commerce licence, warehouse permit, shop permit. Each step has a cost and a waiting time; the permit arrives by itself when the time is up.</p>
-<div class="tip">New countries are added with updates.</div>`],
+<p>There are four countries: Türkiye (lira), Germany (euro), the United Kingdom (pound) and Azerbaijan (manat). Each has its own map, news and market. New countries arrive with updates.</p>
+<h2>Why go abroad?</h2>
+<p>Every country produces some goods cheaply and buys others at a high price. Selling a product where it is expensive is usually a little more profitable than selling at home, but as the market moves the gap can close or even reverse. Going abroad adds market and listing room next to your home country; it does not replace it.</p>
+<h2>Opening a new country</h2>
+<div class="scroll"><table><tr><th>Your country no.</th><th>Level</th><th>Cost (approx., in lira)</th></tr><tr><td>2nd</td><td>14</td><td>200 thousand</td></tr><tr><td>3rd</td><td>19</td><td>2.5 million</td></tr><tr><td>4th</td><td>25</td><td>10 million</td></tr></table></div>
+<p>You pay in your own currency and the cost has the same value in every currency. Once a country opens, online selling there opens immediately; warehouse and shop permits come later.</p>
+<h2>How do goods travel?</h2>
+<ul><li><b>Direct sales:</b> Without a warehouse there, you sell online in that country straight from your home warehouse. Customs and transport are deducted from the sale and delivery takes longer.</li>
+<li><b>Warehouse to warehouse:</b> With a warehouse there, you ship goods in bulk and sell locally. This earns more per unit; the first batch arrives slowly.</li></ul>
+<p>International transport costs a small percentage of the goods' value and grows with distance. Air is much faster but more expensive.</p>
+<div class="tip">Foreign sellers can affect a country's local market only to a limited degree. No country's balance can be broken from outside.</div>`],
+["Currency exchange",`<h1>Currency exchange</h1>
+<p>In the game, the lira, euro, pound and manat have values close to each other (not real-world rates). Rates are live: they move over time and with players' buying and selling, sometimes one overtakes another, but they always stay around an average value.</p>
+<ul><li>The Exchange section of the Bank screen shows a chart of every currency against yours.</li>
+<li>Exchanging has a small buy-sell spread. Exchanging very large amounts in a short time adds an extra spread.</li>
+<li>A currency that is bought a lot gains value; one that is sold a lot loses value. What counts is the share of that currency's total volume, not one person's amount.</li>
+<li>No one can know in advance where rates will go; they are calculated on the server.</li></ul>
+<div class="tip">Holding currency can sometimes pay off, but trading is always more profitable.</div>`],
+["Bank",`<h1>Bank</h1>
+<p>The bank opens early in your progress. You can take a loan or deposit money for interest. Interest rates are the same in every country.</p>
+<h2>Loans</h2>
+<ul><li>Your credit limit starts small and grows with your level and net worth. Every loan you repay on time raises your limit a little.</li>
+<li>Terms are real days (e.g. 1, 3, 7 days) and the interest is known up front; shorter terms are cheaper.</li>
+<li><b>Auto-pay:</b> When a loan is due it is paid from your cash automatically and you get a notification.</li>
+<li><b>If it cannot be paid:</b> a 10% late fee is added to the remaining debt and you get 24 hours of extra time, with a notification.</li>
+<li>If the extra time also runs out, goods in your warehouse are sold cheaply towards the debt; any remaining debt is taken from your income.</li></ul>
+<h2>Deposits</h2>
+<p>You can lock money for 24 hours to earn interest. The rate is low; trading is always more profitable.</p>
+<h2>History and chart</h2>
+<p>The History tab of the Bank screen shows your debt and savings on a chart, and your loans, payments and deposits in one list.</p>
+<div class="tip">You cannot use Start over while you owe the bank.</div>`],
+["Vehicles and garages",`<h1>Vehicles and garages</h1>
+<p>At first a cargo company carries your goods. As you level up you can rent a vehicle by the day, and later buy your own.</p>
+<ul><li><b>Cargo company:</b> always available; you pay a trip fee and a per-km fee.</li>
+<li><b>Rented vehicle:</b> you pay a daily rent and only fuel on trips.</li>
+<li><b>Own vehicle:</b> you buy it once and pay fuel and maintenance on trips. If you sell it, you get part of the price back.</li></ul>
+<p>Vehicles are kept in garages: trucks in a garage, trains in a rail depot, ships in a shipyard, planes in a hangar. You can rent a garage by the day or buy it. Each garage has limited space.</p>
+<h2>Choosing transport</h2>
+<p>When buying goods and when shipping between warehouses, you choose the cargo company, your rented vehicle or your own vehicle. The Vehicles screen clearly shows each vehicle's per-km fee, daily rent and fuel; you work out which one suits you.</p>
+<p>For shipments between countries you can also use trains, ships and planes, each in small, medium and large sizes.</p>`],
+["Leaderboards",`<h1>Leaderboards</h1>
+<p>There are four leaderboards: world wealth, world level, country wealth and country level. The main one is world wealth.</p>
+<p>Wealth is your net worth: your cash, your goods in warehouses, on the road and on sale, your vehicles, warehouses and shops. Different currencies are compared by a common game value, so the country you play from does not change your rank.</p>
+<div class="tip">Each leaderboard shows the top 100 traders.</div>`],
+["Invites and sharing",`<h1>Invites and sharing</h1>
+<h2>Invite a friend</h2>
+<p>Your invite code is your player ID. After signing up, your friend enters your ID as their invite code.</p>
+<ul><li>When your friend reaches level 5 and links their account to Google or Apple, you both get a reward.</li>
+<li>Guest accounts and accounts on the same phone do not count.</li>
+<li>Rewards land in your mailbox; tap "Claim" to collect them. There are extra tier rewards at 1, 3, 5, 7 and 10 invites.</li></ul>
+<h2>Sharing event</h2>
+<p>Share the game on social media with the ready-made text and tag @tradeholdgame; when we see your post, we send your reward to your ID. This event is ongoing.</p>`],
 ["VIP, videos and gems",`<h1>VIP, videos and gems</h1>
-<p>Tradehold never sells in-game money. Winning always depends on your decisions; spending only shortens waiting.</p>
+<p>Tradehold never sells in-game money. Earning always depends on your decisions; spending money only shortens waiting times.</p>
 <h2>Videos (optional)</h2>
-<ul><li>Halve the remaining time of a shipment on the road.</li><li>Sell half of a listing immediately.</li></ul>
+<ul><li>Halve the travel time of a shipment on the road.</li><li>Instantly sell half of a listing.</li></ul>
 <h2>VIP <span class="tag">Subscription</span></h2>
-<ul><li>No ads; speed-ups happen with one tap, no video.</li><li>Auto market tracking: your listing price follows the market by itself.</li></ul>
-<p>If you track your listings yourself you earn the same without VIP.</p>
+<ul><li>No ads; speed-ups work with one tap, without videos.</li><li>Automatic market tracking: your listing price follows the market by itself.</li>
+<li><b>Market screen:</b> best sellers, saturated goods, risers and fallers, and the country economy for the last 24 hours and 1 week in the countries you have opened. It only gathers information everyone can see and does no profit calculation. Non-VIP players see the first 3 rows for their own country.</li></ul>
+<p>If you track your listings yourself, you can earn the same without VIP.</p>
 <h2>Gems</h2>
-<p>Gems can deliver a shipment instantly, sell a listing instantly, or unlock VIP. Gems never buy in-game money. When gem packs are added, prices are shown in the app.</p>
-<p>Subscription and purchase rules are in the <a href="terms.html#abonelik">Terms of Use</a>.</p>`],
+<p>With gems you can deliver a shipment instantly, sell a listing instantly or get VIP. Gems cannot buy in-game money. When gem packs are added to the store, prices are shown in the app.</p>
+<p>Subscription and purchase rules are on the <a href="terms.html#abonelik">Terms of Use</a> page.</p>`],
 ["Coming soon",`<h1>Coming soon</h1>
-<p>Big systems on the roadmap. In the game, tap "I want this" under Profile > Coming soon; players set the priority.</p>
+<p>The big systems on our roadmap. In the game, go to Profile > Coming soon and tap "I want this" to tell us which you want; players set the priority.</p>
 <div class="cards">
 <a href="#yakinda"><b>Franchise <span class="tag">Soon</span></b><span>Open your brand to others. They run it, you take a share.</span></a>
-<a href="#yakinda"><b>New countries <span class="tag">Soon</span></b><span>Each with its own prices and demand.</span></a>
-<a href="#yakinda"><b>New production lines <span class="tag">Soon</span></b><span>Your chain from raw goods to shelf.</span></a>
-<a href="#yakinda"><b>Fleet and cargo <span class="tag">Soon</span></b><span>Own vehicles and carry other traders' loads.</span></a>
-<a href="#yakinda"><b>Dealership <span class="tag">Soon</span></b><span>Become a brand's regional dealer.</span></a>
-<a href="#yakinda"><b>Partnership <span class="tag">Soon</span></b><span>Team up with other traders.</span></a>
+<a href="#yakinda"><b>New countries <span class="tag">Soon</span></b><span>Every country has different prices and demand.</span></a>
+<a href="#yakinda"><b>New production lines <span class="tag">Soon</span></b><span>Your own chain from raw material to shelf.</span></a>
+<a href="#yakinda"><b>Haulage business <span class="tag">Soon</span></b><span>Carry other traders' loads with your vehicles.</span></a>
+<a href="#yakinda"><b>Dealerships <span class="tag">Soon</span></b><span>Become a brand's regional dealer.</span></a>
+<a href="#yakinda"><b>Partnerships <span class="tag">Soon</span></b><span>Do big deals together with other traders.</span></a>
 </div>`],
 ["FAQ",`<h1>Frequently asked questions</h1>
 <h2>Can I play offline?</h2><p>No, the game needs internet. But your listings keep selling while you are away.</p>
@@ -266,11 +384,13 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Will I lose my progress?</h2><p>A guest account is tied to the device (phone or tablet). Link your account to Google and your progress is kept with your account.</p>
 <h2>My VIP or gems are missing.</h2><p>Try "Restore purchases" in Settings. If that does not help, write to us from the <a href="support.html">Support</a> page.</p>
 <h2>How do I delete my account?</h2><p>Settings > Delete my account. Details: <a href="delete-account.html">Account deletion</a>.</p>
-<h2>I found a bug or have an idea.</h2><p>Use the in-game support chat or the email on the <a href="support.html">Support</a> page.</p>`]
+<h2>I found a bug or have an idea.</h2><p>Use the in-game support chat or the email on the <a href="support.html">Support</a> page.</p>
+<h2>Am I at a disadvantage if I start in another country?</h2><p>No. The countries are equal and rankings use a common game value.</p>
+<h2>What happens if I can't repay a loan?</h2><p>A 10% late fee is added and you get 24 extra hours. Details: the Bank section.</p>`]
 ]};
 
 W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
-["Tradehold nədir?",`<div class="hero"><div><h1>Ucuz al, qazancla sat, holdinq qur.</h1><p>Tradehold Türkiyə xəritəsində keçən çoxoyunçulu ticarət oyunudur. Ölkənin hər yerindən mal alırsan, anbarını və mağazalarını qurursan, real oyunçularla eyni canlı bazarda satırsan.</p><p>Qiymətlər telefonunda deyil, serverdə hamı üçün birlikdə müəyyən olunur. Sənin qərarların bazara, bazar da qazancına təsir edir.</p></div><img src="logo.png" alt="Tradehold loqosu"></div>
+["Tradehold nədir?",`<div class="hero"><div><h1>Ucuz al, qazancla sat, holdinq qur.</h1><p>Tradehold Türkiyə, Almaniya, Birləşmiş Krallıq və Azərbaycan xəritələrində keçən çoxoyunçulu ticarət oyunudur. Ölkənin hər yerindən mal alırsan, anbarını və mağazalarını qurursan, real oyunçularla eyni canlı bazarda satırsan.</p><p>Qiymətlər telefonunda deyil, serverdə hamı üçün birlikdə müəyyən olunur. Sənin qərarların bazara, bazar da qazancına təsir edir.</p></div><img src="logo.png" alt="Tradehold loqosu"></div>
 <h2>Oyunun mahiyyəti</h2>
 <div class="cards">
 <a href="#tedarik"><b>Al</b><span>Hər məhsul hər ildə istehsal olunur. Yaxın baha, amma sürətli; uzaq ucuz, amma yavaşdır.</span></a>
@@ -288,7 +408,11 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Sonra oyun səni addım-addım ilk alışına və ilk satışına aparır: Təchizat bölməsində məhsul seçirsən, təchizatçını və sayı müəyyən edirsən, mal anbarına gəlir, Satış bölməsində qiyməti seçib satışa qoyursan.</p>
 <h2>Hesab</h2>
 <p>Qonaq kimi dərhal başlaya bilərsən. İrəliləyişin itməsin deyə hesabını Google ilə bağlamağın tövsiyə olunur. Oyunçu bazarında ticarət üçün bağlı hesab lazımdır.</p>
-<div class="tip">Nəyisə unutsan, ekrandakı sual işarəsinə toxun, o izah yenidən açılır. Bütün bələdçini Ayarlar > Kömək bölməsindən yenidən izləyə bilərsən.</div>`],
+<div class="tip">Nəyisə unutsan, ekrandakı sual işarəsinə toxun, o izah yenidən açılır. Bütün bələdçini Ayarlar > Kömək bölməsindən yenidən izləyə bilərsən.</div>
+<h2>Başlanğıc ölkəsi</h2>
+<p>Türkiyə, Almaniya, Birləşmiş Krallıq və ya Azərbaycandan istədiyinlə başlaya bilərsən. Ölkələr bərabərdir: heç biri daha asan və ya daha çətin deyil. Hər ölkənin öz pulu, xəritəsi və bazarı var.</p>
+<h2>Yenidən başla</h2>
+<p>Seçimin qəti deyil. İlk 72 saatda Parametrlər > Yenidən başla ilə bir dəfə pulsuz yenidən başlaya bilərsən; sonra iki sıfırlama arasında 7 gün gözləmək lazımdır. Banka borcun olanda sıfırlama mümkün deyil. Aldığın VIP və almazlar qalır; yeni oyunçu yardımı hər hesab və cihaz üçün yalnız bir dəfə verilir.</p>`],
 ["Kateqoriyalar",`<h1>Kateqoriyalar</h1>
 <p>Oyunda 12 kateqoriya var. Əvvəlcə birini seçirsən: orada alış qiymətin aşağıdır və inkişaf ağacında sənə xüsusi araşdırmalar açılır.</p>
 <div class="scroll"><table><tr><th>Kateqoriya</th><th>Kateqoriya</th></tr>
@@ -322,7 +446,9 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Alıcılar malı hissə-hissə alır, pul avtomatik kassana keçir. Elanın qiyməti sabit qalır, bazar isə dəyişir: bazar qalxsa elanın ucuz qalır və sürətlənir, düşsə yavaşlayır. "Bazara uyğunlaşdır" ilə qiyməti bugünkü bazara görə yenidən qura bilərsən.</p>
 <h2>Yarısını indi sat</h2>
 <p>Elanda qısa video izləsən malın yarısı dərhal satılır, qalan yarısı da yarı müddətdə bitir. Dərhal satılan hissə sənin qiymətinlə satılır, amma bazardan ən çox 10% yuxarı.</p>
-<div class="tip">Bu funksiyanı istifadə etdiyin elan kilidlənir və silinə bilməz. Qiymətini də yalnız bazarın o vaxtdan bəri dəyişdiyi qədər, eyni istiqamətdə dəyişə bilərsən.</div>`],
+<div class="tip">Bu funksiyanı istifadə etdiyin elan kilidlənir və silinə bilməz. Qiymətini də yalnız bazarın o vaxtdan bəri dəyişdiyi qədər, eyni istiqamətdə dəyişə bilərsən.</div>
+<h2>Elan başına say</h2>
+<p>Əvvəlcə bir elana ən çox 50 ədəd qoya bilərsən. İnkişaf ağacının e-ticarət qolundakı addımlarla bu hədd 500-ə qədər artır.</p>`],
 ["Canlı bazar və xəbərlər",`<h1>Canlı bazar və xəbərlər</h1>
 <p>Tradehold-da qiymətlər serverdə, bütün oyunçular üçün ortaq müəyyən olunur.</p>
 <ul><li>Oyunçular bir məhsulu çox satsa qiyməti düşür, çox alsa qalxır.</li><li>Hər məhsul öz yolu ilə gedir: köynək düşərkən çətir qalxa bilər.</li><li>Oyunçu az olanda da bazar boş qalmasın deyə qiymətlər yüngülcə dalğalanır.</li></ul>
@@ -330,9 +456,14 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Hər gün yeni hadisələr olur: bir ildə qıtlıq, bir məhsulda tələb partlayışı kimi. Xəbərlər ekranında bugünkü hadisələri və bazar hesabatını görürsən. Xəbəri ilk oxuyan fürsəti ilk tutur.</p>
 <p>Gəlir-xərc hesabatında şirkətinin haradan qazanıb haraya xərclədiyini görə bilərsən.</p>`],
 ["Oyunçu bazarı",`<h1>Oyunçu bazarı</h1>
-<p>Səviyyə 5-də oyunçu bazarı açılır. Burada başqa tacirlərin elanlarından mal alır, öz malını onlara satırsan. Bazarda ticarət üçün həmin ölkənin oyunçu bazarı lisenziyası lazımdır.</p>
-<ul><li>Bazardan aldığın mal anbarına gəlir. Onu onlayn sata və ya mağazanın rəfinə göndərə bilərsən.</li><li>Öz elanını ala bilməzsən.</li><li>Elan qiymətləri müəyyən alt və üst hədd daxilində olmalıdır.</li><li>Oyunçular arası ticarət üçün hesab Google (sonra Apple) ilə bağlı olmalıdır.</li></ul>
-<div class="tip">Ədalətli oyun üçün şübhəli əməliyyatlar insan tərəfindən yoxlanılır. Ətraflı məlumat İstifadə şərtlərindədir.</div>`],
+<p>Oyunçu bazarı bütün ölkələr üçün vahid dünya bazarıdır. Digər tacirlərin elanlarından mal alır, öz malını onlara satırsan. Bazarı inkişaf ağacının e-ticarət qolundan açırsan (5-ci səviyyədən sonra).</p>
+<ul><li>Hər elanda satıcının bayrağı və anbarının yerləşdiyi şəhər görünür.</li>
+<li>Satıcı qiyməti öz pulu ilə qoyur; sən qiyməti öz pulunla, mübadilə daxil görürsən. Pulu oyun özü çevirir, pulsuzdur.</li>
+<li>Başqa ölkədəki oyunçudan almaq üçün o ölkənin e-ticarət lisenziyan olmalıdır.</li>
+<li>Bazardan aldığın mal anbarına gəlir. Onu e-ticarətdə sata və ya mağazanın rəfinə göndərə bilərsən.</li>
+<li>Öz elanını ala bilməzsən. Elan qiymətləri bazar qiymətinin müəyyən aşağı və yuxarı aralığında olmalıdır.</li>
+<li>Oyunçular arası ticarət üçün hesabın Google və ya Apple ilə bağlı olmalıdır.</li></ul>
+<div class="tip">Həmişə eyni şəxslə alış-veriş edən hesablar kimi şübhəli əməliyyatları insan yoxlayır; avtomatik cəza verilmir. Ətraflı: İstifadə Şərtləri.</div>`],
 ["Səviyyə və təcrübə",`<h1>Səviyyə və təcrübə</h1>
 <p>Ticarət etdikcə təcrübə xalı (XP) qazanır və səviyyə atlayırsan. Oyunda 60 səviyyə var və irəliləyiş bilərəkdən yavaş saxlanılır: imperiya bir neçə günə deyil, həftələr və aylar ərzində qurulur.</p>
 <h2>Təcrübə haradan gəlir?</h2>
@@ -367,31 +498,78 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>İstehsal oyunun ən böyük hissəsi olacaq. Bir məhsul bir neçə xammal və aralıq məhsul tələb edəcək; məsələn, futbolka üçün pambıqdan parça, çiçəkdən boya. Zamanla bütün kateqoriyalara istehsal gələcək.</p>
 <!--v:future-->`],
 ["Ölkələr",`<h1>Ölkələr</h1>
-<p>Hər şirkət Türkiyədə başlayır: 81 il və rayonları ilə tam xəritə. Öz ölkəndə elektron ticarət və anbar hazırdır.</p>
-<p>Səviyyə qaldırdıqca xarici bazarlara çıxırsan. Orada qiymətlər yüksəkdir, amma gömrük və komissiya da var.</p>
-<div class="scroll"><table><tr><th>Ölkə</th><th>Açılma səviyyəsi</th></tr><tr><td>Azərbaycan</td><td>8</td></tr><tr><td>Almaniya</td><td>10</td></tr><tr><td>Birləşmiş Krallıq</td><td>15</td></tr></table></div>
-<h2>Dörd addım</h2>
-<p>Hər ölkə ardıcıl açılır: ölkəyə giriş, elektron ticarət lisenziyası, anbar icazəsi, mağaza icazəsi. Hər addımın qiyməti və gözləmə müddəti var; müddət bitəndə icazə özü gəlir.</p>
-<div class="tip">Yeni ölkələr yeniləmələrlə əlavə olunur.</div>`],
+<p>Oyunda dörd ölkə var: Türkiyə (lirə), Almaniya (avro), Birləşmiş Krallıq (funt) və Azərbaycan (manat). Hər birinin öz xəritəsi, xəbərləri və bazarı var. Yeni ölkələr yeniləmələrlə əlavə olunur.</p>
+<h2>Niyə xaricə?</h2>
+<p>Hər ölkə bəzi malları ucuz istehsal edir, bəzilərini baha alır. Malı baha olduğu ölkədə satmaq adətən evdə satmaqdan bir az daha gəlirlidir; amma bazar dəyişdikcə bu fərq bağlana, hətta tərsinə dönə bilər. Xarici bazar ana ölkənin yerinə deyil, yanına əlavə bazar və elan yeri açır.</p>
+<h2>Yeni ölkə açmaq</h2>
+<div class="scroll"><table><tr><th>Neçənci ölkən</th><th>Səviyyə</th><th>Qiymət (təxminən, lirə ilə)</th></tr><tr><td>2-ci</td><td>14</td><td>200 min</td></tr><tr><td>3-cü</td><td>19</td><td>2,5 milyon</td></tr><tr><td>4-cü</td><td>25</td><td>10 milyon</td></tr></table></div>
+<p>Qiyməti öz pulunla ödəyirsən və o, hər pulda eyni dəyərdədir. Ölkə açılan kimi orada e-ticarət dərhal açılır; anbar və mağaza icazələri sonra gəlir.</p>
+<h2>Mal necə gedir?</h2>
+<ul><li><b>Birbaşa satış:</b> Orada anbar açmadan, öz ölkəndəki anbardan o ölkənin e-ticarətində sata bilərsən. Gömrük və yol haqqı satışdan tutulur, çatdırılma daha uzun çəkir.</li>
+<li><b>Anbardan anbara göndəriş:</b> Orada anbar açanda malı topdan göndərib yerli satırsan. Ədəd başına daha gəlirlidir; ilk partiya yavaş gəlir.</li></ul>
+<p>Beynəlxalq daşıma haqqı malın dəyərinin kiçik bir faizidir və məsafə ilə artır. Təyyarə çox daha sürətli, amma daha bahadır.</p>
+<div class="tip">Xarici satıcılar bir ölkənin yerli bazarına yalnız məhdud təsir edə bilər. Heç bir ölkənin balansı kənardan pozula bilməz.</div>`],
+["Valyuta",`<h1>Valyuta</h1>
+<p>Oyunda lirə, avro, funt və manat bir-birinə yaxın dəyərlərdədir (real məzənnələr deyil). Məzənnələr canlıdır: zamanla və oyunçuların alış-satışı ilə dəyişir, bəzən biri digərini keçir, amma həmişə orta dəyər ətrafında qalır.</p>
+<ul><li>Bank ekranının Valyuta bölməsində hər pulun sənin pulunla qrafikini görürsən.</li>
+<li>Pul dəyişəndə kiçik alış-satış fərqi var. Çox böyük məbləğləri qısa müddətdə dəyişmək əlavə fərq yaradır.</li>
+<li>Çox alınan pul dəyər qazanır, çox satılan dəyər itirir. Təsiri bir nəfərin məbləği deyil, o pulun ümumi həcmindəki payı müəyyən edir.</li>
+<li>Məzənnələrin hara gedəcəyini heç kim əvvəlcədən bilə bilməz; hesablama serverdə aparılır.</li></ul>
+<div class="tip">Valyuta saxlamaq bəzən qazandıra bilər, amma ticarət həmişə daha gəlirlidir.</div>`],
+["Bank",`<h1>Bank</h1>
+<p>Bank inkişaf yolunda erkən açılır. Kredit götürə və ya pulunu faizə qoya bilərsən. Faiz dərəcələri hər ölkədə eynidir.</p>
+<h2>Kredit</h2>
+<ul><li>Kredit limitin kiçik başlayır; səviyyənə və xalis aktivlərinə görə böyüyür. Vaxtında bağladığın hər kredit limitini bir az artırır.</li>
+<li>Müddətlər real gündür (məs. 1, 3, 7 gün) və faiz əvvəlcədən bəllidir; qısa müddət daha ucuzdur.</li>
+<li><b>Avtomatik ödəniş:</b> Müddət bitəndə borc kassandan özü ödənir, sənə bildiriş gəlir.</li>
+<li><b>Ödənilməsə:</b> Qalan borca 10% gecikmə cəriməsi əlavə olunur və 24 saat əlavə vaxt verilir; bildiriş gəlir.</li>
+<li>Əlavə vaxt da bitərsə anbardakı malın ucuz satılaraq borca sayılır; qalan borc gəlirindən tutulur.</li></ul>
+<h2>Əmanət</h2>
+<p>Pulunu 24 saat kilidli şəkildə faizə qoya bilərsən. Faiz aşağıdır; ticarət həmişə daha gəlirlidir.</p>
+<h2>Tarixçə və qrafik</h2>
+<p>Bank ekranının Tarixçə bölməsində borcunu və yığımını qrafikdə, kreditlərini, ödənişlərini və əmanətlərini bir siyahıda görürsən.</p>
+<div class="tip">Banka borcun olanda Yenidən başla istifadə edilə bilməz.</div>`],
+["Nəqliyyat və qarajlar",`<h1>Nəqliyyat və qarajlar</h1>
+<p>Əvvəlcə mallarını kargo şirkəti daşıyır. Səviyyə qalxdıqca günlük icarə avtomobili götürə, sonra öz nəqliyyatını ala bilərsən.</p>
+<ul><li><b>Kargo şirkəti:</b> həmişə hazırdır; reys haqqı və km başına haqq ödəyirsən.</li>
+<li><b>İcarə nəqliyyatı:</b> günlük icarə ödəyirsən, reyslərdə yalnız yanacaq ödəyirsən.</li>
+<li><b>Öz nəqliyyatın:</b> bir dəfə alırsan, reyslərdə yanacaq və texniki xidmət ödəyirsən. Satsan, qiymətinin bir hissəsini geri alırsan.</li></ul>
+<p>Nəqliyyat qarajda saxlanılır: yük maşınları qarajda, qatarlar depoda, gəmilər tərsanədə, təyyarələr anqarda. Qarajı günlük icarə ilə götürə və ya ala bilərsən. Hər qarajın yeri məhduddur.</p>
+<h2>Daşıma seçimi</h2>
+<p>Mal alanda və anbarlar arası göndəriş edəndə kargo şirkəti, icarə nəqliyyatın və ya öz nəqliyyatın arasından seçirsən. Nəqliyyat ekranında hər nəqliyyatın km başına haqqı, günlük icarəsi və yanacağı açıq yazılıb; hansının sənə uyğun olduğunu özün hesablayırsan.</p>
+<p>Ölkələr arası göndərişdə qatar, gəmi və təyyarə də istifadə oluna bilər; hər birinin kiçik, orta və böyük ölçüsü var.</p>`],
+["Reytinq",`<h1>Reytinq</h1>
+<p>Dörd reytinq var: dünya sərvəti, dünya səviyyəsi, ölkə sərvəti və ölkə səviyyəsi. Əsas reytinq dünya sərvətidir.</p>
+<p>Sərvət xalis aktivlərindir: nağd pulun, anbardakı, yoldakı və satışdakı malın, nəqliyyatın, anbarların və mağazaların. Fərqli pullar ortaq oyun dəyəri ilə müqayisə olunur, beləliklə hansı ölkədən oynadığın yerini dəyişmir.</p>
+<div class="tip">Hər reytinqdə ilk 100 tacir görünür.</div>`],
+["Dəvət və paylaşım",`<h1>Dəvət və paylaşım</h1>
+<h2>Dost dəvəti</h2>
+<p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyatdan sonra sənin ID-ni dəvət koduna yazır.</p>
+<ul><li>Dostun 5-ci səviyyəyə çatıb hesabını Google və ya Apple ilə bağlayanda ikinizə də mükafat verilir.</li>
+<li>Qonaq hesablar və eyni telefondakı hesablar sayılmır.</li>
+<li>Mükafatlar poçt qutuna düşür; "Al" ilə götürürsən. 1, 3, 5, 7 və 10 dəvətdə əlavə pillə mükafatları var.</li></ul>
+<h2>Paylaşım tədbiri</h2>
+<p>Oyunu sosial mediada hazır mətnlə paylaşıb @tradeholdgame hesabını etiketləsən, paylaşımını görəndə mükafatını ID-nə göndəririk. Bu tədbir davamlıdır.</p>`],
 ["VIP, video və almaz",`<h1>VIP, video və almaz</h1>
-<p>Tradehold-da oyun pulu satılmır. Qazanmaq həmişə sənin qərarlarından asılıdır; pul xərcləmək yalnız gözləməni qısaldır.</p>
-<h2>Videolar (könüllü)</h2>
-<ul><li>Yolda olan yükün müddətini yarıya endirir.</li><li>Elanın yarısını dərhal satır.</li></ul>
-<h2>VIP <span class="tag">Abunə</span></h2>
-<ul><li>Reklam yoxdur; sürətləndirmələr videosuz, bir toxunuşla olur.</li><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li></ul>
-<p>Elanlarını özün izləsən VIP olmadan da eyni qazancı əldə edərsən.</p>
+<p>Tradehold-da oyun pulu satılmır. Qazanc həmişə sənin qərarlarından asılıdır; pul xərcləmək yalnız gözləmə müddətini qısaldır.</p>
+<h2>Videolar (istəyə bağlı)</h2>
+<ul><li>Yoldakı yükün müddətini yarıya endirir.</li><li>Satışdakı elanın yarısını dərhal satır.</li></ul>
+<h2>VIP <span class="tag">Abunəlik</span></h2>
+<ul><li>Reklam yoxdur; sürətləndirmələr video izləmədən, bir toxunuşla olur.</li><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li>
+<li><b>Bazar ekranı:</b> açdığın ölkələrdə ən çox satılanlar, doymuş mallar, qalxan və düşənlər, son 24 saat və 1 həftəlik ölkə iqtisadiyyatı. Bu ekran yalnız hamının görə bildiyi məlumatı toplayır, gəlir hesablamır. VIP olmayan oyunçu öz ölkəsinin ilk 3 sətrini görür.</li></ul>
+<p>Elanlarını özün izləsən, eyni qazancı VIP olmadan da əldə edirsən.</p>
 <h2>Almaz</h2>
-<p>Almazla yükü dərhal gətirə, elanı dərhal sata və ya VIP aça bilərsən. Almazla oyun pulu alınmır. Almaz paketləri əlavə olunanda qiymətlər tətbiqdə göstərilir.</p>
-<p>Abunə və alış qaydaları <a href="terms.html#abonelik">İstifadə şərtləri</a> səhifəsindədir.</p>`],
+<p>Almazla yoldakı yükü dərhal gətirə, elandakı malı dərhal sata və ya VIP aça bilərsən. Almazla oyun pulu alınmır. Almaz paketləri mağazaya əlavə olunanda qiymətlər tətbiqdə göstərilir.</p>
+<p>Abunəlik və alış qaydaları <a href="terms.html#abonelik">İstifadə Şərtləri</a> səhifəsindədir.</p>`],
 ["Tezliklə",`<h1>Tezliklə</h1>
 <p>Yol xəritəsindəki böyük sistemlər. Oyunda Profil > Tezliklə ekranında "Gözləyirəm" deyərək hansını istədiyini bildirə bilərsən; prioriteti oyunçular müəyyən edir.</p>
 <div class="cards">
 <a href="#yakinda"><b>Françayzinq <span class="tag">Tezliklə</span></b><span>Brendini başqalarına aç. Onlar idarə edir, sən pay alırsan.</span></a>
 <a href="#yakinda"><b>Yeni ölkələr <span class="tag">Tezliklə</span></b><span>Hər ölkənin qiyməti və tələbi fərqlidir.</span></a>
 <a href="#yakinda"><b>Yeni istehsal xətləri <span class="tag">Tezliklə</span></b><span>Xammaldan rəfə öz zəncirin.</span></a>
-<a href="#yakinda"><b>Nəqliyyat parkı və yük <span class="tag">Tezliklə</span></b><span>Öz maşınlarını al, başqalarının yükünü daşı.</span></a>
+<a href="#yakinda"><b>Daşımaçılıq işi <span class="tag">Tezliklə</span></b><span>Nəqliyyatınla başqalarının yükünü daşı.</span></a>
 <a href="#yakinda"><b>Dilerlik <span class="tag">Tezliklə</span></b><span>Bir brendin regional dileri ol.</span></a>
-<a href="#yakinda"><b>Tərəfdaşlıq <span class="tag">Tezliklə</span></b><span>Başqa tacirlərlə birlikdə böyük işlər gör.</span></a>
+<a href="#yakinda"><b>Ortaqlıq <span class="tag">Tezliklə</span></b><span>Başqa tacirlərlə birlikdə böyük işlər gör.</span></a>
 </div>`],
 ["Tez-tez verilən suallar",`<h1>Tez-tez verilən suallar</h1>
 <h2>Oflayn oynamaq olar?</h2><p>Xeyr, internet lazımdır. Amma sən oyunda olmayanda elanların satılmağa davam edir.</p>
@@ -399,11 +577,13 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>İrəliləyişim itərmi?</h2><p>Qonaq hesab cihaza bağlıdır (telefon və ya planşet). Hesabını Google ilə bağlasan irəliləyişin hesabında saxlanılır.</p>
 <h2>Aldığım VIP və ya almaz görünmür.</h2><p>Ayarlardakı "Alışları bərpa et" düyməsini yoxla. Kömək etməsə <a href="support.html">Dəstək</a> səhifəsindən bizə yaz.</p>
 <h2>Hesabımı necə silim?</h2><p>Ayarlar > Hesabımı sil. Ətraflı: <a href="delete-account.html">Hesabı silmək</a>.</p>
-<h2>Xəta tapdım və ya təklifim var.</h2><p>Oyundakı dəstək söhbətindən və ya <a href="support.html">Dəstək</a> səhifəsindəki e-poçtdan bizə yaz.</p>`]
+<h2>Xəta tapdım və ya təklifim var.</h2><p>Oyundakı dəstək söhbətindən və ya <a href="support.html">Dəstək</a> səhifəsindəki e-poçtdan bizə yaz.</p>
+<h2>Başqa ölkədən başlasam, dezavantajlı olaram?</h2><p>Xeyr. Ölkələr bərabərdir və reytinq ortaq oyun dəyəri ilə aparılır.</p>
+<h2>Krediti ödəyə bilməsəm nə olar?</h2><p>10% gecikmə cəriməsi əlavə olunur və 24 saat əlavə vaxt verilir. Ətraflı: Bank bölməsi.</p>`]
 ]};
 
 W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
-["Was ist Tradehold?",`<div class="hero"><div><h1>Günstig kaufen, teuer verkaufen, eine Holding aufbauen.</h1><p>Tradehold ist ein Mehrspieler-Handelsspiel auf der Karte der Türkei. Du kaufst Waren aus dem ganzen Land, baust dein Lager und deine Läden auf und verkaufst auf demselben Live-Markt wie echte Spieler.</p><p>Die Preise werden auf dem Server für alle gemeinsam bestimmt, nicht auf deinem Handy. Deine Entscheidungen bewegen den Markt, und der Markt bewegt deinen Gewinn.</p></div><img src="logo.png" alt="Tradehold-Logo"></div>
+["Was ist Tradehold?",`<div class="hero"><div><h1>Günstig kaufen, teuer verkaufen, eine Holding aufbauen.</h1><p>Tradehold ist ein Mehrspieler-Handelsspiel auf den Karten der Türkei, Deutschlands, des Vereinigten Königreichs und Aserbaidschans. Du kaufst Waren aus dem ganzen Land, baust dein Lager und deine Läden auf und verkaufst auf demselben Live-Markt wie echte Spieler.</p><p>Die Preise werden auf dem Server für alle gemeinsam bestimmt, nicht auf deinem Handy. Deine Entscheidungen bewegen den Markt, und der Markt bewegt deinen Gewinn.</p></div><img src="logo.png" alt="Tradehold-Logo"></div>
 <h2>Das Spielprinzip</h2>
 <div class="cards">
 <a href="#tedarik"><b>Kaufen</b><span>Jedes Produkt wird in jeder Provinz hergestellt. Nah ist teuer, aber schnell; fern ist günstig, aber langsam.</span></a>
@@ -421,7 +601,11 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Danach führt dich das Spiel Schritt für Schritt durch den ersten Einkauf und Verkauf: Produkt unter Einkauf wählen, Lieferant und Menge festlegen, die Ware kommt in dein Lager, und unter Verkauf stellst du sie zu deinem Preis ein.</p>
 <h2>Konto</h2>
 <p>Du kannst sofort als Gast starten. Damit dein Fortschritt nie verloren geht, verknüpfe dein Konto am besten mit Google. Für den Handel mit anderen Spielern auf dem Spielermarkt ist ein verknüpftes Konto nötig.</p>
-<div class="tip">Etwas vergessen? Tippe auf das Fragezeichen auf einem Bildschirm, dann wird die Erklärung erneut gezeigt. Die ganze Anleitung findest du unter Einstellungen > Hilfe.</div>`],
+<div class="tip">Etwas vergessen? Tippe auf das Fragezeichen auf einem Bildschirm, dann wird die Erklärung erneut gezeigt. Die ganze Anleitung findest du unter Einstellungen > Hilfe.</div>
+<h2>Startland</h2>
+<p>Du kannst in der Türkei, in Deutschland, im Vereinigten Königreich oder in Aserbaidschan starten. Die Länder sind gleichwertig: Keines ist leichter oder schwerer. Jedes hat eigene Währung, Karte und Markt.</p>
+<h2>Neu anfangen</h2>
+<p>Deine Wahl ist nicht endgültig. In den ersten 72 Stunden kannst du über Einstellungen > Neu anfangen einmal kostenlos neu starten; danach müssen zwischen zwei Neustarts 7 Tage liegen. Solange du Bankschulden hast, ist kein Neustart möglich. Gekauftes VIP und Edelsteine bleiben; Hilfen für neue Spieler gibt es pro Konto und Gerät nur einmal.</p>`],
 ["Kategorien",`<h1>Kategorien</h1>
 <p>Es gibt 12 Kategorien. Du wählst zu Beginn eine: Dort kaufst du günstiger ein und schaltest Forschungen für deine Branche frei.</p>
 <div class="scroll"><table><tr><th>Kategorie</th><th>Kategorie</th></tr>
@@ -455,7 +639,9 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Kunden kaufen nach und nach, das Geld landet automatisch in deinem Tresor. Dein Angebotspreis bleibt fest, der Markt bewegt sich: Steigt der Markt, wirkt dein Angebot günstig und verkauft schneller; fällt er, wird es langsamer. Mit „An Markt anpassen“ setzt du den Preis auf den heutigen Markt.</p>
 <h2>Die Hälfte sofort verkaufen</h2>
 <p>Schau bei einem Angebot ein kurzes Video, dann wird die Hälfte sofort verkauft und der Rest in der halben Zeit. Die sofortige Hälfte geht zu deinem Preis weg, höchstens jedoch 10 % über dem Markt.</p>
-<div class="tip">Ein Angebot, bei dem du diese Funktion genutzt hast, ist gesperrt und kann nicht entfernt werden. Seinen Preis kannst du nur so weit ändern, wie sich der Markt seitdem bewegt hat, und nur in dieselbe Richtung.</div>`],
+<div class="tip">Ein Angebot, bei dem du diese Funktion genutzt hast, ist gesperrt und kann nicht entfernt werden. Seinen Preis kannst du nur so weit ändern, wie sich der Markt seitdem bewegt hat, und nur in dieselbe Richtung.</div>
+<h2>Menge pro Angebot</h2>
+<p>Anfangs passen bis zu 50 Stück in ein Angebot. Mit Schritten im E-Commerce-Zweig des Technologiebaums steigt die Grenze auf bis zu 500.</p>`],
 ["Live-Markt und Nachrichten",`<h1>Live-Markt und Nachrichten</h1>
 <p>Bei Tradehold werden die Preise auf dem Server bestimmt und gelten für alle Spieler.</p>
 <ul><li>Verkaufen Spieler viel von einem Produkt, fällt der Preis; kaufen sie viel, steigt er.</li><li>Jedes Produkt geht seinen eigenen Weg: T-Shirts können fallen, während Regenschirme steigen.</li><li>Die Preise schwanken auch leicht, damit der Markt lebendig bleibt, wenn wenige online sind.</li></ul>
@@ -463,9 +649,14 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Jeden Tag passiert etwas Neues, etwa eine Knappheit in einer Provinz oder ein Nachfrageboom bei einem Produkt. Unter Nachrichten siehst du die heutigen Ereignisse und den Marktbericht. Wer zuerst liest, nutzt die Chance zuerst.</p>
 <p>Der Einnahmen-Ausgaben-Bericht zeigt, wo dein Unternehmen verdient und ausgibt.</p>`],
 ["Spielermarkt",`<h1>Spielermarkt</h1>
-<p>Der Spielermarkt öffnet auf Stufe 5. Kaufe Waren aus den Angeboten anderer Händler und verkaufe ihnen deine eigenen. Für den Handel dort brauchst du die Spielermarkt-Lizenz des jeweiligen Landes.</p>
-<ul><li>Gekaufte Waren kommen in dein Lager. Verkaufe sie online oder schicke sie in deine Läden.</li><li>Dein eigenes Angebot kannst du nicht kaufen.</li><li>Angebotspreise müssen zwischen einer Unter- und einer Obergrenze liegen.</li><li>Für den Handel zwischen Spielern muss dein Konto mit Google (später Apple) verknüpft sein.</li></ul>
-<div class="tip">Für faires Spiel werden verdächtige Geschäfte von einem Menschen geprüft. Details in den Nutzungsbedingungen.</div>`],
+<p>Der Spielermarkt ist ein gemeinsamer Weltmarkt für alle Länder. Du kaufst aus den Angeboten anderer Händler und verkaufst ihnen deine Waren. Freigeschaltet wird er im E-Commerce-Zweig des Technologiebaums (ab Level 5).</p>
+<ul><li>Jedes Angebot zeigt die Flagge des Verkäufers und die Stadt seines Lagers.</li>
+<li>Verkäufer setzen den Preis in ihrer Währung; du siehst ihn in deiner, inklusive Umtausch. Das Umrechnen übernimmt das Spiel kostenlos.</li>
+<li>Um von einem Spieler in einem anderen Land zu kaufen, brauchst du die E-Commerce-Lizenz dieses Landes.</li>
+<li>Gekaufte Waren kommen in dein Lager. Du kannst sie online verkaufen oder ins Regal deines Ladens schicken.</li>
+<li>Eigene Angebote kannst du nicht kaufen. Angebotspreise müssen in einem Bereich um den Marktpreis liegen.</li>
+<li>Für den Handel mit anderen Spielern muss dein Konto mit Google oder Apple verknüpft sein.</li></ul>
+<div class="tip">Verdächtige Vorgänge, etwa Konten, die immer mit derselben Person handeln, prüft ein Mensch; automatische Strafen gibt es nicht. Details in den Nutzungsbedingungen.</div>`],
 ["Level und Erfahrung",`<h1>Level und Erfahrung</h1>
 <p>Durch Handel sammelst du Erfahrungspunkte (XP) und steigst im Level auf. Es gibt 60 Level, und der Fortschritt ist bewusst langsam: Ein Imperium entsteht in Wochen und Monaten, nicht in wenigen Tagen.</p>
 <h2>Woher kommen die XP?</h2>
@@ -500,31 +691,78 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Die Produktion wird der größte Teil des Spiels. Ein Produkt wird mehrere Rohstoffe und Zwischenprodukte brauchen, zum Beispiel Stoff aus Baumwolle und Farbe aus Blumen für ein T-Shirt. Mit der Zeit bekommt jede Kategorie Produktion.</p>
 <!--v:future-->`],
 ["Länder",`<h1>Länder</h1>
-<p>Jedes Unternehmen startet in der Türkei, mit der vollständigen Karte der 81 Provinzen und ihrer Bezirke. Im Heimatland sind E-Commerce und Lager bereit.</p>
-<p>Mit steigender Stufe kannst du in Auslandsmärkte expandieren. Dort sind die Preise höher, aber Zoll und Provision fallen an.</p>
-<div class="scroll"><table><tr><th>Land</th><th>Ab Stufe</th></tr><tr><td>Aserbaidschan</td><td>8</td></tr><tr><td>Deutschland</td><td>10</td></tr><tr><td>Vereinigtes Königreich</td><td>15</td></tr></table></div>
-<h2>Vier Schritte</h2>
-<p>Jedes Land öffnet sich der Reihe nach: Markteintritt, E-Commerce-Lizenz, Lagergenehmigung, Ladengenehmigung. Jeder Schritt kostet Geld und Wartezeit; danach kommt die Genehmigung automatisch.</p>
-<div class="tip">Neue Länder kommen mit Updates hinzu.</div>`],
+<p>Es gibt vier Länder: Türkei (Lira), Deutschland (Euro), Vereinigtes Königreich (Pfund) und Aserbaidschan (Manat). Jedes hat eigene Karte, Nachrichten und Markt. Neue Länder kommen mit Updates.</p>
+<h2>Warum ins Ausland?</h2>
+<p>Jedes Land stellt manche Waren günstig her und kauft andere teuer ein. Eine Ware dort zu verkaufen, wo sie teuer ist, bringt meist etwas mehr als zu Hause; doch wenn sich der Markt bewegt, kann sich der Unterschied schließen oder sogar umkehren. Das Ausland ergänzt dein Heimatland um Markt und Angebotsplätze, es ersetzt es nicht.</p>
+<h2>Ein neues Land eröffnen</h2>
+<div class="scroll"><table><tr><th>Dein wievieltes Land</th><th>Level</th><th>Kosten (ca., in Lira)</th></tr><tr><td>2.</td><td>14</td><td>200 Tausend</td></tr><tr><td>3.</td><td>19</td><td>2,5 Millionen</td></tr><tr><td>4.</td><td>25</td><td>10 Millionen</td></tr></table></div>
+<p>Du zahlst in deiner Währung, und die Kosten haben in jeder Währung denselben Wert. Sobald ein Land offen ist, kannst du dort sofort online verkaufen; Lager- und Ladengenehmigungen folgen später.</p>
+<h2>Wie reisen Waren?</h2>
+<ul><li><b>Direktverkauf:</b> Ohne Lager vor Ort verkaufst du dort online direkt aus deinem Heimatlager. Zoll und Transport werden vom Verkauf abgezogen, die Lieferung dauert länger.</li>
+<li><b>Lager zu Lager:</b> Mit einem Lager vor Ort schickst du Waren gesammelt hin und verkaufst lokal. Das bringt pro Stück mehr; die erste Lieferung kommt langsam.</li></ul>
+<p>Internationaler Transport kostet einen kleinen Prozentsatz des Warenwerts und steigt mit der Entfernung. Flugzeuge sind viel schneller, aber teurer.</p>
+<div class="tip">Ausländische Verkäufer können den heimischen Markt eines Landes nur begrenzt beeinflussen. Das Gleichgewicht eines Landes kann von außen nicht zerstört werden.</div>`],
+["Devisen",`<h1>Devisen</h1>
+<p>Im Spiel liegen Lira, Euro, Pfund und Manat nah beieinander (keine echten Kurse). Die Kurse sind live: Sie bewegen sich mit der Zeit und durch Käufe und Verkäufe der Spieler, manchmal überholt eine Währung die andere, aber sie bleiben stets um einen Mittelwert.</p>
+<ul><li>Im Bereich Devisen des Bank-Bildschirms siehst du für jede Währung ein Diagramm gegenüber deiner.</li>
+<li>Beim Umtausch gibt es eine kleine Spanne zwischen An- und Verkauf. Sehr große Beträge in kurzer Zeit kosten zusätzlich.</li>
+<li>Viel gekaufte Währungen gewinnen an Wert, viel verkaufte verlieren. Entscheidend ist der Anteil am Gesamtvolumen dieser Währung, nicht der Betrag einer Person.</li>
+<li>Niemand kann vorher wissen, wohin die Kurse gehen; berechnet wird auf dem Server.</li></ul>
+<div class="tip">Devisen zu halten kann sich manchmal lohnen, aber Handel ist immer profitabler.</div>`],
+["Bank",`<h1>Bank</h1>
+<p>Die Bank öffnet früh im Spielverlauf. Du kannst einen Kredit aufnehmen oder Geld verzinst anlegen. Die Zinssätze sind in jedem Land gleich.</p>
+<h2>Kredit</h2>
+<ul><li>Dein Kreditrahmen beginnt klein und wächst mit Level und Nettovermögen. Jeder pünktlich zurückgezahlte Kredit erhöht ihn ein wenig.</li>
+<li>Laufzeiten sind echte Tage (z. B. 1, 3, 7 Tage), die Zinsen stehen vorher fest; kürzere Laufzeiten sind günstiger.</li>
+<li><b>Automatische Zahlung:</b> Bei Fälligkeit wird die Schuld automatisch aus deiner Kasse bezahlt, und du bekommst eine Benachrichtigung.</li>
+<li><b>Wenn das nicht reicht:</b> Auf die Restschuld kommen 10 % Verzugsgebühr, und du bekommst 24 Stunden Aufschub, mit Benachrichtigung.</li>
+<li>Läuft auch der Aufschub ab, werden Waren aus deinem Lager günstig zur Tilgung verkauft; eine Restschuld wird von deinen Einnahmen abgezogen.</li></ul>
+<h2>Einlagen</h2>
+<p>Du kannst Geld 24 Stunden gesperrt verzinst anlegen. Der Zins ist niedrig; Handel ist immer profitabler.</p>
+<h2>Verlauf und Diagramm</h2>
+<p>Im Tab Verlauf des Bank-Bildschirms siehst du Schulden und Ersparnisse als Diagramm sowie Kredite, Zahlungen und Einlagen in einer Liste.</p>
+<div class="tip">Solange du Bankschulden hast, kannst du Neu anfangen nicht nutzen.</div>`],
+["Fahrzeuge und Garagen",`<h1>Fahrzeuge und Garagen</h1>
+<p>Anfangs transportiert eine Spedition deine Waren. Mit steigendem Level kannst du Fahrzeuge tageweise mieten und später eigene kaufen.</p>
+<ul><li><b>Spedition:</b> immer verfügbar; du zahlst eine Fahrtgebühr und eine Gebühr pro km.</li>
+<li><b>Mietfahrzeug:</b> Du zahlst Tagesmiete und auf Fahrten nur Treibstoff.</li>
+<li><b>Eigenes Fahrzeug:</b> einmal gekauft, auf Fahrten zahlst du Treibstoff und Wartung. Beim Verkauf bekommst du einen Teil des Preises zurück.</li></ul>
+<p>Fahrzeuge stehen in Garagen: Lkw in der Garage, Züge im Bahndepot, Schiffe in der Werft, Flugzeuge im Hangar. Garagen kannst du tageweise mieten oder kaufen. Jede Garage hat begrenzten Platz.</p>
+<h2>Transport wählen</h2>
+<p>Beim Einkauf und beim Versand zwischen Lagern wählst du Spedition, Mietfahrzeug oder eigenes Fahrzeug. Der Fahrzeug-Bildschirm zeigt für jedes Fahrzeug Gebühr pro km, Tagesmiete und Treibstoff; was sich für dich lohnt, rechnest du selbst.</p>
+<p>Für Lieferungen zwischen Ländern gibt es auch Züge, Schiffe und Flugzeuge, jeweils klein, mittel und groß.</p>`],
+["Ranglisten",`<h1>Ranglisten</h1>
+<p>Es gibt vier Ranglisten: Weltvermögen, Weltlevel, Landesvermögen und Landeslevel. Die wichtigste ist das Weltvermögen.</p>
+<p>Vermögen ist dein Nettovermögen: Bargeld, Waren im Lager, unterwegs und im Verkauf, Fahrzeuge, Lager und Läden. Verschiedene Währungen werden über einen gemeinsamen Spielwert verglichen, dein Land ändert also nichts an deinem Rang.</p>
+<div class="tip">Jede Rangliste zeigt die besten 100 Händler.</div>`],
+["Einladen und teilen",`<h1>Einladen und teilen</h1>
+<h2>Freunde einladen</h2>
+<p>Dein Einladungscode ist deine Spieler-ID. Nach der Anmeldung gibt dein Freund deine ID als Einladungscode ein.</p>
+<ul><li>Wenn dein Freund Level 5 erreicht und sein Konto mit Google oder Apple verknüpft, bekommt ihr beide eine Belohnung.</li>
+<li>Gastkonten und Konten auf demselben Telefon zählen nicht.</li>
+<li>Belohnungen landen in deinem Postfach; mit „Abholen“ nimmst du sie. Bei 1, 3, 5, 7 und 10 Einladungen gibt es zusätzliche Stufenbelohnungen.</li></ul>
+<h2>Teilen-Aktion</h2>
+<p>Teile das Spiel mit dem vorbereiteten Text in sozialen Medien und markiere @tradeholdgame; sobald wir deinen Beitrag sehen, schicken wir die Belohnung an deine ID. Diese Aktion läuft dauerhaft.</p>`],
 ["VIP, Videos und Edelsteine",`<h1>VIP, Videos und Edelsteine</h1>
-<p>Tradehold verkauft niemals Spielgeld. Erfolg hängt immer von deinen Entscheidungen ab; Geld verkürzt nur Wartezeiten.</p>
+<p>In Tradehold wird kein Spielgeld verkauft. Gewinn hängt immer von deinen Entscheidungen ab; Geld auszugeben verkürzt nur Wartezeiten.</p>
 <h2>Videos (freiwillig)</h2>
-<ul><li>Halbieren die Restzeit einer Lieferung unterwegs.</li><li>Verkaufen die Hälfte eines Angebots sofort.</li></ul>
+<ul><li>Halbieren die Fahrzeit einer Lieferung unterwegs.</li><li>Verkaufen sofort die Hälfte eines Angebots.</li></ul>
 <h2>VIP <span class="tag">Abo</span></h2>
-<ul><li>Keine Werbung; Beschleunigungen mit einem Tippen, ohne Video.</li><li>Automatische Marktverfolgung: Dein Angebotspreis folgt dem Markt von selbst.</li></ul>
-<p>Wer seine Angebote selbst verfolgt, verdient ohne VIP genauso viel.</p>
+<ul><li>Keine Werbung; Beschleunigungen mit einem Tipp, ohne Video.</li><li>Automatische Marktverfolgung: Dein Angebotspreis folgt dem Markt von selbst.</li>
+<li><b>Markt-Bildschirm:</b> Bestseller, gesättigte Waren, Gewinner und Verlierer sowie die Landeswirtschaft der letzten 24 Stunden und 1 Woche in deinen geöffneten Ländern. Er sammelt nur Informationen, die jeder sehen kann, und rechnet keinen Gewinn aus. Ohne VIP siehst du die ersten 3 Zeilen deines eigenen Landes.</li></ul>
+<p>Wenn du deine Angebote selbst verfolgst, verdienst du ohne VIP genauso viel.</p>
 <h2>Edelsteine</h2>
-<p>Mit Edelsteinen kannst du eine Lieferung sofort ankommen lassen, ein Angebot sofort verkaufen oder VIP freischalten. Spielgeld gibt es dafür nie. Sobald Edelsteinpakete verfügbar sind, werden die Preise in der App angezeigt.</p>
-<p>Regeln für Abos und Käufe stehen in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
+<p>Mit Edelsteinen kannst du eine Lieferung sofort ankommen lassen, ein Angebot sofort verkaufen oder VIP holen. Spielgeld kann man mit Edelsteinen nicht kaufen. Sobald Edelstein-Pakete im Shop sind, stehen die Preise in der App.</p>
+<p>Abo- und Kaufregeln findest du in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
 ["Demnächst",`<h1>Demnächst</h1>
 <p>Große Systeme auf der Roadmap. Tippe im Spiel unter Profil > Demnächst auf „Will ich“; die Spieler bestimmen die Reihenfolge.</p>
 <div class="cards">
 <a href="#yakinda"><b>Franchise <span class="tag">Demnächst</span></b><span>Öffne deine Marke für andere. Sie betreiben, du bekommst einen Anteil.</span></a>
 <a href="#yakinda"><b>Neue Länder <span class="tag">Demnächst</span></b><span>Jedes mit eigenen Preisen und eigener Nachfrage.</span></a>
-<a href="#yakinda"><b>Neue Produktionslinien <span class="tag">Demnächst</span></b><span>Deine Kette vom Rohstoff bis ins Regal.</span></a>
-<a href="#yakinda"><b>Fuhrpark und Fracht <span class="tag">Demnächst</span></b><span>Eigene Fahrzeuge und Fracht für andere Händler.</span></a>
-<a href="#yakinda"><b>Händlerschaft <span class="tag">Demnächst</span></b><span>Werde Regionalhändler einer Marke.</span></a>
-<a href="#yakinda"><b>Partnerschaft <span class="tag">Demnächst</span></b><span>Gemeinsam mit anderen Händlern größer werden.</span></a>
+<a href="#yakinda"><b>Neue Produktionslinien <span class="tag">Demnächst</span></b><span>Deine eigene Kette vom Rohstoff bis ins Regal.</span></a>
+<a href="#yakinda"><b>Transportgeschäft <span class="tag">Demnächst</span></b><span>Fahre mit deinen Fahrzeugen Ladungen anderer Händler.</span></a>
+<a href="#yakinda"><b>Händlerschaft <span class="tag">Demnächst</span></b><span>Werde regionaler Händler einer Marke.</span></a>
+<a href="#yakinda"><b>Partnerschaften <span class="tag">Demnächst</span></b><span>Mach große Geschäfte zusammen mit anderen Händlern.</span></a>
 </div>`],
 ["Häufige Fragen",`<h1>Häufige Fragen</h1>
 <h2>Kann ich offline spielen?</h2><p>Nein, das Spiel braucht Internet. Deine Angebote verkaufen sich aber weiter, während du weg bist.</p>
@@ -532,7 +770,9 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Geht mein Fortschritt verloren?</h2><p>Ein Gastkonto ist an das Gerät gebunden (Handy oder Tablet). Verknüpfe es mit Google, dann bleibt dein Fortschritt in deinem Konto.</p>
 <h2>Mein VIP oder meine Edelsteine fehlen.</h2><p>Nutze „Käufe wiederherstellen“ in den Einstellungen. Hilft das nicht, schreib uns über die <a href="support.html">Support</a>-Seite.</p>
 <h2>Wie lösche ich mein Konto?</h2><p>Einstellungen > Konto löschen. Details: <a href="delete-account.html">Konto löschen</a>.</p>
-<h2>Ich habe einen Fehler gefunden oder eine Idee.</h2><p>Nutze den Support-Chat im Spiel oder die E-Mail auf der <a href="support.html">Support</a>-Seite.</p>`]
+<h2>Ich habe einen Fehler gefunden oder eine Idee.</h2><p>Nutze den Support-Chat im Spiel oder die E-Mail auf der <a href="support.html">Support</a>-Seite.</p>
+<h2>Habe ich Nachteile, wenn ich in einem anderen Land starte?</h2><p>Nein. Die Länder sind gleichwertig, und Ranglisten nutzen einen gemeinsamen Spielwert.</p>
+<h2>Was passiert, wenn ich einen Kredit nicht zurückzahlen kann?</h2><p>Es kommen 10 % Verzugsgebühr dazu, und du bekommst 24 Stunden Aufschub. Details: Abschnitt Bank.</p>`]
 ]};
 
 const side=document.getElementById("side"),main=document.getElementById("main"),sel=document.getElementById("secsel");
