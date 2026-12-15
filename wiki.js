@@ -195,9 +195,14 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıt olurken isteğe bağlı Davet kodu alanına senin ID'ni yazar. Oyundan paylaştığın davet bağlantısı bir sayfa açar: Android'de bu sayfadan oyunu kuranın kodu kendiliğinden gelir, iPhone'da kodu kopyalayıp yapıştırmak yeterlidir.</p>
 <ul><li>Arkadaşın Seviye 6'ya gelip hesabını Google ya da Apple ile bağlayınca ikinize de ödül verilir.</li>
 <li>Misafir hesaplar ve aynı telefondaki hesaplar sayılmaz.</li>
-<li>Ödüller posta kutuna düşer; "Al" ile alırsın. 1, 3, 5, 7 ve 10 davette ek kademe ödülleri vardır.</li></ul>
-<h2>Paylaşım etkinliği</h2>
-<p>Oyunu sosyal medyada hazır metinle paylaşıp @tradeholdgame hesabını etiketlersen, paylaşımını gördüğümüzde ödülünü ID'ne göndeririz. Bu etkinlik süreklidir.</p>`],
+<li>Ödüller posta kutuna düşer; "Al" ile alırsın. Sayılan her arkadaş için 10 elmas, belirli sayılarda da ek kademe ödülü gelir.</li></ul>
+<div class="scroll"><table><tr><th>Sayılan davet</th><th>Kademe ödülü</th><th>Toplam kazandığın</th></tr><tr><td>1</td><td>20 elmas</td><td>30 elmas</td></tr><tr><td>10</td><td>150 elmas</td><td>270 elmas</td></tr><tr><td>20</td><td>230 elmas</td><td>600 elmas</td></tr><tr><td>30</td><td>250 elmas</td><td>950 elmas</td></tr><tr><td>40</td><td>300 elmas</td><td>1350 elmas</td></tr><tr><td>50</td><td>350 elmas</td><td>1800 elmas</td></tr></table></div>
+<p>10 davetin toplamı 30 günlük VIP Lite, 20 davetin toplamı 30 günlük VIP eder. Kademeler bir kez alınır.</p>
+<h2>Paylaş ekranı</h2>
+<p>Elmas mağazasındaki ya da davet ekranındaki "Paylaş" düğmesi sana özel bir görsel hazırlar: şirketin, haftalık kârın ya da elindeki malın gerçek fiyat grafiği ve davet kodun. Instagram, TikTok, WhatsApp, Threads ya da X'i seçersin; uygulama paylaşmaya hazır açılır. Arkadaşına sadece kısa davet yazısını da gönderebilirsin.</p>
+<p>Paylaşmanın kendisine ödül verilmez. Ödül, kodunla gelen arkadaşın Seviye 6'ya gelip hesabını bağlayınca ikinize birlikte gelir. Güzel bir an yaşadığında oyun günde en çok bir kez paylaşmayı önerir; kapatman yeterli.</p>
+<h2>Canlı etkinlikler</h2>
+<p>Zaman zaman bütün tüccarlar için aynı anda etkinlik başlar: kargo hızlanır, kargo ucuzlar, satış hızlanır, seviye puanı artar, tedarik ucuzlar, üretim hızlanır ya da pazaryeri komisyonu düşer. Etkinlik sürerken Merkez'de bir şerit görünür; dokununca neyin değiştiğini ve ne zaman biteceğini okursun. Etki kendiliğinden işler, bir şey açman gerekmez. Etkinlikten önce yola çıkan kargonun süresi değişmez, satıştaki ilanların etkinlik boyunca hızlanır.</p>`],
 ["VIP, video ve elmas",`<h1>VIP, video ve elmas</h1>
 <p>Tradehold'da oyun parası satılmaz. Kazanmak her zaman senin kararlarına bağlıdır; para harcamak sadece bekleme süresini kısaltır.</p>
 <h2>Videolar (isteğe bağlı)</h2>
@@ -208,6 +213,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>İlanlarını kendin takip edersen aynı kazancı VIP olmadan da alırsın.</p>
 <h2>Elmas</h2>
 <p>Elmasla yoldaki kargoyu hemen getirebilir, ilandaki malı hemen satabilir ya da VIP açabilirsin. Elmasla oyun parası alınmaz. Elmas paketleri mağazaya eklendiğinde fiyatlar uygulama içinde gösterilir.</p>
+<p>Elmasla 30 günlük VIP Lite da açılır (270 elmas): otomatik piyasa takibi, kendiliğinden yenilenen mevduat ve piyasa ekranının tamamı. Video ödülleri yine videoyla alınır.</p>
 <p>Abonelik ve satın alma kuralları <a href="terms.html#abonelik">Kullanım Koşulları</a> sayfasında.</p>`],
 ["Yakında",`<h1>Yakında</h1>
 <p>Yol haritasındaki büyük sistemler. Oyunda Profil > Yakında ekranında "Bekliyorum" diyerek hangisini istediğini söyleyebilirsin; önceliği oyuncular belirler.</p>
@@ -423,9 +429,14 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Your invite code is your player ID. When signing up, your friend enters your ID in the optional Invite code field. The invite link you share from the game opens a page: on Android the code is filled in automatically when the game is installed from that page; on iPhone just copy and paste the code.</p>
 <ul><li>When your friend reaches level 6 and links their account to Google or Apple, you both get a reward.</li>
 <li>Guest accounts and accounts on the same phone do not count.</li>
-<li>Rewards land in your mailbox; tap "Claim" to collect them. There are extra tier rewards at 1, 3, 5, 7 and 10 invites.</li></ul>
-<h2>Sharing event</h2>
-<p>Share the game on social media with the ready-made text and tag @tradeholdgame; when we see your post, we send your reward to your ID. This event is ongoing.</p>`],
+<li>Rewards arrive in your mailbox; collect them with "Claim". Every friend that counts gives 10 gems, and certain totals give an extra tier reward.</li></ul>
+<div class="scroll"><table><tr><th>Invites counted</th><th>Tier reward</th><th>Total earned</th></tr><tr><td>1</td><td>20 gems</td><td>30 gems</td></tr><tr><td>10</td><td>150 gems</td><td>270 gems</td></tr><tr><td>20</td><td>230 gems</td><td>600 gems</td></tr><tr><td>30</td><td>250 gems</td><td>950 gems</td></tr><tr><td>40</td><td>300 gems</td><td>1350 gems</td></tr><tr><td>50</td><td>350 gems</td><td>1800 gems</td></tr></table></div>
+<p>10 invites add up to 30 days of VIP Lite, 20 invites to 30 days of VIP. Each tier is paid once.</p>
+<h2>Share screen</h2>
+<p>The "Share" button in the gem store or on the invite screen creates an image just for you: your company, your weekly profit or the real price chart of goods you hold, plus your invite code. Pick Instagram, TikTok, WhatsApp, Threads or X and the app opens ready to share. You can also send a friend just the short invite text.</p>
+<p>Sharing itself is not rewarded. The reward comes to both of you when a friend who used your code reaches Level 6 and links their account. After a great moment the game suggests sharing at most once a day; simply close it if you do not want to.</p>
+<h2>Live events</h2>
+<p>From time to time an event starts for all traders at once: faster cargo, cheaper cargo, faster sales, more experience, cheaper supply, faster production or lower marketplace commission. While it runs you see a strip on the Home screen; tap it to read what changes and when it ends. It works by itself, you do not need to switch anything on. Cargo that left before the event keeps its arrival time, and your open listings sell faster during the event.</p>`],
 ["VIP, videos and gems",`<h1>VIP, videos and gems</h1>
 <p>Tradehold never sells in-game money. Earning always depends on your decisions; spending money only shortens waiting times.</p>
 <h2>Videos (optional)</h2>
@@ -436,6 +447,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>If you track your listings yourself, you can earn the same without VIP.</p>
 <h2>Gems</h2>
 <p>With gems you can deliver a shipment instantly, sell a listing instantly or get VIP. Gems cannot buy in-game money. When gem packs are added to the store, prices are shown in the app.</p>
+<p>Gems also unlock 30 days of VIP Lite (270 gems): automatic market tracking, deposits that renew themselves and the full market screen. Video rewards still need a video.</p>
 <p>Subscription and purchase rules are on the <a href="terms.html#abonelik">Terms of Use</a> page.</p>`],
 ["Coming soon",`<h1>Coming soon</h1>
 <p>The big systems on our roadmap. In the game, go to Profile > Coming soon and tap "I want this" to tell us which you want; players set the priority.</p>
@@ -651,9 +663,14 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyat zamanı istəyə bağlı Dəvət kodu sahəsinə sənin ID-ni yazır. Oyundan paylaşdığın dəvət linki bir səhifə açır: Android-də oyunu bu səhifədən quranın kodu özü gəlir, iPhone-da kodu kopyalayıb yapışdırmaq kifayətdir.</p>
 <ul><li>Dostun 6-cı səviyyəyə çatıb hesabını Google və ya Apple ilə bağlayanda ikinizə də mükafat verilir.</li>
 <li>Qonaq hesablar və eyni telefondakı hesablar sayılmır.</li>
-<li>Mükafatlar poçt qutuna düşür; "Al" ilə götürürsən. 1, 3, 5, 7 və 10 dəvətdə əlavə pillə mükafatları var.</li></ul>
-<h2>Paylaşım tədbiri</h2>
-<p>Oyunu sosial mediada hazır mətnlə paylaşıb @tradeholdgame hesabını etiketləsən, paylaşımını görəndə mükafatını ID-nə göndəririk. Bu tədbir davamlıdır.</p>`],
+<li>Mükafatlar poçt qutuna düşür; "Al" ilə götürürsən. Sayılan hər dost üçün 10 almaz, müəyyən saylarda isə əlavə pillə mükafatı gəlir.</li></ul>
+<div class="scroll"><table><tr><th>Sayılan dəvət</th><th>Pillə mükafatı</th><th>Cəmi qazandığın</th></tr><tr><td>1</td><td>20 almaz</td><td>30 almaz</td></tr><tr><td>10</td><td>150 almaz</td><td>270 almaz</td></tr><tr><td>20</td><td>230 almaz</td><td>600 almaz</td></tr><tr><td>30</td><td>250 almaz</td><td>950 almaz</td></tr><tr><td>40</td><td>300 almaz</td><td>1350 almaz</td></tr><tr><td>50</td><td>350 almaz</td><td>1800 almaz</td></tr></table></div>
+<p>10 dəvətin cəmi 30 günlük VIP Lite, 20 dəvətin cəmi 30 günlük VIP edir. Hər pillə bir dəfə alınır.</p>
+<h2>Paylaş ekranı</h2>
+<p>Almaz mağazasındakı və ya dəvət ekranındakı "Paylaş" düyməsi sənə özəl şəkil hazırlayır: şirkətin, həftəlik mənfəətin və ya əlindəki malın real qiymət qrafiki və dəvət kodun. Instagram, TikTok, WhatsApp, Threads və ya X seçirsən; tətbiq paylaşmağa hazır açılır. Dostuna yalnız qısa dəvət mətnini də göndərə bilərsən.</p>
+<p>Paylaşmağın özünə mükafat verilmir. Mükafat kodunla gələn dostun 6-cı səviyyəyə çatıb hesabını bağlayanda ikinizə birlikdə gəlir. Gözəl bir an yaşayanda oyun gündə ən çox bir dəfə paylaşmağı təklif edir; bağlamaq kifayətdir.</p>
+<h2>Canlı tədbirlər</h2>
+<p>Vaxtaşırı bütün tacirlər üçün eyni anda tədbir başlayır: daşıma sürətlənir və ya ucuzlaşır, satış sürətlənir, səviyyə xalı artır, təchizat ucuzlaşır, istehsal sürətlənir və ya bazar komissiyası düşür. Tədbir davam edərkən Mərkəzdə zolaq görünür; toxunanda nəyin dəyişdiyini və nə vaxt bitdiyini oxuyursan. Təsir özü işləyir. Tədbirdən əvvəl yola çıxan yükün vaxtı dəyişmir, satışdakı elanların tədbir boyu sürətlənir.</p>`],
 ["VIP, video və almaz",`<h1>VIP, video və almaz</h1>
 <p>Tradehold-da oyun pulu satılmır. Qazanc həmişə sənin qərarlarından asılıdır; pul xərcləmək yalnız gözləmə müddətini qısaldır.</p>
 <h2>Videolar (istəyə bağlı)</h2>
@@ -664,6 +681,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Elanlarını özün izləsən, eyni qazancı VIP olmadan da əldə edirsən.</p>
 <h2>Almaz</h2>
 <p>Almazla yoldakı yükü dərhal gətirə, elandakı malı dərhal sata və ya VIP aça bilərsən. Almazla oyun pulu alınmır. Almaz paketləri mağazaya əlavə olunanda qiymətlər tətbiqdə göstərilir.</p>
+<p>Almazla 30 günlük VIP Lite da açılır (270 almaz): avtomatik bazar izləmə, özü yenilənən depozit və bazar ekranının hamısı. Video mükafatları yenə videoyla alınır.</p>
 <p>Abunəlik və alış qaydaları <a href="terms.html#abonelik">İstifadə Şərtləri</a> səhifəsindədir.</p>`],
 ["Tezliklə",`<h1>Tezliklə</h1>
 <p>Yol xəritəsindəki böyük sistemlər. Oyunda Profil > Tezliklə ekranında "Gözləyirəm" deyərək hansını istədiyini bildirə bilərsən; prioriteti oyunçular müəyyən edir.</p>
@@ -879,9 +897,14 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Dein Einladungscode ist deine Spieler-ID. Bei der Anmeldung trägt dein Freund deine ID in das optionale Feld Einladungscode ein. Der Einladungslink, den du aus dem Spiel teilst, öffnet eine Seite: Unter Android wird der Code automatisch übernommen, wenn das Spiel über diese Seite installiert wird; auf dem iPhone kopierst du den Code einfach und fügst ihn ein.</p>
 <ul><li>Wenn dein Freund Level 6 erreicht und sein Konto mit Google oder Apple verknüpft, bekommt ihr beide eine Belohnung.</li>
 <li>Gastkonten und Konten auf demselben Telefon zählen nicht.</li>
-<li>Belohnungen landen in deinem Postfach; mit „Abholen“ nimmst du sie. Bei 1, 3, 5, 7 und 10 Einladungen gibt es zusätzliche Stufenbelohnungen.</li></ul>
-<h2>Teilen-Aktion</h2>
-<p>Teile das Spiel mit dem vorbereiteten Text in sozialen Medien und markiere @tradeholdgame; sobald wir deinen Beitrag sehen, schicken wir die Belohnung an deine ID. Diese Aktion läuft dauerhaft.</p>`],
+<li>Belohnungen landen in deinem Postfach; mit „Abholen“ nimmst du sie. Jeder gezählte Freund bringt 10 Edelsteine, bei bestimmten Anzahlen kommt eine Stufenbelohnung dazu.</li></ul>
+<div class="scroll"><table><tr><th>Gezählte Einladungen</th><th>Stufenbelohnung</th><th>Insgesamt</th></tr><tr><td>1</td><td>20 Edelsteine</td><td>30 Edelsteine</td></tr><tr><td>10</td><td>150 Edelsteine</td><td>270 Edelsteine</td></tr><tr><td>20</td><td>230 Edelsteine</td><td>600 Edelsteine</td></tr><tr><td>30</td><td>250 Edelsteine</td><td>950 Edelsteine</td></tr><tr><td>40</td><td>300 Edelsteine</td><td>1350 Edelsteine</td></tr><tr><td>50</td><td>350 Edelsteine</td><td>1800 Edelsteine</td></tr></table></div>
+<p>10 Einladungen ergeben zusammen 30 Tage VIP Lite, 20 Einladungen 30 Tage VIP. Jede Stufe gibt es einmal.</p>
+<h2>Teilen-Bildschirm</h2>
+<p>Der Knopf „Teilen“ im Edelstein-Shop oder im Einladungsfenster erstellt ein Bild nur für dich: deine Firma, dein Wochengewinn oder die echte Preiskurve deiner Ware, dazu dein Einladungscode. Wähle Instagram, TikTok, WhatsApp, Threads oder X; die App öffnet sich fertig zum Teilen. Du kannst einem Freund auch nur den kurzen Einladungstext schicken.</p>
+<p>Das Teilen selbst wird nicht belohnt. Die Belohnung bekommt ihr beide, wenn dein Freund mit deinem Code Level 6 erreicht und sein Konto verknüpft. Nach einem besonderen Moment schlägt das Spiel höchstens einmal am Tag das Teilen vor; du kannst es einfach schließen.</p>
+<h2>Live-Events</h2>
+<p>Von Zeit zu Zeit startet ein Event für alle Händler gleichzeitig: schnellere oder günstigere Fracht, schnellere Verkäufe, mehr Erfahrung, günstigerer Einkauf, schnellere Produktion oder weniger Marktplatzprovision. Während es läuft, siehst du auf dem Startbildschirm einen Streifen; tippe darauf, um zu lesen, was sich ändert und wann es endet. Es wirkt von selbst. Fracht, die vorher losfuhr, behält ihre Ankunftszeit; deine laufenden Angebote verkaufen sich während des Events schneller.</p>`],
 ["VIP, Videos und Edelsteine",`<h1>VIP, Videos und Edelsteine</h1>
 <p>In Tradehold wird kein Spielgeld verkauft. Gewinn hängt immer von deinen Entscheidungen ab; Geld auszugeben verkürzt nur Wartezeiten.</p>
 <h2>Videos (freiwillig)</h2>
@@ -892,6 +915,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Wenn du deine Angebote selbst verfolgst, verdienst du ohne VIP genauso viel.</p>
 <h2>Edelsteine</h2>
 <p>Mit Edelsteinen kannst du eine Lieferung sofort ankommen lassen, ein Angebot sofort verkaufen oder VIP holen. Spielgeld kann man mit Edelsteinen nicht kaufen. Sobald Edelstein-Pakete im Shop sind, stehen die Preise in der App.</p>
+<p>Mit Edelsteinen gibt es auch 30 Tage VIP Lite (270 Edelsteine): automatische Marktverfolgung, selbst verlängernde Einlagen und der ganze Marktbildschirm. Video-Belohnungen weiterhin per Video.</p>
 <p>Abo- und Kaufregeln findest du in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
 ["Demnächst",`<h1>Demnächst</h1>
 <p>Große Systeme auf der Roadmap. Tippe im Spiel unter Profil > Demnächst auf „Will ich“; die Spieler bestimmen die Reihenfolge.</p>
