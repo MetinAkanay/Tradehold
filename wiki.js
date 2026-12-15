@@ -135,11 +135,16 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <li><b>Depodan depoya sevk:</b> O ülkede depo açınca malı topluca gönderir, orada yerel olarak satarsın. Adet başına daha kârlıdır; ilk parti yavaş gelir.</li></ul>
 <p>Uluslararası taşıma ücreti mal değerinin küçük bir yüzdesidir ve mesafeyle artar. Uçak çok daha hızlı ama daha pahalıdır.</p>
 <div class="tip">Yabancı satıcılar bir ülkenin yerli piyasasını ancak sınırlı ölçüde etkileyebilir. Hiçbir ülkenin dengesi dışarıdan bozulamaz.</div>
-<h2>İhracat gücü</h2>
-<p>Her ülkenin güçlü olduğu iki kategori vardır. O ülkedeki deponda duran bu kategorilerin malını yurt dışına satarken ya da sevk ederken gümrüğün yarısını ödersin (%5 yerine %2,5). Ülkenin kendi iç piyasasında bir etkisi yoktur; başka ülkeden gelen bir oyuncu orada depo açınca o da aynı avantajı kullanır.</p>
-<div class="scroll"><table><tr><th>Ülke</th><th>Yarı gümrüklü ihracat</th></tr><tr><td>Türkiye</td><td>Tekstil, Ayakkabı ve Çanta</td></tr><tr><td>Almanya</td><td>Elektronik, Oyuncak</td></tr><tr><td>İngiltere</td><td>Anne ve Bebek, Kozmetik</td></tr><tr><td>Azerbaycan</td><td>Ev ve Mutfak, Takı ve Aksesuar</td></tr></table></div>
+<h2>Güvenilir İhracatçı</h2>
+<p>Bir ülkeden yurt dışına sattıkça o ülkede o kategorinin gümrüğü kademe kademe düşer. Beş kademe vardır: Bronz ilk günlerde gelir, Elmas birkaç ay ister.</p>
+<div class="scroll"><table><tr><th>Kademe</th><th>Gümrük</th></tr><tr><td>Başlangıç</td><td>%5</td></tr><tr><td>Bronz</td><td>%4,5</td></tr><tr><td>Gümüş</td><td>%4</td></tr><tr><td>Altın</td><td>%3,5</td></tr><tr><td>Platin</td><td>%3</td></tr><tr><td>Elmas</td><td>%2,5</td></tr></table></div>
+<ul><li>Sadece yurt dışında tamamlanan satış sayılır. Malı başka ülkedeki depona göndermek tek başına yetmez; orada satılınca, malın çıktığı ülkeye yazılır.</li>
+<li>Malı ülkeler arasında dolaştırmak ilerletmez. Aynı mal bir kez sayılır, kendi ülkesine dönen mal sayılmaz. Başka oyunculara yapılan satış da sayılmaz.</li>
+<li>Kategorideki bütün ürünler hedefe gelince kademe açılır. Önden giden ürünler arkada ilerlemeye devam eder.</li>
+<li>Pahalı üründe hedef az, ucuz üründe çoktur. Kazanılan kademe geri alınmaz.</li></ul>
+<p>İkinci ülkeni açınca ilerlemeni Ülke detayında görürsün: bir kategoriye dokun, ürün ürün durumu açılır.</p>
 <h2>Ülke detayı</h2>
-<p>Ülkeler ekranındaki <b>Ülke detayı</b> düğmesi o ülkenin kısa bir özetini açar: yerel tüccar, dükkan ve depo sayısı, her kategoride kaç tüccar olduğu ve il il dükkan ve depo dağılımı. Öncü ve ihracat gücü olan kategoriler burada simgeyle işaretlenir. Bilgiler birkaç dakikada bir yenilenir.</p>`],
+<p>Ülkeler ekranındaki <b>Ülke detayı</b> düğmesi o ülkenin kısa bir özetini açar: yerel tüccar, dükkan ve depo sayısı, her kategoride kaç tüccar olduğu ve il il dükkan ve depo dağılımı. Öncü hediyesi verilen kategoriler hediye, ihracat kademen olan kategoriler uçak simgesiyle işaretlenir. Bilgiler birkaç dakikada bir yenilenir.</p>`],
 ["Döviz",`<h1>Döviz</h1>
 <p>TL, Euro, Sterlin ve Manat oyunda birbirine yakın değerlerdedir (gerçek hayattaki kurlar değil). Kurlar canlıdır: zamanla ve oyuncuların alış-satışıyla oynar, bazen biri diğerini geçer, ama hep ortalama bir değer çevresinde kalır.</p>
 <ul><li>Banka ekranındaki Döviz bölümünde her paranın senin paranla grafiğini görürsün.</li>
@@ -358,11 +363,16 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <li><b>Warehouse to warehouse:</b> With a warehouse there, you ship goods in bulk and sell locally. This earns more per unit; the first batch arrives slowly.</li></ul>
 <p>International transport costs a small percentage of the goods' value and grows with distance. Air is much faster but more expensive.</p>
 <div class="tip">Foreign sellers can affect a country's local market only to a limited degree. No country's balance can be broken from outside.</div>
-<h2>Export strength</h2>
-<p>Each country is strong in two categories. Goods of those categories kept in your depot in that country pay half customs when you sell or ship them abroad (2.5% instead of 5%). It has no effect on the country's own home market, and a player from another country who opens a depot there gets the same advantage.</p>
-<div class="scroll"><table><tr><th>Country</th><th>Half-duty export</th></tr><tr><td>Türkiye</td><td>Textiles, Shoes and Bags</td></tr><tr><td>Germany</td><td>Electronics, Toys</td></tr><tr><td>United Kingdom</td><td>Mother and Baby, Cosmetics</td></tr><tr><td>Azerbaijan</td><td>Home and Kitchen, Jewellery and Accessories</td></tr></table></div>
+<h2>Trusted Exporter</h2>
+<p>The more you sell abroad from a country, the lower your customs for that category there. There are five tiers: Bronze comes in the first days, Diamond takes a few months.</p>
+<div class="scroll"><table><tr><th>Tier</th><th>Customs</th></tr><tr><td>Start</td><td>5%</td></tr><tr><td>Bronze</td><td>4.5%</td></tr><tr><td>Silver</td><td>4%</td></tr><tr><td>Gold</td><td>3.5%</td></tr><tr><td>Platinum</td><td>3%</td></tr><tr><td>Diamond</td><td>2.5%</td></tr></table></div>
+<ul><li>Only completed sales abroad count. Sending goods to your depot in another country is not enough; once they sell there, they count for the country they left from.</li>
+<li>Moving goods around between countries does not help. The same goods count once, and goods that return to their own country do not count. Sales to other players do not count either.</li>
+<li>A tier opens when every product of the category reaches its goal. Products that are ahead keep progressing in the background.</li>
+<li>Expensive products have lower goals, cheap ones higher. A tier you have earned is never taken back.</li></ul>
+<p>Once you open your second country, you can follow your progress in Country details: tap a category to see it product by product.</p>
 <h2>Country details</h2>
-<p>The <b>Country details</b> button on the Countries screen opens a short summary of that country: local traders, shops and depots, how many traders each category has, and shops and depots province by province. Pioneer and export categories are marked with icons. The figures refresh every few minutes.</p>`],
+<p>The <b>Country details</b> button on the Countries screen opens a short summary of that country: local traders, shops and depots, how many traders each category has, and shops and depots province by province. Categories with a Pioneer gift are marked with a gift, and categories where you hold an export tier with a plane. The figures refresh every few minutes.</p>`],
 ["Currency exchange",`<h1>Currency exchange</h1>
 <p>In the game, the lira, euro, pound and manat have values close to each other (not real-world rates). Rates are live: they move over time and with players' buying and selling, sometimes one overtakes another, but they always stay around an average value.</p>
 <ul><li>The Exchange section of the Bank screen shows a chart of every currency against yours.</li>
@@ -581,11 +591,16 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <li><b>Anbardan anbara göndəriş:</b> Orada anbar açanda malı topdan göndərib yerli satırsan. Ədəd başına daha gəlirlidir; ilk partiya yavaş gəlir.</li></ul>
 <p>Beynəlxalq daşıma haqqı malın dəyərinin kiçik bir faizidir və məsafə ilə artır. Təyyarə çox daha sürətli, amma daha bahadır.</p>
 <div class="tip">Xarici satıcılar bir ölkənin yerli bazarına yalnız məhdud təsir edə bilər. Heç bir ölkənin balansı kənardan pozula bilməz.</div>
-<h2>İxrac gücü</h2>
-<p>Hər ölkə iki kateqoriyada güclüdür. Həmin ölkədəki anbarında olan bu kateqoriyaların malını xaricə satanda və ya göndərəndə gömrüyün yarısını ödəyirsən (5% əvəzinə 2,5%). Ölkənin öz daxili bazarına təsiri yoxdur; başqa ölkədən gələn oyunçu orada anbar açsa, eyni üstünlükdən o da istifadə edir.</p>
-<div class="scroll"><table><tr><th>Ölkə</th><th>Yarı gömrüklü ixrac</th></tr><tr><td>Türkiyə</td><td>Tekstil, Ayaqqabı və çanta</td></tr><tr><td>Almaniya</td><td>Elektronika, Oyuncaq</td></tr><tr><td>Böyük Britaniya</td><td>Ana və körpə, Kosmetika</td></tr><tr><td>Azərbaycan</td><td>Ev və mətbəx, Zinət və aksesuar</td></tr></table></div>
+<h2>Etibarlı İxracatçı</h2>
+<p>Bir ölkədən xaricə satdıqca həmin ölkədə o kateqoriyanın gömrüyü pillə-pillə azalır. Beş pillə var: birincisi ilk günlərdə gəlir, sonuncusu bir neçə ay istəyir.</p>
+<div class="scroll"><table><tr><th>Pillə</th><th>Gömrük</th></tr><tr><td>Başlanğıc</td><td>5%</td></tr><tr><td>Bürünc</td><td>4,5%</td></tr><tr><td>Gümüş</td><td>4%</td></tr><tr><td>Qızıl</td><td>3,5%</td></tr><tr><td>Platin</td><td>3%</td></tr><tr><td>Almaz</td><td>2,5%</td></tr></table></div>
+<ul><li>Yalnız xaricdə tamamlanan satış sayılır. Malı başqa ölkədəki anbarına göndərmək tək başına bəs etmir; orada satılanda malın çıxdığı ölkəyə yazılır.</li>
+<li>Malı ölkələr arasında dolaşdırmaq irəlilətmir. Eyni mal bir dəfə sayılır, öz ölkəsinə qayıdan mal sayılmır. Başqa oyunçulara satış da sayılmır.</li>
+<li>Kateqoriyadakı bütün məhsullar hədəfə çatanda pillə açılır. Öndə gedən məhsullar arxada irəliləməyə davam edir.</li>
+<li>Bahalı məhsulda hədəf az, ucuz məhsulda çoxdur. Qazanılan pillə geri alınmır.</li></ul>
+<p>İkinci ölkəni açanda irəliləyişini Ölkə detallarında görürsən: bir kateqoriyaya toxun, məhsul-məhsul vəziyyət açılır.</p>
 <h2>Ölkə detalları</h2>
-<p>Ölkələr ekranındakı <b>Ölkə detalları</b> düyməsi həmin ölkənin qısa xülasəsini açır: yerli tacir, mağaza və anbar sayı, hər kateqoriyada neçə tacir olduğu və rayonlar üzrə mağaza və anbar bölgüsü. Öncül və ixrac kateqoriyaları nişanla işarələnir. Rəqəmlər bir neçə dəqiqədən bir yenilənir.</p>`],
+<p>Ölkələr ekranındakı <b>Ölkə detalları</b> düyməsi həmin ölkənin qısa xülasəsini açır: yerli tacir, mağaza və anbar sayı, hər kateqoriyada neçə tacir olduğu və rayonlar üzrə mağaza və anbar bölgüsü. Öncül hədiyyəsi olan kateqoriyalar hədiyyə, ixrac pillən olan kateqoriyalar təyyarə nişanı ilə işarələnir. Rəqəmlər bir neçə dəqiqədən bir yenilənir.</p>`],
 ["Valyuta",`<h1>Valyuta</h1>
 <p>Oyunda lirə, avro, funt və manat bir-birinə yaxın dəyərlərdədir (real məzənnələr deyil). Məzənnələr canlıdır: zamanla və oyunçuların alış-satışı ilə dəyişir, bəzən biri digərini keçir, amma həmişə orta dəyər ətrafında qalır.</p>
 <ul><li>Bank ekranının Valyuta bölməsində hər pulun sənin pulunla qrafikini görürsən.</li>
@@ -804,11 +819,16 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <li><b>Lager zu Lager:</b> Mit einem Lager vor Ort schickst du Waren gesammelt hin und verkaufst lokal. Das bringt pro Stück mehr; die erste Lieferung kommt langsam.</li></ul>
 <p>Internationaler Transport kostet einen kleinen Prozentsatz des Warenwerts und steigt mit der Entfernung. Flugzeuge sind viel schneller, aber teurer.</p>
 <div class="tip">Ausländische Verkäufer können den heimischen Markt eines Landes nur begrenzt beeinflussen. Das Gleichgewicht eines Landes kann von außen nicht zerstört werden.</div>
-<h2>Exportstärke</h2>
-<p>Jedes Land ist in zwei Kategorien stark. Waren dieser Kategorien, die in deinem Lager in diesem Land liegen, zahlen nur den halben Zoll, wenn du sie ins Ausland verkaufst oder schickst (2,5 % statt 5 %). Auf den Inlandsmarkt des Landes hat das keine Wirkung, und ein Spieler aus einem anderen Land, der dort ein Lager eröffnet, bekommt denselben Vorteil.</p>
-<div class="scroll"><table><tr><th>Land</th><th>Export zum halben Zoll</th></tr><tr><td>Türkei</td><td>Textilien, Schuhe und Taschen</td></tr><tr><td>Deutschland</td><td>Elektronik, Spielzeug</td></tr><tr><td>Vereinigtes Königreich</td><td>Mutter und Baby, Kosmetik</td></tr><tr><td>Aserbaidschan</td><td>Haushalt und Küche, Schmuck und Accessoires</td></tr></table></div>
+<h2>Zuverlässiger Exporteur</h2>
+<p>Je mehr du aus einem Land ins Ausland verkaufst, desto niedriger wird dort dein Zoll für diese Kategorie. Es gibt fünf Stufen: Bronze kommt in den ersten Tagen, Diamant braucht ein paar Monate.</p>
+<div class="scroll"><table><tr><th>Stufe</th><th>Zoll</th></tr><tr><td>Start</td><td>5 %</td></tr><tr><td>Bronze</td><td>4,5 %</td></tr><tr><td>Silber</td><td>4 %</td></tr><tr><td>Gold</td><td>3,5 %</td></tr><tr><td>Platin</td><td>3 %</td></tr><tr><td>Diamant</td><td>2,5 %</td></tr></table></div>
+<ul><li>Nur abgeschlossene Verkäufe im Ausland zählen. Ware in dein Lager in einem anderen Land zu schicken reicht nicht; erst wenn sie dort verkauft ist, zählt sie für das Land, aus dem sie kam.</li>
+<li>Ware zwischen Ländern hin und her zu schicken bringt nichts. Dieselbe Ware zählt einmal, und Ware, die in ihr eigenes Land zurückkehrt, zählt nicht. Verkäufe an andere Spieler zählen auch nicht.</li>
+<li>Eine Stufe öffnet sich, wenn alle Produkte der Kategorie ihr Ziel erreicht haben. Produkte, die voraus sind, machen im Hintergrund weiter Fortschritt.</li>
+<li>Teure Produkte haben niedrigere Ziele, günstige höhere. Eine erreichte Stufe bleibt dir.</li></ul>
+<p>Sobald du dein zweites Land öffnest, siehst du deinen Fortschritt in den Länderdetails: Tippe auf eine Kategorie, um ihn Produkt für Produkt zu sehen.</p>
 <h2>Länderdetails</h2>
-<p>Die Schaltfläche <b>Länderdetails</b> im Länder-Bildschirm öffnet eine kurze Übersicht des Landes: lokale Händler, Läden und Lager, wie viele Händler jede Kategorie hat, und Läden und Lager nach Provinz. Pionier- und Exportkategorien sind mit Symbolen markiert. Die Zahlen werden alle paar Minuten aktualisiert.</p>`],
+<p>Die Schaltfläche <b>Länderdetails</b> im Länder-Bildschirm öffnet eine kurze Übersicht des Landes: lokale Händler, Läden und Lager, wie viele Händler jede Kategorie hat, und Läden und Lager nach Provinz. Kategorien mit Pioniergeschenk sind mit einem Geschenk markiert, Kategorien mit einer Exportstufe von dir mit einem Flugzeug. Die Zahlen werden alle paar Minuten aktualisiert.</p>`],
 ["Devisen",`<h1>Devisen</h1>
 <p>Im Spiel liegen Lira, Euro, Pfund und Manat nah beieinander (keine echten Kurse). Die Kurse sind live: Sie bewegen sich mit der Zeit und durch Käufe und Verkäufe der Spieler, manchmal überholt eine Währung die andere, aber sie bleiben stets um einen Mittelwert.</p>
 <ul><li>Im Bereich Devisen des Bank-Bildschirms siehst du für jede Währung ein Diagramm gegenüber deiner.</li>
