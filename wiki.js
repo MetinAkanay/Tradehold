@@ -144,7 +144,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <li>Pahalı üründe hedef az, ucuz üründe çoktur. Kazanılan kademe geri alınmaz.</li></ul>
 <p>İkinci ülkeni açınca ilerlemeni Ülke detayında görürsün: bir kategoriye dokun, ürün ürün durumu açılır.</p>
 <h2>Ülke detayı</h2>
-<p>Ülkeler ekranındaki <b>Ülke detayı</b> düğmesi o ülkenin kısa bir özetini açar: yerel tüccar, dükkan ve depo sayısı, her kategoride kaç tüccar olduğu ve il il dükkan ve depo dağılımı. Öncü hediyesi verilen kategoriler hediye, ihracat kademen olan kategoriler uçak simgesiyle işaretlenir. Bilgiler birkaç dakikada bir yenilenir.</p>`],
+<p>Ülkeler ekranındaki <b>Ülke detayı</b> düğmesi o ülkenin kısa bir özetini açar: yerel tüccar, dükkan ve depo sayısı, her kategoride kaç tüccar olduğu ve il il dükkan ve depo dağılımı. Öncü hediyesi verilen kategoriler hediye, ihracat kademen olan kategoriler uçak simgesiyle işaretlenir. Ayrıca bu ay o ülkeden en çok hangi kategorinin ihraç edildiği yazar: bütün oyuncuların yurt dışında sattığı mal sayılır, oyuncular arası satış sayılmaz. Bu satır yaklaşık saatte bir, diğer bilgiler birkaç dakikada bir yenilenir.</p>`],
 ["Döviz",`<h1>Döviz</h1>
 <p>TL, Euro, Sterlin ve Manat oyunda birbirine yakın değerlerdedir (gerçek hayattaki kurlar değil). Kurlar canlıdır: zamanla ve oyuncuların alış-satışıyla oynar, bazen biri diğerini geçer, ama hep ortalama bir değer çevresinde kalır.</p>
 <ul><li>Banka ekranındaki Döviz bölümünde her paranın senin paranla grafiğini görürsün.</li>
@@ -378,7 +378,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <li>Expensive products have lower goals, cheap ones higher. A tier you have earned is never taken back.</li></ul>
 <p>Once you open your second country, you can follow your progress in Country details: tap a category to see it product by product.</p>
 <h2>Country details</h2>
-<p>The <b>Country details</b> button on the Countries screen opens a short summary of that country: local traders, shops and depots, how many traders each category has, and shops and depots province by province. Categories with a Pioneer gift are marked with a gift, and categories where you hold an export tier with a plane. The figures refresh every few minutes.</p>`],
+<p>The <b>Country details</b> button on the Countries screen opens a short summary of that country: local traders, shops and depots, how many traders each category has, and shops and depots province by province. Categories with a Pioneer gift are marked with a gift, and categories where you hold an export tier with a plane. It also shows which category was exported most from that country this month: goods all players sold abroad count, sales between players do not. That line refreshes about once an hour, the other figures every few minutes.</p>`],
 ["Currency exchange",`<h1>Currency exchange</h1>
 <p>In the game, the lira, euro, pound and manat have values close to each other (not real-world rates). Rates are live: they move over time and with players' buying and selling, sometimes one overtakes another, but they always stay around an average value.</p>
 <ul><li>The Exchange section of the Bank screen shows a chart of every currency against yours.</li>
@@ -612,7 +612,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <li>Bahalı məhsulda hədəf az, ucuz məhsulda çoxdur. Qazanılan pillə geri alınmır.</li></ul>
 <p>İkinci ölkəni açanda irəliləyişini Ölkə detallarında görürsən: bir kateqoriyaya toxun, məhsul-məhsul vəziyyət açılır.</p>
 <h2>Ölkə detalları</h2>
-<p>Ölkələr ekranındakı <b>Ölkə detalları</b> düyməsi həmin ölkənin qısa xülasəsini açır: yerli tacir, mağaza və anbar sayı, hər kateqoriyada neçə tacir olduğu və rayonlar üzrə mağaza və anbar bölgüsü. Öncül hədiyyəsi olan kateqoriyalar hədiyyə, ixrac pillən olan kateqoriyalar təyyarə nişanı ilə işarələnir. Rəqəmlər bir neçə dəqiqədən bir yenilənir.</p>`],
+<p>Ölkələr ekranındakı <b>Ölkə detalları</b> düyməsi həmin ölkənin qısa xülasəsini açır: yerli tacir, mağaza və anbar sayı, hər kateqoriyada neçə tacir olduğu və rayonlar üzrə mağaza və anbar bölgüsü. Öncül hədiyyəsi olan kateqoriyalar hədiyyə, ixrac pillən olan kateqoriyalar təyyarə nişanı ilə işarələnir. Həmçinin bu ay həmin ölkədən ən çox hansı kateqoriyanın ixrac edildiyi yazılır: bütün oyunçuların xaricdə satdığı mal sayılır, oyunçular arası satış sayılmır. Bu sətir təxminən saatda bir, digər rəqəmlər bir neçə dəqiqədən bir yenilənir.</p>`],
 ["Valyuta",`<h1>Valyuta</h1>
 <p>Oyunda lirə, avro, funt və manat bir-birinə yaxın dəyərlərdədir (real məzənnələr deyil). Məzənnələr canlıdır: zamanla və oyunçuların alış-satışı ilə dəyişir, bəzən biri digərini keçir, amma həmişə orta dəyər ətrafında qalır.</p>
 <ul><li>Bank ekranının Valyuta bölməsində hər pulun sənin pulunla qrafikini görürsən.</li>
@@ -846,7 +846,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <li>Teure Produkte haben niedrigere Ziele, günstige höhere. Eine erreichte Stufe bleibt dir.</li></ul>
 <p>Sobald du dein zweites Land öffnest, siehst du deinen Fortschritt in den Länderdetails: Tippe auf eine Kategorie, um ihn Produkt für Produkt zu sehen.</p>
 <h2>Länderdetails</h2>
-<p>Die Schaltfläche <b>Länderdetails</b> im Länder-Bildschirm öffnet eine kurze Übersicht des Landes: lokale Händler, Läden und Lager, wie viele Händler jede Kategorie hat, und Läden und Lager nach Provinz. Kategorien mit Pioniergeschenk sind mit einem Geschenk markiert, Kategorien mit einer Exportstufe von dir mit einem Flugzeug. Die Zahlen werden alle paar Minuten aktualisiert.</p>`],
+<p>Die Schaltfläche <b>Länderdetails</b> im Länder-Bildschirm öffnet eine kurze Übersicht des Landes: lokale Händler, Läden und Lager, wie viele Händler jede Kategorie hat, und Läden und Lager nach Provinz. Kategorien mit Pioniergeschenk sind mit einem Geschenk markiert, Kategorien mit einer Exportstufe von dir mit einem Flugzeug. Außerdem steht dort, welche Kategorie diesen Monat am meisten aus dem Land exportiert wurde: Es zählt, was alle Spieler im Ausland verkauft haben, Verkäufe zwischen Spielern zählen nicht. Diese Zeile wird etwa stündlich aktualisiert, die übrigen Zahlen alle paar Minuten.</p>`],
 ["Devisen",`<h1>Devisen</h1>
 <p>Im Spiel liegen Lira, Euro, Pfund und Manat nah beieinander (keine echten Kurse). Die Kurse sind live: Sie bewegen sich mit der Zeit und durch Käufe und Verkäufe der Spieler, manchmal überholt eine Währung die andere, aber sie bleiben stets um einen Mittelwert.</p>
 <ul><li>Im Bereich Devisen des Bank-Bildschirms siehst du für jede Währung ein Diagramm gegenüber deiner.</li>
