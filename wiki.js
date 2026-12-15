@@ -202,7 +202,9 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıt olurken isteğe bağlı Davet kodu alanına senin ID'ni yazar. Oyundan paylaştığın davet bağlantısı bir sayfa açar: Android'de bu sayfadan oyunu kuranın kodu kendiliğinden gelir, iPhone'da kodu kopyalayıp yapıştırmak yeterlidir.</p>
 <ul><li>Arkadaşın Seviye 6'ya gelip hesabını Google ya da Apple ile bağlayınca ikinize de ödül verilir.</li>
 <li>Misafir hesaplar ve aynı telefondaki hesaplar sayılmaz.</li>
-<li>Ödüller posta kutuna düşer; "Al" ile alırsın. Sayılan her arkadaş için 10 elmas, belirli sayılarda da ek kademe ödülü gelir.</li></ul>
+<li>Ödüller posta kutuna düşer; "Al" ile alırsın. Sayılan her arkadaş için 10 elmas, belirli sayılarda da ek kademe ödülü gelir.</li>
+<li>Arkadaşın Seviye 6 olunca ikinize de adıyla bir posta gelir: ona seni, sana onu yazar. Her postanın kendi "Al" düğmesi vardır; alana kadar gelen kutunda bekler.</li>
+<li>Davet ekranındaki "Davetlerim" sekmesinde kodunla katılan arkadaşlarını, seviyelerini ve ödüle ne kaldığını görürsün. Oyunu indirip kodunu yazmayan kişi listede çıkmaz.</li></ul>
 <div class="scroll"><table><tr><th>Sayılan davet</th><th>Kademe ödülü</th><th>Toplam kazandığın</th></tr><tr><td>1</td><td>20 elmas</td><td>30 elmas</td></tr><tr><td>10</td><td>150 elmas</td><td>270 elmas</td></tr><tr><td>20</td><td>230 elmas</td><td>600 elmas</td></tr><tr><td>30</td><td>250 elmas</td><td>950 elmas</td></tr><tr><td>40</td><td>300 elmas</td><td>1350 elmas</td></tr><tr><td>50</td><td>350 elmas</td><td>1800 elmas</td></tr></table></div>
 <p>10 davetin toplamı 30 günlük VIP Lite, 20 davetin toplamı 30 günlük VIP eder. Kademeler bir kez alınır.</p>
 <h2>Paylaş ekranı</h2>
@@ -443,7 +445,9 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Your invite code is your player ID. When signing up, your friend enters your ID in the optional Invite code field. The invite link you share from the game opens a page: on Android the code is filled in automatically when the game is installed from that page; on iPhone just copy and paste the code.</p>
 <ul><li>When your friend reaches level 6 and links their account to Google or Apple, you both get a reward.</li>
 <li>Guest accounts and accounts on the same phone do not count.</li>
-<li>Rewards arrive in your mailbox; collect them with "Claim". Every friend that counts gives 10 gems, and certain totals give an extra tier reward.</li></ul>
+<li>Rewards arrive in your mailbox; collect them with "Claim". Every friend that counts gives 10 gems, and certain totals give an extra tier reward.</li>
+<li>When your friend reaches Level 6, you both get a message by name: theirs mentions you, yours mentions them. Each message has its own "Claim" button and waits in your inbox until you collect it.</li>
+<li>The "My invites" tab on the invite screen shows friends who joined with your code, their level and what is left until the reward. Someone who installed the game without entering your code is not listed.</li></ul>
 <div class="scroll"><table><tr><th>Invites counted</th><th>Tier reward</th><th>Total earned</th></tr><tr><td>1</td><td>20 gems</td><td>30 gems</td></tr><tr><td>10</td><td>150 gems</td><td>270 gems</td></tr><tr><td>20</td><td>230 gems</td><td>600 gems</td></tr><tr><td>30</td><td>250 gems</td><td>950 gems</td></tr><tr><td>40</td><td>300 gems</td><td>1350 gems</td></tr><tr><td>50</td><td>350 gems</td><td>1800 gems</td></tr></table></div>
 <p>10 invites add up to 30 days of VIP Lite, 20 invites to 30 days of VIP. Each tier is paid once.</p>
 <h2>Share screen</h2>
@@ -684,7 +688,9 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyat zamanı istəyə bağlı Dəvət kodu sahəsinə sənin ID-ni yazır. Oyundan paylaşdığın dəvət linki bir səhifə açır: Android-də oyunu bu səhifədən quranın kodu özü gəlir, iPhone-da kodu kopyalayıb yapışdırmaq kifayətdir.</p>
 <ul><li>Dostun 6-cı səviyyəyə çatıb hesabını Google və ya Apple ilə bağlayanda ikinizə də mükafat verilir.</li>
 <li>Qonaq hesablar və eyni telefondakı hesablar sayılmır.</li>
-<li>Mükafatlar poçt qutuna düşür; "Al" ilə götürürsən. Sayılan hər dost üçün 10 almaz, müəyyən saylarda isə əlavə pillə mükafatı gəlir.</li></ul>
+<li>Mükafatlar poçt qutuna düşür; "Al" ilə götürürsən. Sayılan hər dost üçün 10 almaz, müəyyən saylarda isə əlavə pillə mükafatı gəlir.</li>
+<li>Dostun Səviyyə 6 olanda ikinizə də adla məktub gəlir: ona səni, sənə onu yazır. Hər məktubun öz "Al" düyməsi var; götürənə qədər gələnlər qutusunda gözləyir.</li>
+<li>Dəvət ekranındakı "Dəvətlərim" bölməsində kodunla qoşulan dostlarını, səviyyələrini və mükafata nə qaldığını görürsən. Oyunu yükləyib kodunu yazmayan siyahıda çıxmır.</li></ul>
 <div class="scroll"><table><tr><th>Sayılan dəvət</th><th>Pillə mükafatı</th><th>Cəmi qazandığın</th></tr><tr><td>1</td><td>20 almaz</td><td>30 almaz</td></tr><tr><td>10</td><td>150 almaz</td><td>270 almaz</td></tr><tr><td>20</td><td>230 almaz</td><td>600 almaz</td></tr><tr><td>30</td><td>250 almaz</td><td>950 almaz</td></tr><tr><td>40</td><td>300 almaz</td><td>1350 almaz</td></tr><tr><td>50</td><td>350 almaz</td><td>1800 almaz</td></tr></table></div>
 <p>10 dəvətin cəmi 30 günlük VIP Lite, 20 dəvətin cəmi 30 günlük VIP edir. Hər pillə bir dəfə alınır.</p>
 <h2>Paylaş ekranı</h2>
@@ -925,7 +931,9 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Dein Einladungscode ist deine Spieler-ID. Bei der Anmeldung trägt dein Freund deine ID in das optionale Feld Einladungscode ein. Der Einladungslink, den du aus dem Spiel teilst, öffnet eine Seite: Unter Android wird der Code automatisch übernommen, wenn das Spiel über diese Seite installiert wird; auf dem iPhone kopierst du den Code einfach und fügst ihn ein.</p>
 <ul><li>Wenn dein Freund Level 6 erreicht und sein Konto mit Google oder Apple verknüpft, bekommt ihr beide eine Belohnung.</li>
 <li>Gastkonten und Konten auf demselben Telefon zählen nicht.</li>
-<li>Belohnungen landen in deinem Postfach; mit „Abholen“ nimmst du sie. Jeder gezählte Freund bringt 10 Edelsteine, bei bestimmten Anzahlen kommt eine Stufenbelohnung dazu.</li></ul>
+<li>Belohnungen landen in deinem Postfach; mit „Abholen“ nimmst du sie. Jeder gezählte Freund bringt 10 Edelsteine, bei bestimmten Anzahlen kommt eine Stufenbelohnung dazu.</li>
+<li>Erreicht dein Freund Level 6, bekommt ihr beide eine Nachricht mit Namen: seine nennt dich, deine nennt ihn. Jede Nachricht hat ihren eigenen Knopf „Abholen“ und wartet im Posteingang, bis du sie abholst.</li>
+<li>Im Reiter „Meine Freunde“ im Einladungsfenster siehst du Freunde, die mit deinem Code beigetreten sind, ihr Level und was bis zur Belohnung fehlt. Wer das Spiel ohne deinen Code installiert hat, erscheint nicht.</li></ul>
 <div class="scroll"><table><tr><th>Gezählte Einladungen</th><th>Stufenbelohnung</th><th>Insgesamt</th></tr><tr><td>1</td><td>20 Edelsteine</td><td>30 Edelsteine</td></tr><tr><td>10</td><td>150 Edelsteine</td><td>270 Edelsteine</td></tr><tr><td>20</td><td>230 Edelsteine</td><td>600 Edelsteine</td></tr><tr><td>30</td><td>250 Edelsteine</td><td>950 Edelsteine</td></tr><tr><td>40</td><td>300 Edelsteine</td><td>1350 Edelsteine</td></tr><tr><td>50</td><td>350 Edelsteine</td><td>1800 Edelsteine</td></tr></table></div>
 <p>10 Einladungen ergeben zusammen 30 Tage VIP Lite, 20 Einladungen 30 Tage VIP. Jede Stufe gibt es einmal.</p>
 <h2>Teilen-Bildschirm</h2>
