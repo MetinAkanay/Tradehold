@@ -96,7 +96,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p><b>Ana görev</b> hiç bitmez: biri bitince yenisi gelir ve her zaman seni bir sonraki mantıklı adıma yönlendirir. "Git" düğmesi seni ilgili ekrana götürür. Ödülü para ve XP'dir, seviyen arttıkça büyür.</p>
 <p>Yanında her gün yenilenen küçük günlük görevler ve Seviye 4'ten itibaren her pazartesi gelen haftalık görevler vardır. Görev ödülleri bilerek ölçülü tutulur: seni asıl büyüten ticarettir.</p>
 <h2>Sipariş panosu</h2>
-<p>Seviye 5'te sipariş panosu açılır. Otel, okul, butik gibi müşteriler belli bir üründen belli adet ister; malı deponda varsa teslim eder, para ve XP kazanırsın. Yeni sipariş birkaç saatte bir gelir. Pano tek siparişle başlar; Seviye 8, 10, 12 ve 15'te birer sipariş yeri daha açılır.</p>
+<p>Seviye 5'te sipariş panosu açılır. Otel, okul, butik gibi müşteriler belli bir üründen belli adet ister; malı deponda varsa teslim eder, para ve XP kazanırsın. Yeni sipariş birkaç saatte bir gelir. Pano tek siparişle başlar; Seviye 8, 10, 12 ve 15'te birer sipariş yeri daha açılır. Siparişi teslim edince istersen bir video izleyip yenisini beklemeden getirirsin; aynı yerde bir sonraki bekleme normal geçer. Reddettiğin siparişte video yoktur. VIP üyeler aynı hakkı video izlemeden kullanır.</p>
 <div class="tip">Kilitli sistemlerin sadece adı ve kilidi görünür. İçini o seviyeye gelince keşfedersin.</div>`],
 ["Gelişim ağacı",`<h1>Gelişim ağacı</h1>
 <p>Seviye 5'te gelişim ağacı açılır. Araştırmalar şirketini kalıcı olarak güçlendirir: daha ucuz alım, daha hızlı kargo, daha çok dükkan, daha düşük komisyon gibi.</p>
@@ -319,7 +319,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>The <b>main quest</b> never ends: when one step is done the next one arrives and always points you to a sensible next move. The "Go" button takes you to the right screen. Rewards are money and XP and grow with your level.</p>
 <p>Alongside it there are small daily quests that renew every day and, from Level 4, weekly quests that arrive every Monday. Quest rewards are kept modest on purpose: trading is what really grows your company.</p>
 <h2>Order board</h2>
-<p>The order board opens at Level 5. Customers such as hotels, schools and boutiques ask for a certain amount of a product; if you have it in your warehouse you deliver it and earn money and XP. A new order arrives every few hours. The board starts with one order slot; one more opens at Levels 8, 10, 12 and 15.</p>
+<p>The order board opens at Level 5. Customers such as hotels, schools and boutiques ask for a certain amount of a product; if you have it in your warehouse you deliver it and earn money and XP. A new order arrives every few hours. The board starts with one order slot; one more opens at Levels 8, 10, 12 and 15. After a delivery you can watch a video to get the next order without waiting; the following wait in the same slot is a normal one. Declined orders have no video option. VIP members get the same without watching.</p>
 <div class="tip">Locked systems show only their name and a lock. You discover what's inside when you reach that level.</div>`],
 ["Tech tree",`<h1>Tech tree</h1>
 <p>The tech tree opens at level 5. Research makes your company permanently stronger: cheaper buying, faster shipping, more shops, lower commission and more.</p>
@@ -542,7 +542,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p><b>Əsas tapşırıq</b> heç bitmir: biri bitəndə yenisi gəlir və səni həmişə növbəti məntiqli addıma yönləndirir. "Get" düyməsi səni lazımi ekrana aparır. Mükafatı pul və XP-dir, səviyyən artdıqca böyüyür.</p>
 <p>Yanında hər gün yenilənən kiçik gündəlik tapşırıqlar və Səviyyə 4-dən etibarən hər bazar ertəsi gələn həftəlik tapşırıqlar var. Tapşırıq mükafatları bilərəkdən ölçülü saxlanılır: səni əsl böyüdən ticarətdir.</p>
 <h2>Sifariş lövhəsi</h2>
-<p>Səviyyə 5-də sifariş lövhəsi açılır. Otel, məktəb, butik kimi müştərilər müəyyən məhsuldan müəyyən say istəyir; mal anbarında varsa təhvil verirsən, pul və XP qazanırsan. Yeni sifariş bir neçə saatdan bir gəlir. Lövhə bir sifarişlə başlayır; Səviyyə 8, 10, 12 və 15-də bir sifariş yeri də açılır.</p>
+<p>Səviyyə 5-də sifariş lövhəsi açılır. Otel, məktəb, butik kimi müştərilər müəyyən məhsuldan müəyyən say istəyir; mal anbarında varsa təhvil verirsən, pul və XP qazanırsan. Yeni sifariş bir neçə saatdan bir gəlir. Lövhə bir sifarişlə başlayır; Səviyyə 8, 10, 12 və 15-də bir sifariş yeri də açılır. Sifarişi çatdırandan sonra istəsən video izləyib yenisini gözləmədən gətirə bilərsən; eyni yerdə növbəti gözləmə adi qaydada keçir. Rədd etdiyin sifarişdə video yoxdur. VIP üzvlər eyni haqdan video izləmədən istifadə edir.</p>
 <div class="tip">Kilidli sistemlərin yalnız adı və kilidi görünür. İçini o səviyyəyə çatanda kəşf edirsən.</div>`],
 ["İnkişaf ağacı",`<h1>İnkişaf ağacı</h1>
 <p>Səviyyə 5-də inkişaf ağacı açılır. Tədqiqatlar şirkətini daimi olaraq gücləndirir: daha ucuz alış, daha sürətli daşıma, daha çox mağaza, daha aşağı komissiya və s.</p>
@@ -765,7 +765,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Die <b>Hauptaufgabe</b> endet nie: Ist ein Schritt erledigt, kommt der nächste und zeigt dir immer einen sinnvollen nächsten Zug. Der Button „Los“ bringt dich zum passenden Bildschirm. Belohnung sind Geld und XP, beides wächst mit deinem Level.</p>
 <p>Dazu gibt es kleine Tagesaufgaben, die sich täglich erneuern, und ab Level 4 Wochenaufgaben, die jeden Montag kommen. Die Belohnungen sind bewusst maßvoll: Wachsen lässt dich vor allem der Handel.</p>
 <h2>Auftragsbrett</h2>
-<p>Ab Level 5 öffnet sich das Auftragsbrett. Kunden wie Hotels, Schulen und Boutiquen wollen eine bestimmte Menge eines Produkts; hast du es im Lager, lieferst du und bekommst Geld und XP. Alle paar Stunden kommt ein neuer Auftrag. Das Brett startet mit einem Auftragsplatz; auf Level 8, 10, 12 und 15 kommt je einer dazu.</p>
+<p>Ab Level 5 öffnet sich das Auftragsbrett. Kunden wie Hotels, Schulen und Boutiquen wollen eine bestimmte Menge eines Produkts; hast du es im Lager, lieferst du und bekommst Geld und XP. Alle paar Stunden kommt ein neuer Auftrag. Das Brett startet mit einem Auftragsplatz; auf Level 8, 10, 12 und 15 kommt je einer dazu. Nach einer Lieferung kannst du ein Video ansehen und den nächsten Auftrag sofort holen; die folgende Wartezeit im selben Feld läuft normal. Bei abgelehnten Aufträgen gibt es kein Video. VIP-Mitglieder bekommen dasselbe ohne Video.</p>
 <div class="tip">Gesperrte Systeme zeigen nur ihren Namen und ein Schloss. Was drin ist, entdeckst du, wenn du das Level erreichst.</div>`],
 ["Technologiebaum",`<h1>Technologiebaum</h1>
 <p>Ab Level 5 öffnet sich der Technologiebaum. Forschung macht deine Firma dauerhaft stärker: günstigerer Einkauf, schnellere Lieferungen, mehr Läden, niedrigere Provision und mehr.</p>
