@@ -36,7 +36,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <div class="tip">Bir ürünü çok kişi satıyorsa ürünün yanında kırmızı <b>Piyasa doydu</b> etiketi çıkar. Alırken kapıdaki maliyetin piyasa fiyatını geçiyorsa al ekranında kırmızı bir uyarı satırı görürsün. O ürünle zararına satarsın, kârı yüksek başka bir ürüne bak.</div>
 <h2>Öncü hediyesi</h2>
 <p>Bir ülkede bazı kategoriler diğerlerine göre çok az tüccar barındırıyorsa, kategori seçerken yanlarında hediye simgesi görürsün. Aynı anda en fazla 3 kategori öncü olur ve bu sadece ülke yeterince kalabalıkken (en az 60 tüccar) devreye girer.</p>
-<p>Öncü kategoriyle başlarsan 48 saat (gerçek zaman) sadece o kategorinin ürünlerinde: satışlar %15 hızlı, alış %5 ucuz ve satış deneyimi %25 fazla. Ayrıca gizli <b>Öncü</b> başarım rozetini kalıcı olarak alırsın. Hediye her cihazda bir kez verilir; baştan başlamada tekrar verilmez.</p>
+<p>Öncü kategoriyle başlarsan 48 saat (gerçek zaman) sadece o kategorinin ürünlerinde: satışlar %15 hızlı, alış %5 ucuz ve satış deneyimi %15 fazla. Ayrıca gizli <b>Öncü</b> başarım rozetini kalıcı olarak alırsın. Hediye her cihazda bir kez verilir; baştan başlamada tekrar verilmez.</p>
 <div class="tip">Hediye para ya da kalıcı güç vermez. İlk günlerde yaklaşık bir seviye öne geçirir, bir ay sonunda öncü olan ve olmayan oyuncu aynı yerdedir.</div>`],
 ["Tedarik ve kargo",`<h1>Tedarik ve kargo</h1>
 <p>Her ürün ülkenin dört bir yanında üretilir. Hangi tedarikçiden alacağını sen seçersin, varsayılan bir seçim yoktur.</p>
@@ -136,8 +136,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Uluslararası taşıma ücreti mal değerinin küçük bir yüzdesidir ve mesafeyle artar. Uçak çok daha hızlı ama daha pahalıdır.</p>
 <div class="tip">Yabancı satıcılar bir ülkenin yerli piyasasını ancak sınırlı ölçüde etkileyebilir. Hiçbir ülkenin dengesi dışarıdan bozulamaz.</div>
 <h2>İhracat gücü</h2>
-<p>Her ülkenin güçlü olduğu iki kategori vardır. O ülkedeki deponda duran bu kategorilerin malını yurt dışına satarken ya da sevk ederken gümrük ödemezsin. Ülkenin kendi iç piyasasında bir etkisi yoktur; başka ülkeden gelen bir oyuncu orada depo açınca o da aynı avantajı kullanır.</p>
-<div class="scroll"><table><tr><th>Ülke</th><th>Gümrüksüz ihracat</th></tr><tr><td>Türkiye</td><td>Tekstil, Ayakkabı ve Çanta</td></tr><tr><td>Almanya</td><td>Elektronik, Oyuncak</td></tr><tr><td>İngiltere</td><td>Anne ve Bebek, Kozmetik</td></tr><tr><td>Azerbaycan</td><td>Ev ve Mutfak, Takı ve Aksesuar</td></tr></table></div>
+<p>Her ülkenin güçlü olduğu iki kategori vardır. O ülkedeki deponda duran bu kategorilerin malını yurt dışına satarken ya da sevk ederken gümrüğün yarısını ödersin (%5 yerine %2,5). Ülkenin kendi iç piyasasında bir etkisi yoktur; başka ülkeden gelen bir oyuncu orada depo açınca o da aynı avantajı kullanır.</p>
+<div class="scroll"><table><tr><th>Ülke</th><th>Yarı gümrüklü ihracat</th></tr><tr><td>Türkiye</td><td>Tekstil, Ayakkabı ve Çanta</td></tr><tr><td>Almanya</td><td>Elektronik, Oyuncak</td></tr><tr><td>İngiltere</td><td>Anne ve Bebek, Kozmetik</td></tr><tr><td>Azerbaycan</td><td>Ev ve Mutfak, Takı ve Aksesuar</td></tr></table></div>
 <h2>Ülke detayı</h2>
 <p>Ülkeler ekranındaki <b>Ülke detayı</b> düğmesi o ülkenin kısa bir özetini açar: yerel tüccar, dükkan ve depo sayısı, her kategoride kaç tüccar olduğu ve il il dükkan ve depo dağılımı. Öncü ve ihracat gücü olan kategoriler burada simgeyle işaretlenir. Bilgiler birkaç dakikada bir yenilenir.</p>`],
 ["Döviz",`<h1>Döviz</h1>
@@ -259,7 +259,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <div class="tip">When many traders sell the same product, a red <b>Market saturated</b> tag appears next to it. If your landed cost is above the market price, the buy screen shows a red warning line. You would sell that product at a loss, so look for one with a better margin.</div>
 <h2>Pioneer gift</h2>
 <p>When a country has far fewer traders in some categories than in the others, those categories show a gift icon on the category screen. At most 3 categories are pioneer categories at a time, and only once the country is busy enough (at least 60 traders).</p>
-<p>Start in a pioneer category and for 48 hours (real time), on that category's products only, sales are 15% faster, buying is 5% cheaper and sales give 25% more experience. You also keep the hidden <b>Pioneer</b> achievement badge. The gift is given once per device and not again after a restart.</p>
+<p>Start in a pioneer category and for 48 hours (real time), on that category's products only, sales are 15% faster, buying is 5% cheaper and sales give 15% more experience. You also keep the hidden <b>Pioneer</b> achievement badge. The gift is given once per device and not again after a restart.</p>
 <div class="tip">The gift gives no money and no permanent power. It puts you about one level ahead in the first days; after a month, pioneers and everyone else are in the same place.</div>`],
 ["Supply and shipping",`<h1>Supply and shipping</h1>
 <p>Every product is made all over the country. You choose which supplier to buy from; nothing is preselected.</p>
@@ -359,8 +359,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>International transport costs a small percentage of the goods' value and grows with distance. Air is much faster but more expensive.</p>
 <div class="tip">Foreign sellers can affect a country's local market only to a limited degree. No country's balance can be broken from outside.</div>
 <h2>Export strength</h2>
-<p>Each country is strong in two categories. Goods of those categories kept in your depot in that country pay no customs when you sell or ship them abroad. It has no effect on the country's own home market, and a player from another country who opens a depot there gets the same advantage.</p>
-<div class="scroll"><table><tr><th>Country</th><th>Duty-free export</th></tr><tr><td>Türkiye</td><td>Textiles, Shoes and Bags</td></tr><tr><td>Germany</td><td>Electronics, Toys</td></tr><tr><td>United Kingdom</td><td>Mother and Baby, Cosmetics</td></tr><tr><td>Azerbaijan</td><td>Home and Kitchen, Jewellery and Accessories</td></tr></table></div>
+<p>Each country is strong in two categories. Goods of those categories kept in your depot in that country pay half customs when you sell or ship them abroad (2.5% instead of 5%). It has no effect on the country's own home market, and a player from another country who opens a depot there gets the same advantage.</p>
+<div class="scroll"><table><tr><th>Country</th><th>Half-duty export</th></tr><tr><td>Türkiye</td><td>Textiles, Shoes and Bags</td></tr><tr><td>Germany</td><td>Electronics, Toys</td></tr><tr><td>United Kingdom</td><td>Mother and Baby, Cosmetics</td></tr><tr><td>Azerbaijan</td><td>Home and Kitchen, Jewellery and Accessories</td></tr></table></div>
 <h2>Country details</h2>
 <p>The <b>Country details</b> button on the Countries screen opens a short summary of that country: local traders, shops and depots, how many traders each category has, and shops and depots province by province. Pioneer and export categories are marked with icons. The figures refresh every few minutes.</p>`],
 ["Currency exchange",`<h1>Currency exchange</h1>
@@ -482,7 +482,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <div class="tip">Bir məhsulu çox tacir satırsa yanında qırmızı <b>Bazar doydu</b> etiketi çıxır. Qapıdakı maliyyətin bazar qiymətindən yüksəkdirsə alış ekranında qırmızı xəbərdarlıq sətri görünür. O məhsulu zərərinə satarsan, gəliri yüksək başqa məhsula bax.</div>
 <h2>Öncül hədiyyəsi</h2>
 <p>Bir ölkədə bəzi kateqoriyalarda digərlərinə nisbətən çox az tacir varsa, kateqoriya seçərkən onların yanında hədiyyə nişanı görünür. Eyni anda ən çox 3 kateqoriya öncül olur və bu yalnız ölkə kifayət qədər canlı olanda (ən azı 60 tacir) işə düşür.</p>
-<p>Öncül kateqoriya ilə başlasan, 48 saat (real vaxt) yalnız həmin kateqoriyanın məhsullarında: satışlar 15% sürətli, alış 5% ucuz, satışdan təcrübə 25% çox olur. Həmçinin gizli <b>Öncül</b> nailiyyət nişanını həmişəlik alırsan. Hədiyyə hər cihazda bir dəfə verilir, yenidən başlayanda təkrar verilmir.</p>
+<p>Öncül kateqoriya ilə başlasan, 48 saat (real vaxt) yalnız həmin kateqoriyanın məhsullarında: satışlar 15% sürətli, alış 5% ucuz, satışdan təcrübə 15% çox olur. Həmçinin gizli <b>Öncül</b> nailiyyət nişanını həmişəlik alırsan. Hədiyyə hər cihazda bir dəfə verilir, yenidən başlayanda təkrar verilmir.</p>
 <div class="tip">Hədiyyə pul və ya qalıcı güc vermir. İlk günlərdə təxminən bir səviyyə önə keçirir; bir ay sonra öncül olan və olmayan oyunçu eyni yerdədir.</div>`],
 ["Təchizat və yükdaşıma",`<h1>Təchizat və yükdaşıma</h1>
 <p>Hər məhsul ölkənin hər yerində istehsal olunur. Hansı təchizatçıdan alacağını sən seçirsən, əvvəlcədən seçilmiş variant yoxdur.</p>
@@ -582,8 +582,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Beynəlxalq daşıma haqqı malın dəyərinin kiçik bir faizidir və məsafə ilə artır. Təyyarə çox daha sürətli, amma daha bahadır.</p>
 <div class="tip">Xarici satıcılar bir ölkənin yerli bazarına yalnız məhdud təsir edə bilər. Heç bir ölkənin balansı kənardan pozula bilməz.</div>
 <h2>İxrac gücü</h2>
-<p>Hər ölkə iki kateqoriyada güclüdür. Həmin ölkədəki anbarında olan bu kateqoriyaların malını xaricə satanda və ya göndərəndə gömrük ödəmirsən. Ölkənin öz daxili bazarına təsiri yoxdur; başqa ölkədən gələn oyunçu orada anbar açsa, eyni üstünlükdən o da istifadə edir.</p>
-<div class="scroll"><table><tr><th>Ölkə</th><th>Gömrüksüz ixrac</th></tr><tr><td>Türkiyə</td><td>Tekstil, Ayaqqabı və çanta</td></tr><tr><td>Almaniya</td><td>Elektronika, Oyuncaq</td></tr><tr><td>Böyük Britaniya</td><td>Ana və körpə, Kosmetika</td></tr><tr><td>Azərbaycan</td><td>Ev və mətbəx, Zinət və aksesuar</td></tr></table></div>
+<p>Hər ölkə iki kateqoriyada güclüdür. Həmin ölkədəki anbarında olan bu kateqoriyaların malını xaricə satanda və ya göndərəndə gömrüyün yarısını ödəyirsən (5% əvəzinə 2,5%). Ölkənin öz daxili bazarına təsiri yoxdur; başqa ölkədən gələn oyunçu orada anbar açsa, eyni üstünlükdən o da istifadə edir.</p>
+<div class="scroll"><table><tr><th>Ölkə</th><th>Yarı gömrüklü ixrac</th></tr><tr><td>Türkiyə</td><td>Tekstil, Ayaqqabı və çanta</td></tr><tr><td>Almaniya</td><td>Elektronika, Oyuncaq</td></tr><tr><td>Böyük Britaniya</td><td>Ana və körpə, Kosmetika</td></tr><tr><td>Azərbaycan</td><td>Ev və mətbəx, Zinət və aksesuar</td></tr></table></div>
 <h2>Ölkə detalları</h2>
 <p>Ölkələr ekranındakı <b>Ölkə detalları</b> düyməsi həmin ölkənin qısa xülasəsini açır: yerli tacir, mağaza və anbar sayı, hər kateqoriyada neçə tacir olduğu və rayonlar üzrə mağaza və anbar bölgüsü. Öncül və ixrac kateqoriyaları nişanla işarələnir. Rəqəmlər bir neçə dəqiqədən bir yenilənir.</p>`],
 ["Valyuta",`<h1>Valyuta</h1>
@@ -705,7 +705,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <div class="tip">Verkaufen viele Händler dasselbe Produkt, erscheint daneben ein rotes <b>Markt gesättigt</b>-Schild. Liegt dein Einstandspreis über dem Marktpreis, zeigt der Kaufbildschirm eine rote Warnzeile. Du würdest mit Verlust verkaufen, such dir ein Produkt mit besserer Marge.</div>
 <h2>Pionier-Geschenk</h2>
 <p>Hat ein Land in manchen Kategorien viel weniger Händler als in den anderen, zeigen diese Kategorien bei der Auswahl ein Geschenksymbol. Höchstens 3 Kategorien sind gleichzeitig Pionier-Kategorien, und nur wenn das Land belebt genug ist (mindestens 60 Händler).</p>
-<p>Startest du in einer Pionier-Kategorie, gilt 48 Stunden (Echtzeit) nur für deren Produkte: Verkäufe 15 % schneller, Einkauf 5 % günstiger, 25 % mehr Erfahrung aus Verkäufen. Dazu bekommst du dauerhaft das versteckte Erfolgsabzeichen <b>Pionier</b>. Das Geschenk gibt es einmal pro Gerät, nach einem Neustart nicht erneut.</p>
+<p>Startest du in einer Pionier-Kategorie, gilt 48 Stunden (Echtzeit) nur für deren Produkte: Verkäufe 15 % schneller, Einkauf 5 % günstiger, 15 % mehr Erfahrung aus Verkäufen. Dazu bekommst du dauerhaft das versteckte Erfolgsabzeichen <b>Pionier</b>. Das Geschenk gibt es einmal pro Gerät, nach einem Neustart nicht erneut.</p>
 <div class="tip">Das Geschenk gibt kein Geld und keine dauerhafte Stärke. In den ersten Tagen bringt es etwa ein Level Vorsprung; nach einem Monat stehen Pioniere und alle anderen gleich da.</div>`],
 ["Einkauf und Transport",`<h1>Einkauf und Transport</h1>
 <p>Jedes Produkt wird im ganzen Land hergestellt. Bei welchem Lieferanten du kaufst, entscheidest du; nichts ist vorausgewählt.</p>
@@ -805,8 +805,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Internationaler Transport kostet einen kleinen Prozentsatz des Warenwerts und steigt mit der Entfernung. Flugzeuge sind viel schneller, aber teurer.</p>
 <div class="tip">Ausländische Verkäufer können den heimischen Markt eines Landes nur begrenzt beeinflussen. Das Gleichgewicht eines Landes kann von außen nicht zerstört werden.</div>
 <h2>Exportstärke</h2>
-<p>Jedes Land ist in zwei Kategorien stark. Waren dieser Kategorien, die in deinem Lager in diesem Land liegen, zahlen keinen Zoll, wenn du sie ins Ausland verkaufst oder schickst. Auf den Inlandsmarkt des Landes hat das keine Wirkung, und ein Spieler aus einem anderen Land, der dort ein Lager eröffnet, bekommt denselben Vorteil.</p>
-<div class="scroll"><table><tr><th>Land</th><th>Zollfreier Export</th></tr><tr><td>Türkei</td><td>Textilien, Schuhe und Taschen</td></tr><tr><td>Deutschland</td><td>Elektronik, Spielzeug</td></tr><tr><td>Vereinigtes Königreich</td><td>Mutter und Baby, Kosmetik</td></tr><tr><td>Aserbaidschan</td><td>Haushalt und Küche, Schmuck und Accessoires</td></tr></table></div>
+<p>Jedes Land ist in zwei Kategorien stark. Waren dieser Kategorien, die in deinem Lager in diesem Land liegen, zahlen nur den halben Zoll, wenn du sie ins Ausland verkaufst oder schickst (2,5 % statt 5 %). Auf den Inlandsmarkt des Landes hat das keine Wirkung, und ein Spieler aus einem anderen Land, der dort ein Lager eröffnet, bekommt denselben Vorteil.</p>
+<div class="scroll"><table><tr><th>Land</th><th>Export zum halben Zoll</th></tr><tr><td>Türkei</td><td>Textilien, Schuhe und Taschen</td></tr><tr><td>Deutschland</td><td>Elektronik, Spielzeug</td></tr><tr><td>Vereinigtes Königreich</td><td>Mutter und Baby, Kosmetik</td></tr><tr><td>Aserbaidschan</td><td>Haushalt und Küche, Schmuck und Accessoires</td></tr></table></div>
 <h2>Länderdetails</h2>
 <p>Die Schaltfläche <b>Länderdetails</b> im Länder-Bildschirm öffnet eine kurze Übersicht des Landes: lokale Händler, Läden und Lager, wie viele Händler jede Kategorie hat, und Läden und Lager nach Provinz. Pionier- und Exportkategorien sind mit Symbolen markiert. Die Zahlen werden alle paar Minuten aktualisiert.</p>`],
 ["Devisen",`<h1>Devisen</h1>
