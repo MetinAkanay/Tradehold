@@ -16,7 +16,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 </div>
 <div class="tip">Oyun internet bağlantısı ister. Satışların sen çevrimdışıyken de sunucuda devam eder, para kasana kendiliğinden geçer.</div>`],
 ["Başlangıç",`<h1>Başlangıç</h1>
-<p>Oyunu ilk açtığında kısa bir hoş geldin rehberi oyunun mantığını beş adımda anlatır. Sonra iki seçim yaparsın:</p>
+<p>Oyunu ilk açtığında kısa bir hoş geldin rehberi oyunun mantığını tek sayfada anlatır. Sonra iki seçim yaparsın:</p>
 <ol><li><b>Kategorini seç.</b> Kendi kategorinde daha ucuza alırsın ve ileride orada üretim yaparsın. Seçim ekranında her kategoride kaç tüccar olduğu görünür.</li>
 <li><b>Merkezini kur.</b> Şirket merkezini ve ilk depoyu bir il ve ilçede açarsın. Konumun, mal alırken kargo mesafesini ve dükkanlarının satacağı yeri belirler.</li></ol>
 <p>Ardından oyun seni adım adım ilk alışına ve ilk satışına götürür: Tedarik sekmesinden bir ürün seçersin, tedarikçiyi ve adedi belirlersin, mal kargoyla deponuna gelir, Satış sekmesinden fiyatını seçip satışa koyarsın.</p>
@@ -55,7 +55,9 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Seviye 4'te ilçelerde dükkan açabilirsin. Dükkan tek seferde satın alınır, kira yoktur. Dükkan satışından komisyon kesilmez ama dükkan saat saat fatura öder; boş duran dükkan zarar ettirir, rafı dolu tutmak gerekir.</p>
 <ul><li>Fatura açıkken kasadan kendiliğinden ödenir. Kapatırsan borç birikir; iki günlük gideri geçince dükkanın satışı durur.</li>
 <li>Dükkanın satışı ilçenin nüfusuna bağlıdır: büyük ilçede daha çok satar. Aynı ilçedeki dükkanlar o ilçenin talebini paylaşır.</li>
-<li>Mal depodan dükkana taşınır. Uzak ilçede dükkan açmak daha fazla kargo ücreti ve süre demektir.</li></ul>`],
+<li>Mal depodan dükkana taşınır. Uzak ilçede dükkan açmak daha fazla kargo ücreti ve süre demektir.</li></ul>
+<h2>Bütün rafları doldur</h2>
+<p>Dükkanlar ekranındaki <b>Hepsini doldur</b> düğmesi, her dükkanın raflarını aynı ildeki deponla doldurur. Anında olur ve ücretsizdir; başka ilden mal taşımaz.</p>`],
 ["Satış",`<h1>Satış</h1>
 <p>Satış ekranında her kart bir satış yeridir: e-ticaret ya da dükkanların. Eline geçecek para ve tahmini süre önceden hesaplı gösterilir.</p>
 <h2>E-ticaret</h2>
@@ -67,7 +69,11 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Satıştaki bir ilanda kısa bir video izlersen malın yarısı hemen satılır, kalan yarı da yarı sürede biter. Hemen satılan kısım senin fiyatından satılır, ama en fazla piyasanın %10 üstünden.</p>
 <div class="tip">Bu özelliği kullandığın ilan kilitlenir ve kaldırılamaz. Fiyatını da sadece piyasanın o zamandan beri oynadığı kadar, aynı yönde değiştirebilirsin.</div>
 <h2>İlan başına adet</h2>
-<p>Bir ilana başta en fazla 50 adet koyarsın. Gelişim ağacının e-ticaret dalındaki adımlarla bu sınır 500'e kadar çıkar.</p>`],
+<p>Bir ilana başta en fazla 50 adet koyarsın. Gelişim ağacının e-ticaret dalındaki adımlarla bu sınır 500'e kadar çıkar.</p>
+<h2>Hepsini satışa koy</h2>
+<p>Depolarında birden çok ürün varsa tek dokunuşla hepsini piyasa fiyatından satışa koyabilirsin. Önce özet görürsün, sonra onaylarsın. Satış slotu yetmezse değeri yüksek mallar önce konur.</p>
+<h2>Para hareketleri</h2>
+<p>Üstteki parana dokun: kasana giren ve çıkan son tutarları nedeniyle görürsün. Faturalar kendiliğinden ödenince üstte kısa kırmızı bir not çıkar.</p>`],
 ["Canlı piyasa ve haberler",`<h1>Canlı piyasa ve haberler</h1>
 <p>Tradehold'da fiyatlar sunucuda, tüm oyuncular için ortak belirlenir.</p>
 <ul><li>Oyuncular bir ürünü çok satarsa fiyatı düşer, çok alırsa yükselir.</li><li>Her ürün kendi yolunda gider: tişört düşerken şemsiye yükselebilir.</li><li>Oyuncu azken de piyasa boş kalmasın diye fiyatlar hafifçe dalgalanır.</li></ul>
@@ -189,7 +195,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Sıralama",`<h1>Sıralama</h1>
 <p>Dört sıralama vardır: dünya zenginlik, dünya seviye, ülke zenginlik ve ülke seviye. Ana sıralama dünya zenginliğidir.</p>
 <p>Zenginlik, net varlığındır: nakit paran, depodaki, yoldaki ve satıştaki malın, araçların, depoların ve dükkanların. Farklı paralar ortak oyun değeriyle karşılaştırılır, böylece hangi ülkeden oynadığın sıranı değiştirmez.</p>
-<div class="tip">Her sıralamada ilk 100 tüccar görünür.</div>`],
+<div class="tip">Her sıralamada ilk 100 tüccar görünür.</div>
+<p>Ekran önce <b>Sana yakın</b> listesini açar: senin sıran, hemen üstündeki ve altındaki tüccarlar ve bir üst sıraya ne kadar kaldığı. <b>İlk 100</b> düğmesi zirveyi gösterir. Haftalık kârda hafta dönerken yaptığın satış yeni haftaya yazılır, geçen haftanın ödülü kaybolmaz.</p>`],
 ["Davet ve paylaşım",`<h1>Davet ve paylaşım</h1>
 <h2>Arkadaş daveti</h2>
 <p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıt olurken isteğe bağlı Davet kodu alanına senin ID'ni yazar. Oyundan paylaştığın davet bağlantısı bir sayfa açar: Android'de bu sayfadan oyunu kuranın kodu kendiliğinden gelir, iPhone'da kodu kopyalayıp yapıştırmak yeterlidir.</p>
@@ -250,7 +257,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 </div>
 <div class="tip">The game needs an internet connection. Your listings keep selling on the server while you are offline, and the money goes into your safe automatically.</div>`],
 ["Getting started",`<h1>Getting started</h1>
-<p>When you first open the game, a short welcome guide explains the idea in five steps. Then you make two choices:</p>
+<p>When you first open the game, a short welcome guide explains the idea on a single page. Then you make two choices:</p>
 <ol><li><b>Pick your category.</b> You buy cheaper in your own category and later produce there. The picker shows how many traders are in each category.</li>
 <li><b>Set up your headquarters.</b> You open your HQ and first warehouse in a province and district. Your location decides shipping distances and where your shops sell.</li></ol>
 <p>The game then walks you through your first purchase and sale: pick a product in Supply, choose a supplier and quantity, the goods ship to your warehouse, and you list them in Sales at the price you choose.</p>
@@ -289,7 +296,9 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>At level 4 you can open shops in districts. A shop is bought once; there is no rent. Shop sales pay no commission, but a shop pays bills every hour, so an empty shop loses money. Keep the shelves stocked.</p>
 <ul><li>With auto-pay on, bills are paid from your safe. If you turn it off, debt builds up; past two days of costs the shop stops selling.</li>
 <li>Shop sales depend on the district's population: bigger districts sell more. Shops in the same district share its demand.</li>
-<li>Goods move from your warehouse to your shops. A shop in a far district means higher shipping cost and longer trips.</li></ul>`],
+<li>Goods move from your warehouse to your shops. A shop in a far district means higher shipping cost and longer trips.</li></ul>
+<h2>Fill all shelves</h2>
+<p><b>Fill all</b> on the shops screen fills the shelves of every shop from your warehouse in the same region. It is instant and free; it never ships goods from another region.</p>`],
 ["Selling",`<h1>Selling</h1>
 <p>On the Sales screen every card is a place to sell: e-commerce or one of your shops. The money you will receive and the expected time are shown before you list.</p>
 <h2>E-commerce</h2>
@@ -301,7 +310,11 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Watch a short video on a listing and half the goods sell immediately; the other half sells in half the time. The instant half sells at your price, capped at 10% above the market.</p>
 <div class="tip">A listing that used this feature is locked and cannot be removed. You can only move its price as far as the market has moved since then, in the same direction.</div>
 <h2>Units per listing</h2>
-<p>At first a listing holds up to 50 units. Steps in the e-commerce branch of the tech tree raise this up to 500.</p>`],
+<p>At first a listing holds up to 50 units. Steps in the e-commerce branch of the tech tree raise this up to 500.</p>
+<h2>List everything</h2>
+<p>If your warehouses hold several products, one tap lists them all at the market price. You see a summary first, then confirm. If you run out of sale slots, the most valuable goods go first.</p>
+<h2>Money movements</h2>
+<p>Tap your money at the top to see the latest amounts in and out, each with its reason. When bills are paid automatically, a short red note appears at the top.</p>`],
 ["Live market and news",`<h1>Live market and news</h1>
 <p>In Tradehold prices are set on the server and shared by all players.</p>
 <ul><li>When players sell a lot of a product its price falls; when they buy a lot it rises.</li><li>Each product moves its own way: T-shirts can fall while umbrellas rise.</li><li>Prices also drift gently so the market stays alive when few players are online.</li></ul>
@@ -423,7 +436,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["Leaderboards",`<h1>Leaderboards</h1>
 <p>There are four leaderboards: world wealth, world level, country wealth and country level. The main one is world wealth.</p>
 <p>Wealth is your net worth: your cash, your goods in warehouses, on the road and on sale, your vehicles, warehouses and shops. Different currencies are compared by a common game value, so the country you play from does not change your rank.</p>
-<div class="tip">Each leaderboard shows the top 100 traders.</div>`],
+<div class="tip">Each leaderboard shows the top 100 traders.</div>
+<p>The screen opens with <b>Near you</b>: your rank, the traders right above and below you, and how much is left to the next rank. <b>Top 100</b> shows the leaders. Sales made while the week turns over count for the new week, and last week's reward is not lost.</p>`],
 ["Invites and sharing",`<h1>Invites and sharing</h1>
 <h2>Invite a friend</h2>
 <p>Your invite code is your player ID. When signing up, your friend enters your ID in the optional Invite code field. The invite link you share from the game opens a page: on Android the code is filled in automatically when the game is installed from that page; on iPhone just copy and paste the code.</p>
@@ -484,7 +498,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 </div>
 <div class="tip">Oyun internet tələb edir. Sən oflayn olanda da elanların serverdə satılmağa davam edir, pul avtomatik kassana keçir.</div>`],
 ["Başlanğıc",`<h1>Başlanğıc</h1>
-<p>Oyunu ilk açanda qısa xoş gəldin bələdçisi oyunun məntiqini beş addımda izah edir. Sonra iki seçim edirsən:</p>
+<p>Oyunu ilk açanda qısa xoş gəldin bələdçisi oyunun məntiqini bir səhifədə izah edir. Sonra iki seçim edirsən:</p>
 <ol><li><b>Kateqoriyanı seç.</b> Öz kateqoriyanda daha ucuz alırsan və gələcəkdə orada istehsal edirsən. Seçim ekranında hər kateqoriyada neçə tacir olduğu görünür.</li>
 <li><b>Mərkəzini qur.</b> Şirkət mərkəzini və ilk anbarı bir bölgə və rayonda açırsan. Yerin mal alarkən yük məsafəsini və mağazalarının harada satacağını müəyyən edir.</li></ol>
 <p>Sonra oyun səni addım-addım ilk alışına və ilk satışına aparır: Təchizat bölməsində məhsul seçirsən, təchizatçını və sayı müəyyən edirsən, mal anbarına gəlir, Satış bölməsində qiyməti seçib satışa qoyursan.</p>
@@ -523,7 +537,9 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Səviyyə 4-də rayonlarda mağaza aça bilərsən. Mağaza bir dəfə alınır, icarə yoxdur. Mağaza satışından komissiya tutulmur, amma mağaza saatbasaat hesab ödəyir; boş dayanan mağaza zərər verir, rəfi dolu saxla.</p>
 <ul><li>Avtomatik ödəniş açıq olanda hesablar kassadan ödənir. Bağlasan borc yığılır; iki günlük xərci keçəndə mağazanın satışı dayanır.</li>
 <li>Mağaza satışı rayonun əhalisindən asılıdır: böyük rayonda daha çox satır. Eyni rayondakı mağazalar o rayonun tələbini bölüşür.</li>
-<li>Mal anbardan mağazaya daşınır. Uzaq rayonda mağaza daha çox yük haqqı və vaxt deməkdir.</li></ul>`],
+<li>Mal anbardan mağazaya daşınır. Uzaq rayonda mağaza daha çox yük haqqı və vaxt deməkdir.</li></ul>
+<h2>Bütün rəfləri doldur</h2>
+<p>Mağazalar ekranındakı <b>Hamısını doldur</b> düyməsi hər mağazanın rəflərini eyni bölgədəki anbarından doldurur. Dərhal olur və pulsuzdur; başqa bölgədən mal daşımır.</p>`],
 ["Satış",`<h1>Satış</h1>
 <p>Satış ekranında hər kart bir satış yeridir: elektron ticarət və ya mağazaların. Əlinə keçəcək pul və təxmini müddət əvvəlcədən göstərilir.</p>
 <h2>Elektron ticarət</h2>
@@ -535,7 +551,11 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Elanda qısa video izləsən malın yarısı dərhal satılır, qalan yarısı da yarı müddətdə bitir. Dərhal satılan hissə sənin qiymətinlə satılır, amma bazardan ən çox 10% yuxarı.</p>
 <div class="tip">Bu funksiyanı istifadə etdiyin elan kilidlənir və silinə bilməz. Qiymətini də yalnız bazarın o vaxtdan bəri dəyişdiyi qədər, eyni istiqamətdə dəyişə bilərsən.</div>
 <h2>Elan başına say</h2>
-<p>Əvvəlcə bir elana ən çox 50 ədəd qoya bilərsən. İnkişaf ağacının e-ticarət qolundakı addımlarla bu hədd 500-ə qədər artır.</p>`],
+<p>Əvvəlcə bir elana ən çox 50 ədəd qoya bilərsən. İnkişaf ağacının e-ticarət qolundakı addımlarla bu hədd 500-ə qədər artır.</p>
+<h2>Hamısını satışa qoy</h2>
+<p>Anbarlarında bir neçə məhsul varsa, bir toxunuşla hamısını bazar qiymətinə satışa qoya bilərsən. Əvvəl xülasəni görürsən, sonra təsdiqləyirsən. Satış yeri çatmasa, dəyərli mallar əvvəl qoyulur.</p>
+<h2>Pul hərəkətləri</h2>
+<p>Yuxarıdakı puluna toxun: kassana girən və çıxan son məbləğləri səbəbi ilə görürsən. Hesablar özü ödənəndə yuxarıda qısa qırmızı qeyd çıxır.</p>`],
 ["Canlı bazar və xəbərlər",`<h1>Canlı bazar və xəbərlər</h1>
 <p>Tradehold-da qiymətlər serverdə, bütün oyunçular üçün ortaq müəyyən olunur.</p>
 <ul><li>Oyunçular bir məhsulu çox satsa qiyməti düşür, çox alsa qalxır.</li><li>Hər məhsul öz yolu ilə gedir: köynək düşərkən çətir qalxa bilər.</li><li>Oyunçu az olanda da bazar boş qalmasın deyə qiymətlər yüngülcə dalğalanır.</li></ul>
@@ -657,7 +677,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Reytinq",`<h1>Reytinq</h1>
 <p>Dörd reytinq var: dünya sərvəti, dünya səviyyəsi, ölkə sərvəti və ölkə səviyyəsi. Əsas reytinq dünya sərvətidir.</p>
 <p>Sərvət xalis aktivlərindir: nağd pulun, anbardakı, yoldakı və satışdakı malın, nəqliyyatın, anbarların və mağazaların. Fərqli pullar ortaq oyun dəyəri ilə müqayisə olunur, beləliklə hansı ölkədən oynadığın yerini dəyişmir.</p>
-<div class="tip">Hər reytinqdə ilk 100 tacir görünür.</div>`],
+<div class="tip">Hər reytinqdə ilk 100 tacir görünür.</div>
+<p>Ekran əvvəl <b>Sənə yaxın</b> siyahısını açır: sənin yerin, dərhal üstündəki və altındakı tacirlər və bir üst yerə nə qədər qaldığı. <b>İlk 100</b> düyməsi zirvəni göstərir. Həftə dəyişərkən etdiyin satış yeni həftəyə yazılır, keçən həftənin mükafatı itmir.</p>`],
 ["Dəvət və paylaşım",`<h1>Dəvət və paylaşım</h1>
 <h2>Dost dəvəti</h2>
 <p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyat zamanı istəyə bağlı Dəvət kodu sahəsinə sənin ID-ni yazır. Oyundan paylaşdığın dəvət linki bir səhifə açır: Android-də oyunu bu səhifədən quranın kodu özü gəlir, iPhone-da kodu kopyalayıb yapışdırmaq kifayətdir.</p>
@@ -718,7 +739,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 </div>
 <div class="tip">Das Spiel braucht eine Internetverbindung. Deine Angebote verkaufen sich auf dem Server weiter, während du offline bist, und das Geld landet automatisch in deinem Tresor.</div>`],
 ["Erste Schritte",`<h1>Erste Schritte</h1>
-<p>Beim ersten Start erklärt eine kurze Willkommensanleitung das Spiel in fünf Schritten. Dann triffst du zwei Entscheidungen:</p>
+<p>Beim ersten Start erklärt eine kurze Willkommensanleitung das Spiel auf einer Seite. Dann triffst du zwei Entscheidungen:</p>
 <ol><li><b>Wähle deine Kategorie.</b> In deiner Kategorie kaufst du günstiger und produzierst später dort. Die Auswahl zeigt, wie viele Händler in jeder Kategorie sind.</li>
 <li><b>Gründe deine Zentrale.</b> Du eröffnest Zentrale und erstes Lager in einer Provinz und einem Bezirk. Dein Standort bestimmt die Transportwege und wo deine Läden verkaufen.</li></ol>
 <p>Danach führt dich das Spiel Schritt für Schritt durch den ersten Einkauf und Verkauf: Produkt unter Einkauf wählen, Lieferant und Menge festlegen, die Ware kommt in dein Lager, und unter Verkauf stellst du sie zu deinem Preis ein.</p>
@@ -757,7 +778,9 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Ab Level 4 kannst du Läden in Bezirken eröffnen. Ein Laden wird einmal gekauft, Miete gibt es nicht. Ladenverkäufe kosten keine Provision, aber ein Laden zahlt stündlich Rechnungen; ein leerer Laden macht Verlust. Halte die Regale voll.</p>
 <ul><li>Mit Autozahlung werden Rechnungen aus dem Tresor bezahlt. Schaltest du sie aus, wachsen Schulden; übersteigen sie die Kosten von zwei Tagen, stoppt der Verkauf des Ladens.</li>
 <li>Der Ladenverkauf hängt von der Einwohnerzahl des Bezirks ab: Größere Bezirke verkaufen mehr. Läden im selben Bezirk teilen sich die Nachfrage.</li>
-<li>Waren gehen vom Lager in die Läden. Ein Laden in einem fernen Bezirk bedeutet höhere Transportkosten und längere Wege.</li></ul>`],
+<li>Waren gehen vom Lager in die Läden. Ein Laden in einem fernen Bezirk bedeutet höhere Transportkosten und längere Wege.</li></ul>
+<h2>Alle Regale füllen</h2>
+<p><b>Alle füllen</b> im Ladenbildschirm füllt die Regale aller Läden aus deinem Lager in derselben Region. Sofort und kostenlos; Ware aus anderen Regionen wird nicht bewegt.</p>`],
 ["Verkaufen",`<h1>Verkaufen</h1>
 <p>Im Verkaufsbildschirm ist jede Karte ein Verkaufsort: E-Commerce oder einer deiner Läden. Erlös und voraussichtliche Dauer werden vorher angezeigt.</p>
 <h2>E-Commerce</h2>
@@ -769,7 +792,11 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Schau bei einem Angebot ein kurzes Video, dann wird die Hälfte sofort verkauft und der Rest in der halben Zeit. Die sofortige Hälfte geht zu deinem Preis weg, höchstens jedoch 10 % über dem Markt.</p>
 <div class="tip">Ein Angebot, bei dem du diese Funktion genutzt hast, ist gesperrt und kann nicht entfernt werden. Seinen Preis kannst du nur so weit ändern, wie sich der Markt seitdem bewegt hat, und nur in dieselbe Richtung.</div>
 <h2>Menge pro Angebot</h2>
-<p>Anfangs passen bis zu 50 Stück in ein Angebot. Mit Schritten im E-Commerce-Zweig des Technologiebaums steigt die Grenze auf bis zu 500.</p>`],
+<p>Anfangs passen bis zu 50 Stück in ein Angebot. Mit Schritten im E-Commerce-Zweig des Technologiebaums steigt die Grenze auf bis zu 500.</p>
+<h2>Alles anbieten</h2>
+<p>Liegen mehrere Produkte in deinen Lagern, stellst du sie mit einem Tipp alle zum Marktpreis ein. Du siehst erst eine Übersicht und bestätigst dann. Reichen die Verkaufsplätze nicht, kommt die wertvollste Ware zuerst.</p>
+<h2>Geldbewegungen</h2>
+<p>Tippe oben auf dein Geld: Du siehst die letzten Ein- und Ausgänge mit Grund. Werden Rechnungen automatisch bezahlt, erscheint oben ein kurzer roter Hinweis.</p>`],
 ["Live-Markt und Nachrichten",`<h1>Live-Markt und Nachrichten</h1>
 <p>Bei Tradehold werden die Preise auf dem Server bestimmt und gelten für alle Spieler.</p>
 <ul><li>Verkaufen Spieler viel von einem Produkt, fällt der Preis; kaufen sie viel, steigt er.</li><li>Jedes Produkt geht seinen eigenen Weg: T-Shirts können fallen, während Regenschirme steigen.</li><li>Die Preise schwanken auch leicht, damit der Markt lebendig bleibt, wenn wenige online sind.</li></ul>
@@ -891,7 +918,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["Ranglisten",`<h1>Ranglisten</h1>
 <p>Es gibt vier Ranglisten: Weltvermögen, Weltlevel, Landesvermögen und Landeslevel. Die wichtigste ist das Weltvermögen.</p>
 <p>Vermögen ist dein Nettovermögen: Bargeld, Waren im Lager, unterwegs und im Verkauf, Fahrzeuge, Lager und Läden. Verschiedene Währungen werden über einen gemeinsamen Spielwert verglichen, dein Land ändert also nichts an deinem Rang.</p>
-<div class="tip">Jede Rangliste zeigt die besten 100 Händler.</div>`],
+<div class="tip">Jede Rangliste zeigt die besten 100 Händler.</div>
+<p>Zuerst siehst du <b>In deiner Nähe</b>: deinen Rang, die Händler direkt über und unter dir und was dir zum nächsten Rang fehlt. <b>Top 100</b> zeigt die Spitze. Verkäufe beim Wochenwechsel zählen zur neuen Woche, die Belohnung der letzten Woche geht nicht verloren.</p>`],
 ["Einladen und teilen",`<h1>Einladen und teilen</h1>
 <h2>Freunde einladen</h2>
 <p>Dein Einladungscode ist deine Spieler-ID. Bei der Anmeldung trägt dein Freund deine ID in das optionale Feld Einladungscode ein. Der Einladungslink, den du aus dem Spiel teilst, öffnet eine Seite: Unter Android wird der Code automatisch übernommen, wenn das Spiel über diese Seite installiert wird; auf dem iPhone kopierst du den Code einfach und fügst ihn ein.</p>
