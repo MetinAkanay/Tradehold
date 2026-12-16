@@ -23,6 +23,9 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Hesap</h2>
 <p>Misafir olarak hemen başlayabilirsin. İlerlemen kaybolmasın diye hesabını Google ile bağlaman önerilir. Oyuncu pazarında diğer oyuncularla ticaret için bağlı bir hesap gerekir.</p>
 <div class="tip">Unuttuğun bir şey olursa ekranlardaki soru işaretine dokun, o anlatım tekrar açılır. Rehberin tamamını Ayarlar > Yardım'dan yeniden izleyebilirsin.</div>
+<h2>Hızlı erişim (yeni sürümle geliyor)</h2>
+<p>Soldaki menüde altı yer senindir; yedinci yer her zaman Daha fazla düğmesidir. Daha fazla'ya dokununca sağda bir panel açılır, oradan istediğin ekrana doğrudan girersin.</p>
+<p>Panelde Düzenle'ye dokununca menünü kendine göre dizersin: iki simgeye sırayla dokun ya da birini sürükle, yer değiştirirler. Eksi işareti simgeyi menüden çıkarır, Varsayılan ilk sırayı geri getirir. Sıran hesabına kaydolur; başka telefonda da aynı gelir.</p>
 <h2>Başlangıç ülkesi</h2>
 <p>Türkiye, Almanya, İngiltere ya da Azerbaycan'dan istediğinle başlarsın. Ülkeler eşittir: hiçbiri daha kolay ya da daha zor değildir. Her ülkenin kendi parası, haritası ve piyasası vardır.</p>
 <h2>Baştan başla</h2>
@@ -289,6 +292,9 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Account</h2>
 <p>You can start right away as a guest. Linking your account to Google is recommended so you never lose progress. Trading with other players on the player market needs a linked account.</p>
 <div class="tip">Forgot something? Tap the question mark on a screen to replay that guide. You can replay the whole guide from Settings > Help.</div>
+<h2>Quick access (coming with the new version)</h2>
+<p>Six places in the left menu are yours; the seventh is always the More button. Tap More to open a panel on the right and go straight to any screen.</p>
+<p>Tap Edit in the panel to arrange your menu: tap two icons in turn, or drag one, and they swap places. The minus sign removes an icon, Default restores the original order. Your order is saved to your account and follows you to another phone.</p>
 <h2>Starting country</h2>
 <p>You can start in Türkiye, Germany, the United Kingdom or Azerbaijan. The countries are equal: none is easier or harder. Each has its own currency, map and market.</p>
 <h2>Start over</h2>
@@ -555,6 +561,9 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Hesab</h2>
 <p>Qonaq kimi dərhal başlaya bilərsən. İrəliləyişin itməsin deyə hesabını Google ilə bağlamağın tövsiyə olunur. Oyunçu bazarında ticarət üçün bağlı hesab lazımdır.</p>
 <div class="tip">Nəyisə unutsan, ekrandakı sual işarəsinə toxun, o izah yenidən açılır. Bütün bələdçini Ayarlar > Kömək bölməsindən yenidən izləyə bilərsən.</div>
+<h2>Sürətli giriş (yeni versiya ilə gəlir)</h2>
+<p>Sol menyuda altı yer sənindir; yeddinci yer həmişə Daha çox düyməsidir. Daha çox'a toxunanda sağda panel açılır, oradan istədiyin ekrana birbaşa girirsən.</p>
+<p>Paneldə Düzəlt'ə toxunub menyunu özünə görə düzürsən: iki işarəyə ardıcıl toxun ya da birini sürüklə, yerlərini dəyişirlər. Mənfi işarəsi onu menyudan çıxarır, Standart ilk sıranı qaytarır. Sıran hesabında saxlanır; başqa telefonda da eyni olur.</p>
 <h2>Başlanğıc ölkəsi</h2>
 <p>Türkiyə, Almaniya, Birləşmiş Krallıq və ya Azərbaycandan istədiyinlə başlaya bilərsən. Ölkələr bərabərdir: heç biri daha asan və ya daha çətin deyil. Hər ölkənin öz pulu, xəritəsi və bazarı var.</p>
 <h2>Yenidən başla</h2>
@@ -821,6 +830,9 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Konto</h2>
 <p>Du kannst sofort als Gast starten. Damit dein Fortschritt nie verloren geht, verknüpfe dein Konto am besten mit Google. Für den Handel mit anderen Spielern auf dem Spielermarkt ist ein verknüpftes Konto nötig.</p>
 <div class="tip">Etwas vergessen? Tippe auf das Fragezeichen auf einem Bildschirm, dann wird die Erklärung erneut gezeigt. Die ganze Anleitung findest du unter Einstellungen > Hilfe.</div>
+<h2>Schnellzugriff (kommt mit der neuen Version)</h2>
+<p>Sechs Plätze im linken Menü gehören dir; der siebte ist immer die Schaltfläche Mehr. Tippe auf Mehr, dann öffnet sich rechts ein Feld, von dem aus du jede Seite direkt öffnest.</p>
+<p>Mit Anpassen ordnest du dein Menü: Tippe zwei Symbole nacheinander an oder ziehe eines, dann tauschen sie die Plätze. Das Minuszeichen entfernt ein Symbol, Standard stellt die ursprüngliche Ordnung wieder her. Deine Ordnung wird im Konto gespeichert und gilt auch auf einem anderen Handy.</p>
 <h2>Startland</h2>
 <p>Du kannst in der Türkei, in Deutschland, in Großbritannien oder in Aserbaidschan starten. Die Länder sind gleichwertig: Keines ist leichter oder schwerer. Jedes hat eigene Währung, Karte und Markt.</p>
 <h2>Neu anfangen</h2>
