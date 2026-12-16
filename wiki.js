@@ -211,7 +211,13 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Elmas mağazasındaki ya da davet ekranındaki "Paylaş" düğmesi sana özel bir görsel hazırlar: şirketin, haftalık kârın ya da elindeki malın gerçek fiyat grafiği ve davet kodun. Instagram, TikTok, WhatsApp, Threads ya da X'i seçersin; uygulama paylaşmaya hazır açılır. Arkadaşına sadece kısa davet yazısını da gönderebilirsin.</p>
 <p>Paylaşmanın kendisine ödül verilmez. Ödül, kodunla gelen arkadaşın Seviye 6'ya gelip hesabını bağlayınca ikinize birlikte gelir. Güzel bir an yaşadığında oyun günde en çok bir kez paylaşmayı önerir; kapatman yeterli.</p>
 <h2>Canlı etkinlikler</h2>
-<p>Zaman zaman bütün tüccarlar için aynı anda etkinlik başlar: kargo hızlanır, kargo ucuzlar, satış hızlanır, seviye puanı artar, tedarik ucuzlar, üretim hızlanır ya da pazaryeri komisyonu düşer. Etkinlik sürerken Merkez'de bir şerit görünür; dokununca neyin değiştiğini ve ne zaman biteceğini okursun. Etki kendiliğinden işler, bir şey açman gerekmez. Etkinlikten önce yola çıkan kargonun süresi değişmez, satıştaki ilanların etkinlik boyunca hızlanır.</p>`],
+<p>Zaman zaman bütün tüccarlar için aynı anda etkinlik başlar: kargo hızlanır, kargo ucuzlar, satış hızlanır, seviye puanı artar, tedarik ucuzlar, üretim hızlanır ya da pazaryeri komisyonu düşer. Etkinlik sürerken Merkez'de bir şerit görünür; dokununca neyin değiştiğini ve ne zaman biteceğini okursun. Etki kendiliğinden işler, bir şey açman gerekmez. Etkinlikten önce yola çıkan kargonun süresi değişmez, satıştaki ilanların etkinlik boyunca hızlanır.</p>
+<h2>Tradehold satışları <span class="tag">Yakında</span></h2>
+<p>Arada sırada Tradehold oyunculara doğrudan mal satar. İki türü var:</p>
+<ul><li><b>Fırsat satışı:</b> fiyat sabit ve piyasadan ucuzdur. Stok herkese ortaktır, bitince satış kapanır. Aldığın mal hemen depona girer.</li>
+<li><b>Açık artırma:</b> mal partilere bölünür ve her partiyi en yüksek teklif veren alır. Her yeni teklif en az %5 yüksek olmalıdır. Teklif verince tutar kasandan ayrılır; biri seni geçerse aynı anda eksiksiz geri döner. Son dakikada gelen teklif o partiyi 1 dakika uzatır.</li></ul>
+<p>Ne satılacağı başlamadan 1 saat önce, adetler ve fiyatlar 30 dakika önce oyunda açıklanır. "Hatırlat" dersen telefonun haber verir. Kazandığın mal depoda yer yoksa kaybolmaz, teslim almanı bekler. Bazı satışlarda kişi başı sınır, seviye şartı ya da bağlı hesap şartı olabilir; ekranda yazar.</p>
+<p>Buradan alınan mal piyasa fiyatlarını etkilemez. Açık artırmada öndeki oyuncunun şirket adı herkese görünür.</p>`],
 ["VIP, video ve elmas",`<h1>VIP, video ve elmas</h1>
 <p>Tradehold'da oyun parası satılmaz. Kazanmak her zaman senin kararlarına bağlıdır; para harcamak sadece bekleme süresini kısaltır.</p>
 <h2>Videolar (isteğe bağlı)</h2>
@@ -454,7 +460,13 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>The "Share" button in the gem store or on the invite screen creates an image just for you: your company, your weekly profit or the real price chart of goods you hold, plus your invite code. Pick Instagram, TikTok, WhatsApp, Threads or X and the app opens ready to share. You can also send a friend just the short invite text.</p>
 <p>Sharing itself is not rewarded. The reward comes to both of you when a friend who used your code reaches Level 6 and links their account. After a great moment the game suggests sharing at most once a day; simply close it if you do not want to.</p>
 <h2>Live events</h2>
-<p>From time to time an event starts for all traders at once: faster cargo, cheaper cargo, faster sales, more experience, cheaper supply, faster production or lower marketplace commission. While it runs you see a strip on the Home screen; tap it to read what changes and when it ends. It works by itself, you do not need to switch anything on. Cargo that left before the event keeps its arrival time, and your open listings sell faster during the event.</p>`],
+<p>From time to time an event starts for all traders at once: faster cargo, cheaper cargo, faster sales, more experience, cheaper supply, faster production or lower marketplace commission. While it runs you see a strip on the Home screen; tap it to read what changes and when it ends. It works by itself, you do not need to switch anything on. Cargo that left before the event keeps its arrival time, and your open listings sell faster during the event.</p>
+<h2>Tradehold sales <span class="tag">Coming soon</span></h2>
+<p>Now and then Tradehold sells goods directly to players. There are two kinds:</p>
+<ul><li><b>Flash sale:</b> the price is fixed and below the market. Everyone shares the same stock, and the sale ends when it runs out. Your goods go straight to your warehouse.</li>
+<li><b>Auction:</b> the goods are split into lots, and the highest bid takes each lot. Every new bid must be at least 5% higher. Your bid is set aside from your cash; if someone outbids you, all of it comes back at once. A bid in the last minute adds 1 minute to that lot.</li></ul>
+<p>The goods are revealed in the game 1 hour before the start, quantities and prices 30 minutes before. Tap "Remind me" and your phone will tell you. If your warehouse is full, goods you won are not lost: they wait for you. Some sales have a limit per player, a level requirement or need a linked account; the screen says so.</p>
+<p>Goods bought here do not affect market prices. In an auction, the company name of the leading player is visible to everyone.</p>`],
 ["VIP, videos and gems",`<h1>VIP, videos and gems</h1>
 <p>Tradehold never sells in-game money. Earning always depends on your decisions; spending money only shortens waiting times.</p>
 <h2>Videos (optional)</h2>
@@ -697,7 +709,13 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Almaz mağazasındakı və ya dəvət ekranındakı "Paylaş" düyməsi sənə özəl şəkil hazırlayır: şirkətin, həftəlik mənfəətin və ya əlindəki malın real qiymət qrafiki və dəvət kodun. Instagram, TikTok, WhatsApp, Threads və ya X seçirsən; tətbiq paylaşmağa hazır açılır. Dostuna yalnız qısa dəvət mətnini də göndərə bilərsən.</p>
 <p>Paylaşmağın özünə mükafat verilmir. Mükafat kodunla gələn dostun 6-cı səviyyəyə çatıb hesabını bağlayanda ikinizə birlikdə gəlir. Gözəl bir an yaşayanda oyun gündə ən çox bir dəfə paylaşmağı təklif edir; bağlamaq kifayətdir.</p>
 <h2>Canlı tədbirlər</h2>
-<p>Vaxtaşırı bütün tacirlər üçün eyni anda tədbir başlayır: daşıma sürətlənir və ya ucuzlaşır, satış sürətlənir, səviyyə xalı artır, təchizat ucuzlaşır, istehsal sürətlənir və ya bazar komissiyası düşür. Tədbir davam edərkən Mərkəzdə zolaq görünür; toxunanda nəyin dəyişdiyini və nə vaxt bitdiyini oxuyursan. Təsir özü işləyir. Tədbirdən əvvəl yola çıxan yükün vaxtı dəyişmir, satışdakı elanların tədbir boyu sürətlənir.</p>`],
+<p>Vaxtaşırı bütün tacirlər üçün eyni anda tədbir başlayır: daşıma sürətlənir və ya ucuzlaşır, satış sürətlənir, səviyyə xalı artır, təchizat ucuzlaşır, istehsal sürətlənir və ya bazar komissiyası düşür. Tədbir davam edərkən Mərkəzdə zolaq görünür; toxunanda nəyin dəyişdiyini və nə vaxt bitdiyini oxuyursan. Təsir özü işləyir. Tədbirdən əvvəl yola çıxan yükün vaxtı dəyişmir, satışdakı elanların tədbir boyu sürətlənir.</p>
+<h2>Tradehold satışları <span class="tag">Tezliklə</span></h2>
+<p>Arada Tradehold oyunçulara birbaşa mal satır. İki növü var:</p>
+<ul><li><b>Fürsət satışı:</b> qiymət sabitdir və bazardan ucuzdur. Stok hamı üçün ortaqdır, bitəndə satış bağlanır. Aldığın mal dərhal anbarına daxil olur.</li>
+<li><b>Hərrac:</b> mal partiyalara bölünür və hər partiyanı ən yüksək təklif verən alır. Hər yeni təklif ən azı 5% yüksək olmalıdır. Təklif verəndə məbləğ kassandan ayrılır; kimsə səni keçsə, dərhal tam geri qayıdır. Son dəqiqədə gələn təklif həmin partiyanı 1 dəqiqə uzadır.</li></ul>
+<p>Nə satılacağı başlamazdan 1 saat əvvəl, saylar və qiymətlər 30 dəqiqə əvvəl oyunda açıqlanır. "Xatırlat" desən, telefonun xəbər verir. Anbarda yer yoxdursa, qazandığın mal itmir, səni gözləyir. Bəzi satışlarda adam başı limit, səviyyə və ya bağlı hesab şərti ola bilər; ekranda yazılır.</p>
+<p>Buradan alınan mal bazar qiymətlərinə təsir etmir. Hərracda öndə olan oyunçunun şirkət adı hamıya görünür.</p>`],
 ["VIP, video və almaz",`<h1>VIP, video və almaz</h1>
 <p>Tradehold-da oyun pulu satılmır. Qazanc həmişə sənin qərarlarından asılıdır; pul xərcləmək yalnız gözləmə müddətini qısaldır.</p>
 <h2>Videolar (istəyə bağlı)</h2>
@@ -940,7 +958,13 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Der Knopf „Teilen“ im Edelstein-Shop oder im Einladungsfenster erstellt ein Bild nur für dich: deine Firma, dein Wochengewinn oder die echte Preiskurve deiner Ware, dazu dein Einladungscode. Wähle Instagram, TikTok, WhatsApp, Threads oder X; die App öffnet sich fertig zum Teilen. Du kannst einem Freund auch nur den kurzen Einladungstext schicken.</p>
 <p>Das Teilen selbst wird nicht belohnt. Die Belohnung bekommt ihr beide, wenn dein Freund mit deinem Code Level 6 erreicht und sein Konto verknüpft. Nach einem besonderen Moment schlägt das Spiel höchstens einmal am Tag das Teilen vor; du kannst es einfach schließen.</p>
 <h2>Live-Events</h2>
-<p>Von Zeit zu Zeit startet ein Event für alle Händler gleichzeitig: schnellere oder günstigere Fracht, schnellere Verkäufe, mehr Erfahrung, günstigerer Einkauf, schnellere Produktion oder weniger Marktplatzprovision. Während es läuft, siehst du auf dem Startbildschirm einen Streifen; tippe darauf, um zu lesen, was sich ändert und wann es endet. Es wirkt von selbst. Fracht, die vorher losfuhr, behält ihre Ankunftszeit; deine laufenden Angebote verkaufen sich während des Events schneller.</p>`],
+<p>Von Zeit zu Zeit startet ein Event für alle Händler gleichzeitig: schnellere oder günstigere Fracht, schnellere Verkäufe, mehr Erfahrung, günstigerer Einkauf, schnellere Produktion oder weniger Marktplatzprovision. Während es läuft, siehst du auf dem Startbildschirm einen Streifen; tippe darauf, um zu lesen, was sich ändert und wann es endet. Es wirkt von selbst. Fracht, die vorher losfuhr, behält ihre Ankunftszeit; deine laufenden Angebote verkaufen sich während des Events schneller.</p>
+<h2>Tradehold-Verkäufe <span class="tag">Bald</span></h2>
+<p>Ab und zu verkauft Tradehold Waren direkt an die Spieler. Es gibt zwei Arten:</p>
+<ul><li><b>Blitzverkauf:</b> Der Preis ist fest und liegt unter dem Markt. Alle teilen sich den Vorrat; ist er leer, endet der Verkauf. Die Ware kommt sofort in dein Lager.</li>
+<li><b>Auktion:</b> Die Ware wird in Posten geteilt, jeden Posten bekommt das höchste Gebot. Jedes neue Gebot muss mindestens 5 % höher sein. Dein Gebot wird aus der Kasse reserviert; wirst du überboten, kommt alles sofort zurück. Ein Gebot in der letzten Minute verlängert den Posten um 1 Minute.</li></ul>
+<p>Was verkauft wird, zeigen wir im Spiel 1 Stunde vorher, Mengen und Preise 30 Minuten vorher. Tippst du auf „Erinnern“, meldet sich dein Handy. Ist dein Lager voll, geht gewonnene Ware nicht verloren: Sie wartet auf dich. Manche Verkäufe haben ein Limit pro Spieler, ein Mindestlevel oder brauchen ein verknüpftes Konto; das steht auf dem Bildschirm.</p>
+<p>Waren von hier beeinflussen die Marktpreise nicht. In einer Auktion ist der Firmenname des führenden Spielers für alle sichtbar.</p>`],
 ["VIP, Videos und Edelsteine",`<h1>VIP, Videos und Edelsteine</h1>
 <p>In Tradehold wird kein Spielgeld verkauft. Gewinn hängt immer von deinen Entscheidungen ab; Geld auszugeben verkürzt nur Wartezeiten.</p>
 <h2>Videos (freiwillig)</h2>
