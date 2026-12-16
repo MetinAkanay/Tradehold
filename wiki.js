@@ -52,12 +52,17 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Depo</h2>
 <p>Depon il düzeyindedir. Aldığın her mal önce depona gelir. Deponun kapasitesi sınırlıdır: dolarsa yeni alım yapamazsın, önce satman gerekir. Depo dolmak üzereyken oyun sana haber verir.</p>
 <h2>Dükkanlar</h2>
-<p>Seviye 4'te ilçelerde dükkan açabilirsin. Dükkan tek seferde satın alınır, kira yoktur. Dükkan satışından komisyon kesilmez ama dükkan saat saat fatura öder; boş duran dükkan zarar ettirir, rafı dolu tutmak gerekir.</p>
-<ul><li>Fatura açıkken kasadan kendiliğinden ödenir. Kapatırsan borç birikir; iki günlük gideri geçince dükkanın satışı durur.</li>
+<p>Seviye 4'te ilçelerde dükkan açabilirsin. Dükkan tek seferde satın alınır, kira yoktur. Dükkan satışından komisyon kesilmez ama açık dükkanın her gün gideri vardır: fatura ve personel. Dükkan büyüdükçe personel artar. Satış olmasa da gider işler.</p>
+<ul><li>Dükkan deposu, aç/kapat ve personel gideri oyunun yeni sürümüyle gelir. Eski sürümde mal kendiliğinden rafa çıkar ve personel gideri yoktur.</li>
+<li>Gönderdiğin mal önce dükkanın deposuna gelir. Satılması için onu rafa sen koyarsın; hangi ürünün kaça satılacağına sen karar verirsin.</li>
+<li>Dükkanı istediğin an kapatıp açabilirsin. Kapalı dükkan satış yapmaz, gider de ödemez; içindeki mal durur. Kapalı dükkanın müşterisi aynı ilçedeki açık dükkanlara dağılır.</li>
+<li>Mal bitince dükkan kendiliğinden kapanmaz. Bitmeye yakın telefonuna bildirim gelir; mal koyar ya da dükkanı kapatırsın.</li>
+<li>Otomatik ödeme açıkken gider kasadan kendiliğinden ödenir. Kapatırsan borç birikir; iki günlük gideri geçince dükkanın satışı durur.</li>
 <li>Dükkanın satışı ilçenin nüfusuna bağlıdır: büyük ilçede daha çok satar. Aynı ilçedeki dükkanlar o ilçenin talebini paylaşır.</li>
 <li>Mal depodan dükkana taşınır. Uzak ilçede dükkan açmak daha fazla kargo ücreti ve süre demektir.</li></ul>
-<h2>Bütün rafları doldur</h2>
-<p>Dükkanlar ekranındaki <b>Hepsini doldur</b> düğmesi, her dükkanın raflarını aynı ildeki deponla doldurur. Anında olur ve ücretsizdir; başka ilden mal taşımaz.</p>`],
+<h2>Müdür</h2>
+<p>5 dükkanın olunca müdür tutabilirsin. Müdür iki işi tek dokunuşla yapar: bütün açık dükkanların raflarını aynı ildeki deponla ve dükkan deposunda bekleyen malla doldurur; depolarında bekleyen malı boş e-ticaret yerlerine piyasa fiyatından koyar. Satılmasını istemediğin ürünün işaretini kaldırırsın.</p>
+<p>Müdür elmasla tutulur: 3 gün 30, 7 gün 60, 30 gün 180 elmas. VIP ve VIP Lite'ta dahildir. Sadece sen dokununca çalışır; sen yokken alım ya da satış yapmaz.</p>`],
 ["Satış",`<h1>Satış</h1>
 <p>Satış ekranında her kart bir satış yeridir: e-ticaret ya da dükkanların. Eline geçecek para ve tahmini süre önceden hesaplı gösterilir.</p>
 <h2>E-ticaret</h2>
@@ -240,7 +245,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>İlanlarını kendin takip edersen aynı kazancı VIP olmadan da alırsın.</p>
 <h2>Elmas</h2>
 <p>Elmasla yoldaki kargoyu hemen getirebilir, ilandaki malı hemen satabilir ya da VIP açabilirsin. Elmasla oyun parası alınmaz. Elmas paketleri mağazaya eklendiğinde fiyatlar uygulama içinde gösterilir.</p>
-<p>Elmasla 30 günlük VIP Lite da açılır (270 elmas): otomatik piyasa takibi, kendiliğinden yenilenen mevduat ve piyasa ekranının tamamı. Video ödülleri yine videoyla alınır.</p>
+<p>Elmasla 30 günlük VIP Lite da açılır (270 elmas): otomatik piyasa takibi, kendiliğinden yenilenen mevduat, piyasa ekranının tamamı ve müdür. Video ödülleri yine videoyla alınır.</p>
 <p>Abonelik ve satın alma kuralları <a href="terms.html#abonelik">Kullanım Koşulları</a> sayfasında.</p>`],
 ["Yakında",`<h1>Yakında</h1>
 <p>Yol haritasındaki büyük sistemler. Oyunda Profil > Yakında ekranında "Bekliyorum" diyerek hangisini istediğini söyleyebilirsin; önceliği oyuncular belirler.</p>
@@ -313,12 +318,17 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Warehouse</h2>
 <p>Your warehouse is at province level. Everything you buy arrives there first. Space is limited: when it is full you cannot buy more until you sell. The game warns you before it fills up.</p>
 <h2>Shops</h2>
-<p>At level 4 you can open shops in districts. A shop is bought once; there is no rent. Shop sales pay no commission, but a shop pays bills every hour, so an empty shop loses money. Keep the shelves stocked.</p>
-<ul><li>With auto-pay on, bills are paid from your safe. If you turn it off, debt builds up; past two days of costs the shop stops selling.</li>
+<p>At level 4 you can open shops in districts. A shop is bought once; there is no rent. Shop sales pay no commission, but an open shop has daily costs: bills and staff. Bigger shops need more staff. Costs run even without sales.</p>
+<ul><li>Shop storage, opening and closing, and staff costs come with the new version of the game. In the old version goods go on the shelf by themselves and there are no staff costs.</li>
+<li>Goods you send arrive in the shop's storage first. You put them on the shelf yourself and choose the price.</li>
+<li>You can close and reopen a shop at any time. A closed shop sells nothing and pays no costs; its goods stay put. Its customers move to the open shops in the same district.</li>
+<li>A shop does not close by itself when goods run out. You get a notification shortly before; add goods or close the shop.</li>
+<li>With auto-pay on, costs are paid from your safe. If you turn it off, debt builds up; past two days of costs the shop stops selling.</li>
 <li>Shop sales depend on the district's population: bigger districts sell more. Shops in the same district share its demand.</li>
 <li>Goods move from your warehouse to your shops. A shop in a far district means higher shipping cost and longer trips.</li></ul>
-<h2>Fill all shelves</h2>
-<p><b>Fill all</b> on the shops screen fills the shelves of every shop from your warehouse in the same region. It is instant and free; it never ships goods from another region.</p>`],
+<h2>Manager</h2>
+<p>With 5 shops you can hire a manager, who does two jobs in one tap: fills the shelves of all open shops from your warehouse in the same region and from goods waiting in shop storage; and lists waiting warehouse goods in your free e-commerce slots at market price. Untick any product you want to keep.</p>
+<p>The manager is hired with gems: 30 for 3 days, 60 for 7 days, 180 for 30 days. Included in VIP and VIP Lite. The manager works only when you tap, and never buys or sells while you are away.</p>`],
 ["Selling",`<h1>Selling</h1>
 <p>On the Sales screen every card is a place to sell: e-commerce or one of your shops. The money you will receive and the expected time are shown before you list.</p>
 <h2>E-commerce</h2>
@@ -501,7 +511,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>If you track your listings yourself, you can earn the same without VIP.</p>
 <h2>Gems</h2>
 <p>With gems you can deliver a shipment instantly, sell a listing instantly or get VIP. Gems cannot buy in-game money. When gem packs are added to the store, prices are shown in the app.</p>
-<p>Gems also unlock 30 days of VIP Lite (270 gems): automatic market tracking, deposits that renew themselves and the full market screen. Video rewards still need a video.</p>
+<p>Gems also unlock 30 days of VIP Lite (270 gems): automatic market tracking, deposits that renew themselves, the full market screen and the manager. Video rewards still need a video.</p>
 <p>Subscription and purchase rules are on the <a href="terms.html#abonelik">Terms of Use</a> page.</p>`],
 ["Coming soon",`<h1>Coming soon</h1>
 <p>The big systems on our roadmap. In the game, go to Profile > Coming soon and tap "I want this" to tell us which you want; players set the priority.</p>
@@ -574,12 +584,17 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Anbar</h2>
 <p>Anbarın il səviyyəsindədir. Aldığın hər mal əvvəlcə anbara gəlir. Tutumu məhduddur: dolarsa yeni alış edə bilməzsən, əvvəlcə satmalısan. Anbar dolmaq üzrə olanda oyun xəbər verir.</p>
 <h2>Mağazalar</h2>
-<p>Səviyyə 4-də rayonlarda mağaza aça bilərsən. Mağaza bir dəfə alınır, icarə yoxdur. Mağaza satışından komissiya tutulmur, amma mağaza saatbasaat hesab ödəyir; boş dayanan mağaza zərər verir, rəfi dolu saxla.</p>
-<ul><li>Avtomatik ödəniş açıq olanda hesablar kassadan ödənir. Bağlasan borc yığılır; iki günlük xərci keçəndə mağazanın satışı dayanır.</li>
+<p>Səviyyə 4-də rayonlarda mağaza aça bilərsən. Mağaza bir dəfə alınır, icarə yoxdur. Mağaza satışından komissiya tutulmur, amma açıq mağazanın hər gün xərci var: hesab və işçilər. Mağaza böyüdükcə işçi artır. Satış olmasa da xərc işləyir.</p>
+<ul><li>Mağaza anbarı, açıb-bağlama və işçi xərci oyunun yeni versiyası ilə gəlir. Köhnə versiyada mal rəfə özü çıxır və işçi xərci yoxdur.</li>
+<li>Göndərdiyin mal əvvəlcə mağazanın anbarına gəlir. Satılması üçün onu rəfə sən qoyursan və qiymətini sən seçirsən.</li>
+<li>Mağazanı istədiyin an bağlayıb aça bilərsən. Bağlı mağaza satış etmir, xərc də ödəmir; içindəki mal qalır. Bağlı mağazanın müştəriləri eyni rayondakı açıq mağazalara paylanır.</li>
+<li>Mal bitəndə mağaza özü bağlanmır. Bitməyə yaxın telefonuna bildiriş gəlir; mal qoyursan və ya mağazanı bağlayırsan.</li>
+<li>Avtomatik ödəniş açıq olanda xərclər kassadan ödənir. Bağlasan borc yığılır; iki günlük xərci keçəndə mağazanın satışı dayanır.</li>
 <li>Mağaza satışı rayonun əhalisindən asılıdır: böyük rayonda daha çox satır. Eyni rayondakı mağazalar o rayonun tələbini bölüşür.</li>
 <li>Mal anbardan mağazaya daşınır. Uzaq rayonda mağaza daha çox yük haqqı və vaxt deməkdir.</li></ul>
-<h2>Bütün rəfləri doldur</h2>
-<p>Mağazalar ekranındakı <b>Hamısını doldur</b> düyməsi hər mağazanın rəflərini eyni bölgədəki anbarından doldurur. Dərhal olur və pulsuzdur; başqa bölgədən mal daşımır.</p>`],
+<h2>Müdir</h2>
+<p>5 mağazan olanda müdir tuta bilərsən. Müdir iki işi bir toxunuşla görür: bütün açıq mağazaların rəflərini eyni bölgədəki anbarınla və mağaza anbarında gözləyən malla doldurur; anbarlarında gözləyən malı boş elektron ticarət yerlərinə bazar qiymətinə qoyur. Satılmasını istəmədiyin məhsulun işarəsini götürürsən.</p>
+<p>Müdir almazla tutulur: 3 gün 30, 7 gün 60, 30 gün 180 almaz. VIP və VIP Lite-a daxildir. Yalnız sən toxunanda işləyir; sən yoxkən alış-satış etmir.</p>`],
 ["Satış",`<h1>Satış</h1>
 <p>Satış ekranında hər kart bir satış yeridir: elektron ticarət və ya mağazaların. Əlinə keçəcək pul və təxmini müddət əvvəlcədən göstərilir.</p>
 <h2>Elektron ticarət</h2>
@@ -762,7 +777,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Elanlarını özün izləsən, eyni qazancı VIP olmadan da əldə edirsən.</p>
 <h2>Almaz</h2>
 <p>Almazla yoldakı yükü dərhal gətirə, elandakı malı dərhal sata və ya VIP aça bilərsən. Almazla oyun pulu alınmır. Almaz paketləri mağazaya əlavə olunanda qiymətlər tətbiqdə göstərilir.</p>
-<p>Almazla 30 günlük VIP Lite da açılır (270 almaz): avtomatik bazar izləmə, özü yenilənən depozit və bazar ekranının hamısı. Video mükafatları yenə videoyla alınır.</p>
+<p>Almazla 30 günlük VIP Lite da açılır (270 almaz): avtomatik bazar izləmə, özü yenilənən depozit, bazar ekranının hamısı və müdir. Video mükafatları yenə videoyla alınır.</p>
 <p>Abunəlik və alış qaydaları <a href="terms.html#abonelik">İstifadə Şərtləri</a> səhifəsindədir.</p>`],
 ["Tezliklə",`<h1>Tezliklə</h1>
 <p>Yol xəritəsindəki böyük sistemlər. Oyunda Profil > Tezliklə ekranında "Gözləyirəm" deyərək hansını istədiyini bildirə bilərsən; prioriteti oyunçular müəyyən edir.</p>
@@ -835,12 +850,17 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Lager</h2>
 <p>Dein Lager liegt auf Provinzebene. Alles, was du kaufst, kommt zuerst dort an. Der Platz ist begrenzt: Ist es voll, kannst du erst wieder kaufen, wenn du verkaufst. Das Spiel warnt dich vorher.</p>
 <h2>Läden</h2>
-<p>Ab Level 4 kannst du Läden in Bezirken eröffnen. Ein Laden wird einmal gekauft, Miete gibt es nicht. Ladenverkäufe kosten keine Provision, aber ein Laden zahlt stündlich Rechnungen; ein leerer Laden macht Verlust. Halte die Regale voll.</p>
-<ul><li>Mit Autozahlung werden Rechnungen aus dem Tresor bezahlt. Schaltest du sie aus, wachsen Schulden; übersteigen sie die Kosten von zwei Tagen, stoppt der Verkauf des Ladens.</li>
+<p>Ab Level 4 kannst du Läden in Bezirken eröffnen. Ein Laden wird einmal gekauft, Miete gibt es nicht. Ladenverkäufe kosten keine Provision, aber ein offener Laden hat tägliche Kosten: Rechnungen und Personal. Größere Läden brauchen mehr Personal. Die Kosten laufen auch ohne Verkäufe.</p>
+<ul><li>Ladenlager, Öffnen und Schließen sowie Personalkosten kommen mit der neuen Spielversion. In der alten Version kommt Ware von selbst ins Regal und es gibt keine Personalkosten.</li>
+<li>Gesendete Ware kommt zuerst ins Ladenlager. Ins Regal stellst du sie selbst und bestimmst den Preis.</li>
+<li>Du kannst einen Laden jederzeit schließen und wieder öffnen. Geschlossen verkauft er nichts und kostet nichts; die Ware bleibt. Seine Kunden verteilen sich auf die offenen Läden im selben Bezirk.</li>
+<li>Ist die Ware alle, schließt der Laden nicht von selbst. Kurz vorher bekommst du eine Benachrichtigung; fülle nach oder schließ den Laden.</li>
+<li>Mit Autozahlung werden die Kosten aus dem Tresor bezahlt. Schaltest du sie aus, wachsen Schulden; übersteigen sie die Kosten von zwei Tagen, stoppt der Verkauf des Ladens.</li>
 <li>Der Ladenverkauf hängt von der Einwohnerzahl des Bezirks ab: Größere Bezirke verkaufen mehr. Läden im selben Bezirk teilen sich die Nachfrage.</li>
 <li>Waren gehen vom Lager in die Läden. Ein Laden in einem fernen Bezirk bedeutet höhere Transportkosten und längere Wege.</li></ul>
-<h2>Alle Regale füllen</h2>
-<p><b>Alle füllen</b> im Ladenbildschirm füllt die Regale aller Läden aus deinem Lager in derselben Region. Sofort und kostenlos; Ware aus anderen Regionen wird nicht bewegt.</p>`],
+<h2>Manager</h2>
+<p>Mit 5 Läden kannst du einen Manager einstellen. Er erledigt zwei Aufgaben mit einem Tipp: Er füllt die Regale aller offenen Läden aus deinem Lager in derselben Region und mit Ware aus dem Ladenlager; und er stellt wartende Lagerware zum Marktpreis in freie E-Commerce-Plätze. Bei Ware, die bleiben soll, nimmst du den Haken weg.</p>
+<p>Der Manager kostet Edelsteine: 30 für 3 Tage, 60 für 7 Tage, 180 für 30 Tage. In VIP und VIP Lite ist er enthalten. Er arbeitet nur, wenn du tippst, und kauft oder verkauft nie ohne dich.</p>`],
 ["Verkaufen",`<h1>Verkaufen</h1>
 <p>Im Verkaufsbildschirm ist jede Karte ein Verkaufsort: E-Commerce oder einer deiner Läden. Erlös und voraussichtliche Dauer werden vorher angezeigt.</p>
 <h2>E-Commerce</h2>
@@ -1023,7 +1043,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Wenn du deine Angebote selbst verfolgst, verdienst du ohne VIP genauso viel.</p>
 <h2>Edelsteine</h2>
 <p>Mit Edelsteinen kannst du eine Lieferung sofort ankommen lassen, ein Angebot sofort verkaufen oder VIP holen. Spielgeld kann man mit Edelsteinen nicht kaufen. Sobald Edelstein-Pakete im Shop sind, stehen die Preise in der App.</p>
-<p>Mit Edelsteinen gibt es auch 30 Tage VIP Lite (270 Edelsteine): automatische Marktverfolgung, selbst verlängernde Einlagen und der ganze Marktbildschirm. Video-Belohnungen weiterhin per Video.</p>
+<p>Mit Edelsteinen gibt es auch 30 Tage VIP Lite (270 Edelsteine): automatische Marktverfolgung, selbst verlängernde Einlagen, der ganze Marktbildschirm und der Manager. Video-Belohnungen weiterhin per Video.</p>
 <p>Abo- und Kaufregeln findest du in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
 ["Demnächst",`<h1>Demnächst</h1>
 <p>Große Systeme auf der Roadmap. Tippe im Spiel unter Profil > Demnächst auf „Will ich“; die Spieler bestimmen die Reihenfolge.</p>
