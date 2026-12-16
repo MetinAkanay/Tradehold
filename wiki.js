@@ -172,8 +172,14 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Paranı 24 saat kilitli olarak faize yatırabilirsin. Faiz düşüktür; ticaret her zaman daha kârlıdır.</p>
 <h2>Geçmiş ve grafik</h2>
 <p>Banka ekranındaki Geçmiş sekmesinde borcunu ve birikimini grafik olarak, aldığın kredileri, ödemeleri ve mevduatlarını tek listede görürsün.</p>
-<h2>İflas</h2>
-<p>Borcun tüm varlığından fazlaysa Banka ekranında İflas seçeneği çıkar. İflas edersen şirketin sıfırdan başlar. Bu bir sıfırlama sayılır: yeni oyuncu yardımları tekrar verilmez. Satın aldığın VIP ve elmaslar kalır.</p>
+<h2>Banka haczi ve iflas</h2>
+<p>Borcunu ödeyemediğinde (kredin gecikti ya da borcun varlığını aştı) Banka ekranında bankanın teklifi çıkar. Bu her zaman senin kararındır, kendiliğinden olmaz. Malların başka oyunculara satılmaz, banka alır.</p>
+<ul>
+<li>Banka her şeye tek tek değer biçer: mallar, satıştaki ve yoldaki ürünler, araçlar, garajlar, dükkanlar, tesisler ve depolar. Her birini değerinin %55'ine alır.</li>
+<li><b>Borcun kapanıyorsa:</b> Banka yalnızca borcuna yetecek kadarını alır. Aynı seviyede, kalanlarla devam edersin. 1. seviye bir depo hep sende kalır. Bu sıfırlama sayılmaz, ama kredi puanın düşebilir.</li>
+<li><b>Her şey alınsa da yetmiyorsa:</b> İflas edebilirsin. Seviye, mallar, rozetler, koleksiyon, lig ve gelir gider kaydın silinir, kalan borcun da silinir. Yeni kategori, merkez ve istersen yeni ad seçip tertemiz başlarsın. Bu bir sıfırlama sayılır ve geri alınamaz.</li>
+<li>Elmasların, VIP'in, oyuncu kodun ve Google ya da Apple bağlantın her durumda kalır. Elması daha önce alınmış bir başarım, yeniden kazanılınca ikinci kez elmas vermez.</li>
+</ul>
 <div class="tip">Bankaya borcun varken Baştan başla kullanılamaz.</div>`],
 ["Araçlar ve garajlar",`<h1>Araçlar ve garajlar</h1>
 <p>Başta mallarını kargo şirketi taşır. Seviye 6'da günlük kiralık araç tutabilir, Seviye 8'de kendi aracını alabilirsin.</p>
@@ -427,8 +433,14 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>You can lock money for 24 hours to earn interest. The rate is low; trading is always more profitable.</p>
 <h2>History and chart</h2>
 <p>The History tab of the Bank screen shows your debt and savings on a chart, and your loans, payments and deposits in one list.</p>
-<h2>Bankruptcy</h2>
-<p>If your debt is larger than everything you own, a Bankruptcy option appears on the Bank screen. Going bankrupt restarts your company from scratch. It counts as a reset: new-player help is not given again. VIP and diamonds you bought stay.</p>
+<h2>Bank seizure and bankruptcy</h2>
+<p>When you can't pay your debt (a loan is overdue, or the debt is larger than what you own), the bank's offer appears on the Bank screen. It is always your choice and never happens by itself. Your goods are not sold to other players; the bank takes them.</p>
+<ul>
+<li>The bank values everything item by item: goods, products on sale or on the way, vehicles, garages, shops, facilities and depots. It buys each at 55% of its value.</li>
+<li><b>If that clears the debt:</b> The bank takes only as much as the debt needs. You go on at the same level with the rest. One level 1 depot always stays yours. This is not a reset, but your credit score may drop.</li>
+<li><b>If everything together is not enough:</b> You can go bankrupt. Your level, goods, badges, collection, league and finance records are deleted, and so is the remaining debt. You pick a new category, base and, if you like, a new name. This counts as a reset and cannot be undone.</li>
+<li>Diamonds, VIP, your player code and your Google or Apple link always stay. An achievement whose diamonds you already received does not pay them a second time.</li>
+</ul>
 <div class="tip">You cannot use Start over while you owe the bank.</div>`],
 ["Vehicles and garages",`<h1>Vehicles and garages</h1>
 <p>At first a cargo company carries your goods. At Level 6 you can rent a vehicle by the day, and at Level 8 buy your own.</p>
@@ -682,8 +694,14 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Pulunu 24 saat kilidli şəkildə faizə qoya bilərsən. Faiz aşağıdır; ticarət həmişə daha gəlirlidir.</p>
 <h2>Tarixçə və qrafik</h2>
 <p>Bank ekranının Tarixçə bölməsində borcunu və yığımını qrafikdə, kreditlərini, ödənişlərini və əmanətlərini bir siyahıda görürsən.</p>
-<h2>İflas</h2>
-<p>Borcun bütün varlığından çoxdursa, Bank ekranında İflas seçimi çıxır. İflas etsən şirkətin sıfırdan başlayır. Bu sıfırlama sayılır: yeni oyunçu yardımları yenidən verilmir. Aldığın VIP və almazlar qalır.</p>
+<h2>Bank müsadirəsi və iflas</h2>
+<p>Borcunu ödəyə bilməyəndə (kreditin gecikib və ya borcun varlığını aşıb) Bank ekranında bankın təklifi çıxır. Bu həmişə sənin qərarındır, öz-özünə olmur. Malların başqa oyunçulara satılmır, bank alır.</p>
+<ul>
+<li>Bank hər şeyə bir-bir dəyər verir: mallar, satışdakı və yoldakı məhsullar, nəqliyyat, qarajlar, mağazalar, müəssisələr və anbarlar. Hər birini dəyərinin 55%-nə alır.</li>
+<li><b>Borcun bağlanırsa:</b> Bank yalnız borcuna yetəcək qədərini alır. Eyni səviyyədə, qalanlarla davam edirsən. 1. səviyyə bir anbar həmişə səndə qalır. Bu sıfırlama sayılmır, amma kredit xalın azala bilər.</li>
+<li><b>Hər şey alınsa da çatmırsa:</b> İflas edə bilərsən. Səviyyə, mallar, nişanlar, kolleksiya, liqa və gəlir-xərc qeydin silinir, qalan borcun da silinir. Yeni kateqoriya, mərkəz və istəsən yeni ad seçib təmiz başlayırsan. Bu sıfırlama sayılır və geri qaytarılmır.</li>
+<li>Almazların, VIP, oyunçu kodun və Google və ya Apple bağlantın həmişə qalır. Almazı əvvəl alınmış nailiyyət yenidən qazanılanda ikinci dəfə almaz vermir.</li>
+</ul>
 <div class="tip">Banka borcun olanda Yenidən başla istifadə edilə bilməz.</div>`],
 ["Nəqliyyat və qarajlar",`<h1>Nəqliyyat və qarajlar</h1>
 <p>Əvvəlcə mallarını kargo şirkəti daşıyır. Səviyyə 6-da günlük icarə maşını götürə, Səviyyə 8-də öz nəqliyyatını ala bilərsən.</p>
@@ -937,8 +955,14 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Du kannst Geld 24 Stunden gesperrt verzinst anlegen. Der Zins ist niedrig; Handel ist immer profitabler.</p>
 <h2>Verlauf und Diagramm</h2>
 <p>Im Tab Verlauf des Bank-Bildschirms siehst du Schulden und Ersparnisse als Diagramm sowie Kredite, Zahlungen und Einlagen in einer Liste.</p>
-<h2>Insolvenz</h2>
-<p>Sind deine Schulden größer als dein gesamtes Vermögen, erscheint im Bank-Bildschirm die Option Insolvenz. Damit startet deine Firma von vorn. Das zählt als Neustart: Hilfen für neue Spieler gibt es nicht noch einmal. Gekauftes VIP und Diamanten bleiben.</p>
+<h2>Pfändung und Insolvenz</h2>
+<p>Wenn du deine Schulden nicht zahlen kannst (ein Kredit ist überfällig oder die Schulden sind größer als dein Besitz), erscheint im Bank-Bildschirm das Angebot der Bank. Du entscheidest immer selbst, von allein passiert nichts. Deine Waren gehen nicht an andere Spieler, die Bank nimmt sie.</p>
+<ul>
+<li>Die Bank bewertet alles einzeln: Waren, Produkte im Verkauf und unterwegs, Fahrzeuge, Garagen, Läden, Anlagen und Lager. Sie kauft jedes Teil zu 55 % des Werts.</li>
+<li><b>Wenn das die Schulden deckt:</b> Die Bank nimmt nur so viel wie nötig. Du machst auf gleichem Level mit dem Rest weiter. Ein Lager auf Level 1 bleibt immer bei dir. Das ist kein Neustart, aber deine Kreditpunkte können sinken.</li>
+<li><b>Wenn alles zusammen nicht reicht:</b> Du kannst Insolvenz anmelden. Level, Waren, Abzeichen, Sammlung, Liga und Finanzverlauf werden gelöscht, die restlichen Schulden auch. Du wählst Kategorie, Sitz und auf Wunsch einen neuen Namen. Das zählt als Neustart und ist endgültig.</li>
+<li>Diamanten, VIP, dein Spielercode und die Verknüpfung mit Google oder Apple bleiben immer. Ein Erfolg, dessen Diamanten du schon bekommen hast, zahlt sie kein zweites Mal.</li>
+</ul>
 <div class="tip">Solange du Bankschulden hast, kannst du Neu anfangen nicht nutzen.</div>`],
 ["Fahrzeuge und Garagen",`<h1>Fahrzeuge und Garagen</h1>
 <p>Anfangs transportiert eine Spedition deine Waren. Ab Level 6 kannst du Fahrzeuge tageweise mieten, ab Level 8 eigene kaufen.</p>
