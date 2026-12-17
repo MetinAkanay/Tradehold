@@ -216,7 +216,10 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Haftalık lig</h2>
 <p>Yeni sürümle gelir. 3. seviyeden sonra haftanın ilk satışını yapınca kendiliğinden 20 kişilik bir gruba girersin. Puanın o haftaki ticaret kârındır; kredi ve ödüller sayılmaz, oyun kapalıyken olan satışların sayılır.</p>
 <p>Hafta pazartesi 00.00'da (UTC) döner. İlk 5 bir üst lige çıkar, üst liglerde son 5 bir alta düşer, ortadakiler ligde kalır. Eksik grupta bu sayılar orantılı azalır, grup yarısından azsa kimse düşmez. Oynamadığın hafta ligin değişmez.</p>
-<p>Ligler: Mahalle, İlçe, Şehir, Bölge, Ülke, Kıta, Dünya. İlk 5 sıra elmas kazanır; üst liglerde elmas artar. Haftanın ilk girişinde sonucunu görürsün, eski haftaların <b>Lig geçmişi</b>nde durur. Pazar günü son 24 saatte yeni giriş kapanır.</p>`],
+<p>10 lig var: Mahalle, İlçe, Şehir, Bölge, Ülke, Kıta, Dünya, Usta, Efsane, Zirve. En alt ligde birinci 12, 2-3. sıra 8, 4-5. sıra 5 elmas kazanır; her üst ligde 2 elmas artar. Haftanın ilk girişinde sonucunu görürsün, eski haftaların <b>Lig geçmişi</b>nde durur. </p>
+<p><b>Rakiplerin:</b> İkinci ligden itibaren, ligde yeterince tüccar olunca senin kadar sık oynayanlarla aynı gruba düşersin. Son 14 günde kaç gün ve kaç ayrı saatte oynadığına, ne kadar işlem yaptığına bakılır. Harcanan paraya bakılmaz.</p>
+<p><b>Geç giriş:</b> Yeni giriş cuma bitince (UTC) kapanır, hafta sonu ilk satışını yapan pazartesiyi bekler. Perşembeden itibaren giren o hafta alt lige düşmez, ama iyi oynarsa çıkabilir.</p>
+<p><b>Haftalık kâr sıralaması</b> ligden ayrıdır, bütün tüccarlar arasındadır ve elmas verir: birinci 70, 2-3. sıra 45, 4-10. sıra 25, 11-100. sıra 8. Diğer sıralamaların ödülü yoktur.</p>`],
 ["Davet ve paylaşım",`<h1>Davet ve paylaşım</h1>
 <h2>Arkadaş daveti</h2>
 <p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıt olurken isteğe bağlı Davet kodu alanına senin ID'ni yazar. Oyundan paylaştığın davet bağlantısı bir sayfa açar: Android'de bu sayfadan oyunu kuranın kodu kendiliğinden gelir, iPhone'da kodu kopyalayıp yapıştırmak yeterlidir.</p>
@@ -485,7 +488,10 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Weekly league</h2>
 <p>Comes with the next version. From level 3, your first sale of the week puts you in a group of 20 traders automatically. Your score is that week's trading profit; loans and rewards do not count, sales made while the game is closed do.</p>
 <p>The week turns on Monday at 00:00 UTC. The top 5 move up a league, in higher leagues the bottom 5 move down, the rest stay. In smaller groups these numbers shrink in proportion, and nobody moves down if the group is less than half full. Weeks you do not play change nothing.</p>
-<p>Leagues: Street, Town, City, Region, National, Continental, World. The top 5 earn diamonds, more in higher leagues. Your result appears on your first visit of the new week and older weeks stay in your <b>League history</b>. New entries close for the last 24 hours on Sunday.</p>`],
+<p>There are 10 leagues: Street, Town, City, Region, National, Continental, World, Master, Legend, Summit. In the lowest league first place earns 12 diamonds, 2nd-3rd earn 8, 4th-5th earn 5; every higher league adds 2. Your result appears on your first visit of the new week and older weeks stay in your <b>League history</b>. </p>
+<p><b>Your rivals:</b> From the second league on, once a league has enough traders, you are grouped with traders who play as often as you. We look at how many days and different hours you played in the last 14 days and how many actions you made. Money spent does not count.</p>
+<p><b>Joining late:</b> New entries close when Friday ends (UTC); if your first sale is on the weekend you wait for Monday. If you join from Thursday on you cannot drop that week, but you can still move up.</p>
+<p><b>The weekly profit ranking</b> is separate from the league and covers all traders. It pays diamonds: 1st 70, 2nd-3rd 45, 4th-10th 25, 11th-100th 8. The other rankings have no reward.</p>`],
 ["Invites and sharing",`<h1>Invites and sharing</h1>
 <h2>Invite a friend</h2>
 <p>Your invite code is your player ID. When signing up, your friend enters your ID in the optional Invite code field. The invite link you share from the game opens a page: on Android the code is filled in automatically when the game is installed from that page; on iPhone just copy and paste the code.</p>
@@ -754,7 +760,10 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Həftəlik liqa</h2>
 <p>Yeni versiya ilə gəlir. 3. səviyyədən sonra həftənin ilk satışını edəndə özü 20 nəfərlik bir qrupa girirsən. Xalın həmin həftəki ticarət mənfəətindir; kredit və mükafatlar sayılmır, oyun bağlı olanda edilən satışlar sayılır.</p>
 <p>Həftə bazar ertəsi 00:00-da (UTC) dəyişir. İlk 5 üst liqaya qalxır, üst liqalarda son 5 bir alta düşür, ortadakılar liqada qalır. Natamam qrupda bu saylar mütənasib azalır, qrup yarıdan azdırsa heç kim düşmür. Oynamadığın həftə liqan dəyişmir.</p>
-<p>Liqalar: Məhəllə, Rayon, Şəhər, Bölgə, Ölkə, Qitə, Dünya. İlk 5 yer almaz qazanır, üst liqalarda almaz artır. Yeni həftənin ilk girişində nəticəni görürsən, köhnə həftələr <b>Liqa tarixçəsi</b>ndə qalır. Bazar günü son 24 saatda yeni giriş bağlanır.</p>`],
+<p>10 liqa var: Məhəllə, Rayon, Şəhər, Bölgə, Ölkə, Qitə, Dünya, Usta, Əfsanə, Zirvə. Ən aşağı liqada birinci 12, 2-3-cü yer 8, 4-5-ci yer 5 almaz qazanır; hər üst liqada 2 almaz artır. Yeni həftənin ilk girişində nəticəni görürsən, köhnə həftələr <b>Liqa tarixçəsi</b>ndə qalır. </p>
+<p><b>Rəqiblərin:</b> İkinci liqadan başlayaraq, liqada kifayət qədər tacir olanda sənin qədər tez-tez oynayanlarla eyni qrupa düşürsən. Son 14 gündə neçə gün və neçə ayrı saatda oynadığına, nə qədər əməliyyat etdiyinə baxılır. Xərclənən pula baxılmır.</p>
+<p><b>Gec giriş:</b> Yeni giriş cümə bitəndə (UTC) bağlanır, ilk satışını həftə sonu edən bazar ertəsini gözləyir. Cümə axşamından başlayaraq girən həmin həftə aşağı düşmür, amma yaxşı oynasa qalxa bilər.</p>
+<p><b>Həftəlik mənfəət sıralaması</b> liqadan ayrıdır, bütün tacirlər arasındadır və almaz verir: birinci 70, 2-3-cü yer 45, 4-10-cu yer 25, 11-100-cü yer 8. Digər sıralamaların mükafatı yoxdur.</p>`],
 ["Dəvət və paylaşım",`<h1>Dəvət və paylaşım</h1>
 <h2>Dost dəvəti</h2>
 <p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyat zamanı istəyə bağlı Dəvət kodu sahəsinə sənin ID-ni yazır. Oyundan paylaşdığın dəvət linki bir səhifə açır: Android-də oyunu bu səhifədən quranın kodu özü gəlir, iPhone-da kodu kopyalayıb yapışdırmaq kifayətdir.</p>
@@ -1023,7 +1032,10 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Wochenliga</h2>
 <p>Kommt mit der nächsten Version. Ab Level 3 bringt dich dein erster Verkauf der Woche automatisch in eine Gruppe mit 20 Händlern. Es zählt der Handelsgewinn dieser Woche; Kredite und Prämien zählen nicht, Verkäufe bei geschlossenem Spiel schon.</p>
 <p>Die Woche wechselt montags um 00:00 UTC. Die ersten 5 steigen auf, in höheren Ligen steigen die letzten 5 ab, der Rest bleibt. In kleineren Gruppen sinken diese Zahlen anteilig, und ist die Gruppe weniger als halb voll, steigt niemand ab. Wochen ohne Spiel ändern nichts.</p>
-<p>Ligen: Viertel, Kreis, Stadt, Region, Land, Kontinent, Welt. Die ersten 5 erhalten Diamanten, in höheren Ligen mehr. Dein Ergebnis siehst du beim ersten Besuch der neuen Woche, ältere Wochen stehen im <b>Liga-Verlauf</b>. In den letzten 24 Stunden am Sonntag ist der Beitritt geschlossen.</p>`],
+<p>Es gibt 10 Ligen: Viertel, Kreis, Stadt, Region, Land, Kontinent, Welt, Meister, Legende, Gipfel. In der untersten Liga gibt es 12 Diamanten für Platz 1, 8 für Platz 2-3 und 5 für Platz 4-5; jede höhere Liga bringt 2 mehr. Dein Ergebnis siehst du beim ersten Besuch der neuen Woche, ältere Wochen stehen im <b>Liga-Verlauf</b>. </p>
+<p><b>Deine Gegner:</b> Ab der zweiten Liga kommst du, sobald genug Händler in der Liga sind, in eine Gruppe mit Händlern, die so oft spielen wie du. Es zählt, an wie vielen Tagen und in wie vielen verschiedenen Stunden du in den letzten 14 Tagen gespielt hast und wie viele Aktionen du gemacht hast. Ausgegebenes Geld zählt nicht.</p>
+<p><b>Später Einstieg:</b> Der Beitritt schließt, wenn der Freitag endet (UTC); wer erst am Wochenende verkauft, wartet bis Montag. Wer ab Donnerstag einsteigt, steigt in dieser Woche nicht ab, kann aber aufsteigen.</p>
+<p><b>Die Wochengewinn-Rangliste</b> ist von der Liga getrennt und umfasst alle Händler. Sie bringt Diamanten: Platz 1 70, Platz 2-3 45, Platz 4-10 25, Platz 11-100 8. Die anderen Ranglisten haben keine Belohnung.</p>`],
 ["Einladen und teilen",`<h1>Einladen und teilen</h1>
 <h2>Freunde einladen</h2>
 <p>Dein Einladungscode ist deine Spieler-ID. Bei der Anmeldung trägt dein Freund deine ID in das optionale Feld Einladungscode ein. Der Einladungslink, den du aus dem Spiel teilst, öffnet eine Seite: Unter Android wird der Code automatisch übernommen, wenn das Spiel über diese Seite installiert wird; auf dem iPhone kopierst du den Code einfach und fügst ihn ein.</p>
