@@ -262,6 +262,12 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Elmas paketleri 50 ile 1.700 elmas arasındadır; büyük paketlerde %10 ile %40 arası bonus elmas vardır. <b>İlk elmas alımında 2 kat elmas</b> gelir.</p>
 <p>Elmasla VIP Lite (1 gün 20, 7 gün 90, 30 gün 270 elmas) ve VIP günleri (1 gün 40, 7 gün 200, 30 gün 600 elmas) alınır, müdür tutulur. Elmasla oyun parası alınmaz.</p>
 <p><b>Bedava elmas:</b> günlük hediye, arkadaş daveti, başarımlar ve haftalık lig elmas verir.</p>
+<h2>Teklifler</h2>
+<ul><li><b>Başlangıç paketi:</b> her şirket bir kez alabilir. 250 elmas, 7 gün VIP Lite ve sadece bu paketle gelen Kurucu rengi.</li>
+<li><b>Aylık elmas kartı:</b> alınca 50 elmas, sonra 30 gün boyunca her gün girip 10 elmas alırsın (toplam 350). Girmediğin günün elması birikmez. Kendiliğinden yenilenmez.</li>
+<li><b>Sezon kartı:</b> sezon takvim ayıdır. Görev ödülü aldıkça puan gelir (günlük ve rehber görevi 1, haftalık görev 3). Üst sıradaki küçük elmas ödülleri herkese açıktır; kartı alan alt sıradaki elmasları, 3 gün VIP Lite'ı ve son adımda Sezon rengini de alır. Ay bitince puan sıfırlanır.</li></ul>
+<h2>Görünüm</h2>
+<p>Şirket adının rengini değiştirir: üst çubukta ve haftalık ligde herkes görür. Altın, Zümrüt, Yakut, Safir ve Ametist 200'er elmastır; Kurucu ve Sezon renkleri satılmaz. Sadece görünüştür, oyuna hiçbir etkisi yoktur. Her kartın köşesindeki <b>?</b> kartı çevirir ve ne olduğunu yazar.</p>
 <p>Abonelik ve satın alma kuralları <a href="terms.html#abonelik">Kullanım Koşulları</a> sayfasında.</p>`],
 ["Yakında",`<h1>Yakında</h1>
 <p>Yol haritasındaki büyük sistemler. Oyunda Profil > Yakında ekranında "Bekliyorum" diyerek hangisini istediğini söyleyebilirsin; önceliği oyuncular belirler.</p>
@@ -544,6 +550,12 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Diamond packs range from 50 to 1,700 diamonds; bigger packs include 10% to 40% bonus diamonds. <b>Your first diamond purchase gives double diamonds.</b></p>
 <p>Diamonds buy VIP Lite days (1 day 20, 7 days 90, 30 days 270) and VIP days (1 day 40, 7 days 200, 30 days 600), and hire the manager. Diamonds never buy game money.</p>
 <p><b>Free diamonds:</b> the daily gift, inviting friends, achievements and the weekly league give diamonds.</p>
+<h2>Offers</h2>
+<ul><li><b>Starter pack:</b> each company can buy it once. 250 diamonds, 7 days of VIP Lite and the Founder colour, which only comes in this pack.</li>
+<li><b>Monthly diamond card:</b> 50 diamonds right away, then 10 diamonds every day you come in for 30 days (350 in all). Days you skip do not pile up. It never renews.</li>
+<li><b>Season card:</b> a season is a calendar month. Claiming quest rewards earns points (daily and guide quests 1, weekly quests 3). The small diamond rewards on the top row are open to everyone; with the card you also get the bottom row's diamonds, 3 days of VIP Lite and, at the last step, the Season colour. Points reset when the month ends.</li></ul>
+<h2>Looks</h2>
+<p>Changes the colour of your company name: everyone sees it on the top bar and in the weekly league. Gold, Emerald, Ruby, Sapphire and Amethyst cost 200 diamonds each; the Founder and Season colours are not sold. Looks only, they change nothing in play. The <b>?</b> on each card turns it over and tells you what it is.</p>
 <p>Subscription and purchase rules are on the <a href="terms.html#abonelik">Terms of Use</a> page.</p>`],
 ["Coming soon",`<h1>Coming soon</h1>
 <p>The big systems on our roadmap. In the game, go to Profile > Coming soon and tap "I want this" to tell us which you want; players set the priority.</p>
@@ -826,6 +838,12 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Almaz paketləri 50 ilə 1.700 almaz arasındadır; böyük paketlərdə %10-dan %40-a qədər bonus almaz var. <b>İlk almaz alışında 2 qat almaz</b> gəlir.</p>
 <p>Almazla VIP Lite (1 gün 20, 7 gün 90, 30 gün 270 almaz) və VIP günləri (1 gün 40, 7 gün 200, 30 gün 600 almaz) alınır, müdir tutulur. Almazla oyun pulu alınmır.</p>
 <p><b>Pulsuz almaz:</b> gündəlik hədiyyə, dost dəvəti, nailiyyətlər və həftəlik liqa almaz verir.</p>
+<h2>Təkliflər</h2>
+<ul><li><b>Başlanğıc paketi:</b> hər şirkət bir dəfə ala bilər. 250 almaz, 7 gün VIP Lite və yalnız bu paketlə gələn Qurucu rəngi.</li>
+<li><b>Aylıq almaz kartı:</b> alanda 50 almaz, sonra 30 gün hər gün girib 10 almaz alırsan (cəmi 350). Girmədiyin günün almazı yığılmır. Özü yenilənmir.</li>
+<li><b>Mövsüm kartı:</b> mövsüm təqvim ayıdır. Tapşırıq mükafatı aldıqca xal gəlir (gündəlik və bələdçi tapşırığı 1, həftəlik tapşırıq 3). Üst sıradakı kiçik almaz mükafatları hamıya açıqdır; kartı alan alt sıradakı almazları, 3 gün VIP Lite-ı və son addımda Mövsüm rəngini də alır. Ay bitəndə xal sıfırlanır.</li></ul>
+<h2>Görünüş</h2>
+<p>Şirkət adının rəngini dəyişir: üst zolaqda və həftəlik liqada hamı görür. Qızıl, Zümrüd, Yaqut, Sapfir və Ametist 200 almazdır; Qurucu və Mövsüm rəngləri satılmır. Yalnız görünüşdür, oyuna heç bir təsiri yoxdur. Hər kartın küncündəki <b>?</b> kartı çevirir və nə olduğunu yazır.</p>
 <p>Abunəlik və alış qaydaları <a href="terms.html#abonelik">İstifadə Şərtləri</a> səhifəsindədir.</p>`],
 ["Tezliklə",`<h1>Tezliklə</h1>
 <p>Yol xəritəsindəki böyük sistemlər. Oyunda Profil > Tezliklə ekranında "Gözləyirəm" deyərək hansını istədiyini bildirə bilərsən; prioriteti oyunçular müəyyən edir.</p>
@@ -1108,6 +1126,12 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Diamantenpakete gibt es von 50 bis 1.700 Diamanten; größere Pakete enthalten 10 % bis 40 % Bonus. <b>Dein erster Diamantenkauf bringt doppelte Diamanten.</b></p>
 <p>Mit Diamanten kaufst du VIP-Lite-Tage (1 Tag 20, 7 Tage 90, 30 Tage 270) und VIP-Tage (1 Tag 40, 7 Tage 200, 30 Tage 600) und stellst den Manager ein. Spielgeld gibt es für Diamanten nie.</p>
 <p><b>Gratis Diamanten:</b> das Tagesgeschenk, Einladungen, Erfolge und die Wochenliga bringen Diamanten.</p>
+<h2>Angebote</h2>
+<ul><li><b>Startpaket:</b> jede Firma kann es einmal kaufen. 250 Diamanten, 7 Tage VIP Lite und die Gründer-Farbe, die es nur in diesem Paket gibt.</li>
+<li><b>Monatliche Diamantenkarte:</b> sofort 50 Diamanten, dann 30 Tage lang 10 Diamanten an jedem Tag, an dem du reinschaust (350 insgesamt). Verpasste Tage verfallen. Sie verlängert sich nie.</li>
+<li><b>Saisonkarte:</b> eine Saison ist ein Kalendermonat. Für abgeholte Aufgabenbelohnungen gibt es Punkte (Tages- und Leitaufgaben 1, Wochenaufgaben 3). Die kleinen Diamanten der oberen Reihe sind für alle; mit der Karte gibt es auch die Diamanten der unteren Reihe, 3 Tage VIP Lite und auf der letzten Stufe die Saison-Farbe. Am Monatsende fangen die Punkte neu an.</li></ul>
+<h2>Looks</h2>
+<p>Ändert die Farbe deines Firmennamens: alle sehen sie oben in der Leiste und in der Wochenliga. Gold, Smaragd, Rubin, Saphir und Amethyst kosten je 200 Diamanten; Gründer- und Saison-Farbe sind nicht käuflich. Nur Optik, am Spiel ändert sich nichts. Das <b>?</b> auf jeder Karte dreht sie um und erklärt sie.</p>
 <p>Abo- und Kaufregeln findest du in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
 ["Demnächst",`<h1>Demnächst</h1>
 <p>Große Systeme auf der Roadmap. Tippe im Spiel unter Profil > Demnächst auf „Will ich“; die Spieler bestimmen die Reihenfolge.</p>
