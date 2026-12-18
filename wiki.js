@@ -142,6 +142,9 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <!--v:future-->`],
 ["Ülkeler",`<h1>Ülkeler</h1>
 <p>Oyunda dört ülke var: Türkiye (TL), Almanya (Euro), İngiltere (Sterlin) ve Azerbaycan (Manat). Her birinin kendi haritası, haberleri ve piyasası vardır. Yeni ülkeler güncellemelerle eklenir.</p>
+<h2>Harita</h2>
+<p>Dört ülkenin haritası da il il ve ilçe ilçe açılır: Türkiye'de 81 il ve 973 ilçe, Almanya'da 16 eyalet ve 417 ilçe (Berlin ve Hamburg semtleriyle), İngiltere'de 12 bölge ve 361 yerel yönetim (Londra'nın 33 semti dahil), Azerbaycan'da 13 ekonomik bölge ve 88 rayon ve şehir. Haritada ülkeye dokun, sonra bir ile dokunup ilçelerini aç.</p>
+<p>Depo il düzeyindedir, dükkan bir ilçeye açılır. Kalabalık ilçede dükkanın daha çok müşteri bulur, küçük ilçede daha az. Nüfuslar resmi istatistiklerden gelir.</p>
 <h2>Neden yurt dışı?</h2>
 <p>Her ülke bazı ürünleri ucuza üretir, bazılarını pahalıya alır. Bir ülkede ucuz olan ürünü pahalı olduğu ülkede satmak genelde evde satmaktan biraz daha kârlıdır; ama piyasa oynadıkça bu fark kapanabilir, hatta tersine dönebilir. Yurt dışı ana ülkenin yerine değil yanına ek pazar ve ek ilan yeri açar.</p>
 <h2>Yeni ülke açmak</h2>
@@ -415,6 +418,9 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <!--v:future-->`],
 ["Countries",`<h1>Countries</h1>
 <p>There are four countries: Türkiye (lira), Germany (euro), the United Kingdom (pound) and Azerbaijan (manat). Each has its own map, news and market. New countries arrive with updates.</p>
+<h2>Map</h2>
+<p>All four countries open region by region and district by district: Türkiye has 81 provinces and 973 districts, Germany 16 states and 417 districts (with the boroughs of Berlin and Hamburg), the UK 12 regions and 361 local authorities (including London's 33 boroughs), and Azerbaijan 13 economic regions and 88 districts and cities. Tap a country on the map, then tap a region to open its districts.</p>
+<p>Warehouses are region level, a shop opens in a district. A busy district brings your shop more customers, a small one fewer. Populations come from official statistics.</p>
 <h2>Why go abroad?</h2>
 <p>Every country produces some goods cheaply and buys others at a high price. Selling a product where it is expensive is usually a little more profitable than selling at home, but as the market moves the gap can close or even reverse. Going abroad adds market and listing room next to your home country; it does not replace it.</p>
 <h2>Opening a new country</h2>
@@ -688,6 +694,9 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <!--v:future-->`],
 ["Ölkələr",`<h1>Ölkələr</h1>
 <p>Oyunda dörd ölkə var: Türkiyə (lirə), Almaniya (avro), Birləşmiş Krallıq (funt) və Azərbaycan (manat). Hər birinin öz xəritəsi, xəbərləri və bazarı var. Yeni ölkələr yeniləmələrlə əlavə olunur.</p>
+<h2>Xəritə</h2>
+<p>Dörd ölkənin xəritəsi bölgə-bölgə və rayon-rayon açılır: Türkiyədə 81 il və 973 rayon, Almaniyada 16 federal torpaq və 417 rayon (Berlin və Hamburqun dairələri ilə), Birləşmiş Krallıqda 12 region və 361 yerli idarə (Londonun 33 dairəsi daxil), Azərbaycanda 13 iqtisadi rayon və 88 rayon və şəhər. Xəritədə ölkəyə toxun, sonra bölgəyə toxunub rayonlarını aç.</p>
+<p>Anbar bölgə səviyyəsindədir, mağaza bir rayonda açılır. Sıx rayonda mağazan daha çox müştəri tapır, kiçik rayonda daha az. Əhali rəsmi statistikadan gəlir.</p>
 <h2>Niyə xaricə?</h2>
 <p>Hər ölkə bəzi malları ucuz istehsal edir, bəzilərini baha alır. Malı baha olduğu ölkədə satmaq adətən evdə satmaqdan bir az daha gəlirlidir; amma bazar dəyişdikcə bu fərq bağlana, hətta tərsinə dönə bilər. Xarici bazar ana ölkənin yerinə deyil, yanına əlavə bazar və elan yeri açır.</p>
 <h2>Yeni ölkə açmaq</h2>
@@ -961,6 +970,9 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <!--v:future-->`],
 ["Länder",`<h1>Länder</h1>
 <p>Es gibt vier Länder: Türkei (Lira), Deutschland (Euro), Großbritannien (Pfund) und Aserbaidschan (Manat). Jedes hat eigene Karte, Nachrichten und Markt. Neue Länder kommen mit Updates.</p>
+<h2>Karte</h2>
+<p>Alle vier Länder öffnen sich Region für Region und Bezirk für Bezirk: die Türkei mit 81 Provinzen und 973 Bezirken, Deutschland mit 16 Bundesländern und 417 Kreisen (mit den Bezirken von Berlin und Hamburg), Großbritannien mit 12 Regionen und 361 Verwaltungsbezirken (inklusive der 33 Londoner Bezirke) und Aserbaidschan mit 13 Wirtschaftsregionen und 88 Rayons und Städten. Tippe auf der Karte auf ein Land, dann auf eine Region, um ihre Bezirke zu öffnen.</p>
+<p>Lager gelten für die ganze Region, ein Laden öffnet in einem Bezirk. Ein großer Bezirk bringt deinem Laden mehr Kunden, ein kleiner weniger. Die Einwohnerzahlen stammen aus amtlichen Statistiken.</p>
 <h2>Warum ins Ausland?</h2>
 <p>Jedes Land stellt manche Waren günstig her und kauft andere teuer ein. Eine Ware dort zu verkaufen, wo sie teuer ist, bringt meist etwas mehr als zu Hause; doch wenn sich der Markt bewegt, kann sich der Unterschied schließen oder sogar umkehren. Das Ausland ergänzt dein Heimatland um Markt und Angebotsplätze, es ersetzt es nicht.</p>
 <h2>Ein neues Land eröffnen</h2>
