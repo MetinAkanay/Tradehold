@@ -249,13 +249,19 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Tradehold'da oyun parası satılmaz. Kazanmak her zaman senin kararlarına bağlıdır; para harcamak sadece bekleme süresini kısaltır.</p>
 <h2>Videolar (isteğe bağlı)</h2>
 <ul><li>Yoldaki kargonun süresini yarıya indirir.</li><li>Satıştaki ilanın yarısını hemen satar.</li><li>Süren araştırmayı 30 dakika kısaltır; 30 dakikadan az kaldıysa bitirir. İki video arası 15 dakika.</li><li>Günlük hediyeyi aldıktan sonra bir video ile aynı hediyeyi bir kez daha alırsın (günde bir).</li><li>Uzun aradan sonra gelen dönüş paketinin süresini bir kez ikiye katlar.</li><li>Sipariş panosunda teslimden sonra yeni siparişi hemen getirir (aynı yerde bir videolu, bir normal bekleme).</li><li>Video bitince ekranın ortasında küçük bir özet çıkar: kaç dakika kazandın, hemen ne kadar para geldi ve piyasa fiyatından ne kadar fazla sattın.</li></ul>
+<h2>Elmas mağazası</h2>
+<p>Üst çubuktaki elmasa dokununca açılır. Solda dört bölüm var: <b>VIP</b>, <b>Elmas</b>, <b>Elmasla al</b> ve <b>Bedava elmas</b>. Bir karta dokununca sağdaki panelde ne verdiği, gün başına fiyatı ve satın alma düğmesi görünür. Fiyatlar Google Play ya da App Store'dan gelir; yerel para ve vergi dahildir.</p>
+<h2>VIP Lite</h2>
+<ul><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li><li>Piyasa ekranının tamamı.</li><li>Müdür dahil.</li><li>Video ödülleri yine videoyla alınır.</li></ul>
+<p><b>1, 7, 15 ve 30 günlük paketler</b> tek seferliktir, kendiliğinden yenilenmez. Süre bitince biter; sürüyorsa yeni günler üstüne eklenir. <b>Aylık abonelik</b> gün başına en ucuz seçenektir ve ilk ay yarı fiyatadır.</p>
 <h2>VIP <span class="tag">Abonelik</span></h2>
-<ul><li>Reklam yok; hızlandırmalar video izlemeden, tek dokunuşla olur.</li><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li>
+<ul><li>VIP Lite'ın her şeyi.</li><li>Reklam yok; video ödülleri video izlemeden, tek dokunuşla gelir.</li><li>Bekleme süreleri ve sınırlar herkesle aynıdır.</li>
 <li><b>Piyasa ekranı:</b> Açtığın ülkelerde en çok satanlar, doymuş ürünler, yükselen ve düşenler, son 24 saat ve 1 haftalık ülke ekonomisi. Bu ekran sadece herkesin görebildiği bilgiyi toplar, kâr hesabı yapmaz. VIP olmayan oyuncu kendi ülkesinin ilk 3 satırını görür.</li></ul>
-<p>İlanlarını kendin takip edersen aynı kazancı VIP olmadan da alırsın.</p>
+<p>Aylıktır, ilk ay yarı fiyattır. İlanlarını kendin takip edersen aynı kazancı VIP olmadan da alırsın.</p>
 <h2>Elmas</h2>
-<p>Elmasla yoldaki kargoyu hemen getirebilir, ilandaki malı hemen satabilir ya da VIP açabilirsin. Elmasla oyun parası alınmaz. Elmas paketleri mağazaya eklendiğinde fiyatlar uygulama içinde gösterilir.</p>
-<p>Elmasla 30 günlük VIP Lite da açılır (270 elmas): otomatik piyasa takibi, kendiliğinden yenilenen mevduat, piyasa ekranının tamamı ve müdür. Video ödülleri yine videoyla alınır.</p>
+<p>Elmas paketleri 50 ile 1.700 elmas arasındadır; büyük paketlerde %10 ile %40 arası bonus elmas vardır. <b>İlk elmas alımında 2 kat elmas</b> gelir.</p>
+<p>Elmasla VIP Lite (1 gün 20, 7 gün 90, 30 gün 270 elmas) ve VIP günleri (1 gün 40, 7 gün 200, 30 gün 600 elmas) alınır, müdür tutulur. Elmasla oyun parası alınmaz.</p>
+<p><b>Bedava elmas:</b> günlük hediye, arkadaş daveti, başarımlar ve haftalık lig elmas verir.</p>
 <p>Abonelik ve satın alma kuralları <a href="terms.html#abonelik">Kullanım Koşulları</a> sayfasında.</p>`],
 ["Yakında",`<h1>Yakında</h1>
 <p>Yol haritasındaki büyük sistemler. Oyunda Profil > Yakında ekranında "Bekliyorum" diyerek hangisini istediğini söyleyebilirsin; önceliği oyuncular belirler.</p>
@@ -525,13 +531,19 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Tradehold never sells in-game money. Earning always depends on your decisions; spending money only shortens waiting times.</p>
 <h2>Videos (optional)</h2>
 <ul><li>Halve the travel time of a shipment on the road.</li><li>Instantly sell half of a listing.</li><li>Cut a running research by 30 minutes; if less than 30 minutes are left it finishes. 15 minutes between videos.</li><li>After claiming the daily gift, one video gets you the same gift once more (once a day).</li><li>Double the duration of the welcome-back pack once.</li><li>On the order board, get the next order right after a delivery (in the same slot, every other wait).</li><li>After the video a small summary appears in the middle of the screen: minutes saved, money received now and how much above the market price you sold.</li></ul>
+<h2>Diamond store</h2>
+<p>Tap the diamond on the top bar. On the left there are four sections: <b>VIP</b>, <b>Diamonds</b>, <b>Use diamonds</b> and <b>Free diamonds</b>. Tap a card and the panel on the right shows what it gives, its price per day and the buy button. Prices come from Google Play or the App Store, in your local currency with tax included.</p>
+<h2>VIP Lite</h2>
+<ul><li>Automatic market tracking: your listing price follows the market by itself.</li><li>The full market screen.</li><li>Manager included.</li><li>Video rewards still need a video.</li></ul>
+<p><b>1, 7, 15 and 30 day passes</b> are one-time purchases and never renew. They simply end; if one is running, new days are added on top. The <b>monthly subscription</b> is the cheapest per day, and the first month is half price.</p>
 <h2>VIP <span class="tag">Subscription</span></h2>
-<ul><li>No ads; speed-ups work with one tap, without videos.</li><li>Automatic market tracking: your listing price follows the market by itself.</li>
-<li><b>Market screen:</b> best sellers, saturated goods, risers and fallers, and the country economy for the last 24 hours and 1 week in the countries you have opened. It only gathers information everyone can see and does no profit calculation. Non-VIP players see the first 3 rows for their own country.</li></ul>
-<p>If you track your listings yourself, you can earn the same without VIP.</p>
-<h2>Gems</h2>
-<p>With gems you can deliver a shipment instantly, sell a listing instantly or get VIP. Gems cannot buy in-game money. When gem packs are added to the store, prices are shown in the app.</p>
-<p>Gems also unlock 30 days of VIP Lite (270 gems): automatic market tracking, deposits that renew themselves, the full market screen and the manager. Video rewards still need a video.</p>
+<ul><li>Everything in VIP Lite.</li><li>No ads; video rewards arrive with one tap and no video.</li><li>Waits and limits are the same as for everyone.</li>
+<li><b>Market screen:</b> best sellers, saturated goods, risers and fallers, and the country economy for the last 24 hours and week in every country you opened. It only gathers what everyone can see and does no profit maths. Players without VIP see the first 3 rows of their own country.</li></ul>
+<p>Monthly, with the first month at half price. If you track your listings yourself, you earn the same without VIP.</p>
+<h2>Diamonds</h2>
+<p>Diamond packs range from 50 to 1,700 diamonds; bigger packs include 10% to 40% bonus diamonds. <b>Your first diamond purchase gives double diamonds.</b></p>
+<p>Diamonds buy VIP Lite days (1 day 20, 7 days 90, 30 days 270) and VIP days (1 day 40, 7 days 200, 30 days 600), and hire the manager. Diamonds never buy game money.</p>
+<p><b>Free diamonds:</b> the daily gift, inviting friends, achievements and the weekly league give diamonds.</p>
 <p>Subscription and purchase rules are on the <a href="terms.html#abonelik">Terms of Use</a> page.</p>`],
 ["Coming soon",`<h1>Coming soon</h1>
 <p>The big systems on our roadmap. In the game, go to Profile > Coming soon and tap "I want this" to tell us which you want; players set the priority.</p>
@@ -801,13 +813,19 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Tradehold-da oyun pulu satılmır. Qazanc həmişə sənin qərarlarından asılıdır; pul xərcləmək yalnız gözləmə müddətini qısaldır.</p>
 <h2>Videolar (istəyə bağlı)</h2>
 <ul><li>Yoldakı yükün müddətini yarıya endirir.</li><li>Satışdakı elanın yarısını dərhal satır.</li><li>Gedən araşdırmanı 30 dəqiqə qısaldır; 30 dəqiqədən az qalıbsa bitirir. İki video arası 15 dəqiqə.</li><li>Gündəlik hədiyyəni aldıqdan sonra bir video ilə eyni hədiyyəni bir dəfə də alırsan (gündə bir).</li><li>Uzun fasilədən sonra gələn qayıdış paketinin müddətini bir dəfə iki qat edir.</li><li>Sifariş lövhəsində çatdırmadan sonra yeni sifarişi dərhal gətirir (eyni yerdə bir videolu, bir adi gözləmə).</li><li>Video bitəndə ekranın ortasında kiçik xülasə çıxır: neçə dəqiqə qazandın, dərhal nə qədər pul gəldi və bazar qiymətindən nə qədər baha satdın.</li></ul>
+<h2>Almaz mağazası</h2>
+<p>Üst zolaqdakı almaza toxun. Solda dörd bölmə var: <b>VIP</b>, <b>Almaz</b>, <b>Almazla al</b> və <b>Pulsuz almaz</b>. Karta toxunanda sağdakı paneldə nə verdiyi, günə qiyməti və alış düyməsi görünür. Qiymətlər Google Play və ya App Store-dan gəlir; yerli pul və vergi daxildir.</p>
+<h2>VIP Lite</h2>
+<ul><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li><li>Bazar ekranının hamısı.</li><li>Müdir daxildir.</li><li>Video mükafatları yenə videoyla alınır.</li></ul>
+<p><b>1, 7, 15 və 30 günlük paketlər</b> birdəfəlikdir, özü yenilənmir. Vaxtı bitəndə bitir; davam edirsə, yeni günlər üstünə əlavə olunur. <b>Aylıq abunəlik</b> günə ən ucuz seçimdir və ilk ay yarı qiymətədir.</p>
 <h2>VIP <span class="tag">Abunəlik</span></h2>
-<ul><li>Reklam yoxdur; sürətləndirmələr video izləmədən, bir toxunuşla olur.</li><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li>
-<li><b>Bazar ekranı:</b> açdığın ölkələrdə ən çox satılanlar, doymuş mallar, qalxan və düşənlər, son 24 saat və 1 həftəlik ölkə iqtisadiyyatı. Bu ekran yalnız hamının görə bildiyi məlumatı toplayır, gəlir hesablamır. VIP olmayan oyunçu öz ölkəsinin ilk 3 sətrini görür.</li></ul>
-<p>Elanlarını özün izləsən, eyni qazancı VIP olmadan da əldə edirsən.</p>
+<ul><li>VIP Lite-ın hər şeyi.</li><li>Reklam yoxdur; video mükafatları video izləmədən, bir toxunuşla gəlir.</li><li>Gözləmə və limitlər hamı ilə eynidir.</li>
+<li><b>Bazar ekranı:</b> açdığın ölkələrdə ən çox satılanlar, doymuş mallar, qalxan və enənlər, son 24 saat və 1 həftəlik ölkə iqtisadiyyatı. Bu ekran yalnız hamının görə bildiyi məlumatı toplayır, mənfəət hesablamır. VIP olmayan oyunçu öz ölkəsinin ilk 3 sətrini görür.</li></ul>
+<p>Aylıqdır, ilk ay yarı qiymətədir. Elanlarını özün izləsən, eyni qazancı VIP-siz də alırsan.</p>
 <h2>Almaz</h2>
-<p>Almazla yoldakı yükü dərhal gətirə, elandakı malı dərhal sata və ya VIP aça bilərsən. Almazla oyun pulu alınmır. Almaz paketləri mağazaya əlavə olunanda qiymətlər tətbiqdə göstərilir.</p>
-<p>Almazla 30 günlük VIP Lite da açılır (270 almaz): avtomatik bazar izləmə, özü yenilənən depozit, bazar ekranının hamısı və müdir. Video mükafatları yenə videoyla alınır.</p>
+<p>Almaz paketləri 50 ilə 1.700 almaz arasındadır; böyük paketlərdə %10-dan %40-a qədər bonus almaz var. <b>İlk almaz alışında 2 qat almaz</b> gəlir.</p>
+<p>Almazla VIP Lite (1 gün 20, 7 gün 90, 30 gün 270 almaz) və VIP günləri (1 gün 40, 7 gün 200, 30 gün 600 almaz) alınır, müdir tutulur. Almazla oyun pulu alınmır.</p>
+<p><b>Pulsuz almaz:</b> gündəlik hədiyyə, dost dəvəti, nailiyyətlər və həftəlik liqa almaz verir.</p>
 <p>Abunəlik və alış qaydaları <a href="terms.html#abonelik">İstifadə Şərtləri</a> səhifəsindədir.</p>`],
 ["Tezliklə",`<h1>Tezliklə</h1>
 <p>Yol xəritəsindəki böyük sistemlər. Oyunda Profil > Tezliklə ekranında "Gözləyirəm" deyərək hansını istədiyini bildirə bilərsən; prioriteti oyunçular müəyyən edir.</p>
@@ -1077,13 +1095,19 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>In Tradehold wird kein Spielgeld verkauft. Gewinn hängt immer von deinen Entscheidungen ab; Geld auszugeben verkürzt nur Wartezeiten.</p>
 <h2>Videos (freiwillig)</h2>
 <ul><li>Halbieren die Fahrzeit einer Lieferung unterwegs.</li><li>Verkaufen sofort die Hälfte eines Angebots.</li><li>Verkürzen eine laufende Forschung um 30 Minuten; bei weniger als 30 Minuten ist sie sofort fertig. 15 Minuten zwischen Videos.</li><li>Nach dem Tagesgeschenk bringt ein Video dasselbe Geschenk noch einmal (einmal am Tag).</li><li>Verdoppeln einmal die Dauer des Willkommen-zurück-Pakets.</li><li>Holen auf dem Auftragsbrett nach einer Lieferung sofort den nächsten Auftrag (im selben Feld jede zweite Wartezeit).</li><li>Nach dem Video erscheint in der Bildschirmmitte eine kleine Übersicht: gesparte Minuten, sofort erhaltenes Geld und wie viel über dem Marktpreis du verkauft hast.</li></ul>
+<h2>Diamanten-Shop</h2>
+<p>Tippe auf den Diamanten oben in der Leiste. Links gibt es vier Bereiche: <b>VIP</b>, <b>Diamanten</b>, <b>Mit Diamanten</b> und <b>Gratis Diamanten</b>. Tippst du auf eine Karte, zeigt das Feld rechts den Inhalt, den Preis pro Tag und den Kaufknopf. Die Preise kommen von Google Play oder dem App Store, in deiner Währung inklusive Steuern.</p>
+<h2>VIP Lite</h2>
+<ul><li>Automatische Marktverfolgung: dein Angebotspreis folgt dem Markt von selbst.</li><li>Der ganze Marktbildschirm.</li><li>Manager inklusive.</li><li>Video-Belohnungen weiterhin per Video.</li></ul>
+<p><b>Tagespässe für 1, 7, 15 und 30 Tage</b> sind Einmalkäufe und verlängern sich nie. Sie enden einfach; läuft schon einer, kommen die neuen Tage dazu. Das <b>Monatsabo</b> ist pro Tag am günstigsten, der erste Monat kostet die Hälfte.</p>
 <h2>VIP <span class="tag">Abo</span></h2>
-<ul><li>Keine Werbung; Beschleunigungen mit einem Tipp, ohne Video.</li><li>Automatische Marktverfolgung: Dein Angebotspreis folgt dem Markt von selbst.</li>
-<li><b>Markt-Bildschirm:</b> Bestseller, gesättigte Waren, Gewinner und Verlierer sowie die Landeswirtschaft der letzten 24 Stunden und 1 Woche in deinen geöffneten Ländern. Er sammelt nur Informationen, die jeder sehen kann, und rechnet keinen Gewinn aus. Ohne VIP siehst du die ersten 3 Zeilen deines eigenen Landes.</li></ul>
-<p>Wenn du deine Angebote selbst verfolgst, verdienst du ohne VIP genauso viel.</p>
-<h2>Edelsteine</h2>
-<p>Mit Edelsteinen kannst du eine Lieferung sofort ankommen lassen, ein Angebot sofort verkaufen oder VIP holen. Spielgeld kann man mit Edelsteinen nicht kaufen. Sobald Edelstein-Pakete im Shop sind, stehen die Preise in der App.</p>
-<p>Mit Edelsteinen gibt es auch 30 Tage VIP Lite (270 Edelsteine): automatische Marktverfolgung, selbst verlängernde Einlagen, der ganze Marktbildschirm und der Manager. Video-Belohnungen weiterhin per Video.</p>
+<ul><li>Alles aus VIP Lite.</li><li>Keine Werbung; Video-Belohnungen kommen mit einem Tippen, ohne Video.</li><li>Wartezeiten und Limits sind für alle gleich.</li>
+<li><b>Marktbildschirm:</b> Bestseller, gesättigte Waren, Gewinner und Verlierer sowie die Landeswirtschaft der letzten 24 Stunden und Woche in jedem Land, das du eröffnet hast. Er sammelt nur, was alle sehen können, und rechnet keinen Gewinn. Ohne VIP siehst du die ersten 3 Zeilen deines eigenen Landes.</li></ul>
+<p>Monatlich, der erste Monat zum halben Preis. Wenn du deine Angebote selbst verfolgst, verdienst du ohne VIP genauso viel.</p>
+<h2>Diamanten</h2>
+<p>Diamantenpakete gibt es von 50 bis 1.700 Diamanten; größere Pakete enthalten 10 % bis 40 % Bonus. <b>Dein erster Diamantenkauf bringt doppelte Diamanten.</b></p>
+<p>Mit Diamanten kaufst du VIP-Lite-Tage (1 Tag 20, 7 Tage 90, 30 Tage 270) und VIP-Tage (1 Tag 40, 7 Tage 200, 30 Tage 600) und stellst den Manager ein. Spielgeld gibt es für Diamanten nie.</p>
+<p><b>Gratis Diamanten:</b> das Tagesgeschenk, Einladungen, Erfolge und die Wochenliga bringen Diamanten.</p>
 <p>Abo- und Kaufregeln findest du in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
 ["Demnächst",`<h1>Demnächst</h1>
 <p>Große Systeme auf der Roadmap. Tippe im Spiel unter Profil > Demnächst auf „Will ich“; die Spieler bestimmen die Reihenfolge.</p>
