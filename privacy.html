@@ -26,6 +26,7 @@
 <li><b>Hesap bilgileri:</b> Oyun hesabının kimliği. Misafir olarak oynarsan sadece bu kimlik oluşur. Google ile (ileride Apple ile) giriş yaparsan, bu hizmetin bize ilettiği e-posta adresi ve ad.</li>
 <li><b>Oyun bilgileri:</b> şirket adı, görünen adın, oyuncu kodun, kayıtta kendin seçtiğin ülke, il ve ilçe (konum servisi ya da GPS kullanılmaz), oyun içi para, stok, binalar, ilanlar, kargolar ve oyun içi işlem geçmişi.</li>
 <li><b>İşlem defteri:</b> oyun içi her para ve mal hareketi (ne, ne zaman, ne kadar, sonraki bakiye) değiştirilemeyen bir kayıt olarak Google Cloud Logging'e yazılır. Hileyi incelemek, hataları geri almak ve itirazları çözmek için kullanılır.</li>
+<li><b>Misafir hesap yedeği:</b> misafir oynarken, oyunu silip yeniden kurduğunda hesabının kaybolmaması için rastgele bir anahtar ve oyun hesabı kimliğin telefonun kendi şifreli yedeğinde (Android'de Google Block Store, iPhone'da anahtar zinciri) saklanır; sunucuda sadece anahtarın özeti tutulur. Kişisel bilgi içermez. Hesabını Google ya da Apple'a bağlarsan gerek kalmaz.</li>
 <li><b>Destek yazışmaları:</b> oyun içi destek sohbetine yazdığın mesajlar.</li>
 <li><b>Cihaz kimliğinin özeti (hile önleme):</b> Android'de ANDROID_ID değerinin, iPhone'da ise uygulamanın telefonun güvenli anahtar zincirinde (Keychain) sakladığı rastgele kimliğin geri çevrilemez bir özeti (SHA-256). Kimliğin kendisini saklamayız. Ayrıntı 4. maddede.</li>
 <li><b>Cihaz bütünlüğü doğrulaması:</b> Firebase App Check, Google Play Integrity ve Apple App Attest aracılığıyla, isteğin değiştirilmemiş resmi uygulamadan ve gerçek bir cihazdan geldiği doğrulanır.</li>
@@ -107,6 +108,7 @@
 <h2>2. Data we process</h2>
 <ul>
 <li><b>Account:</b> your game account ID. Guest play creates only this ID. If you sign in with Google (later also Apple), the email address and name that service shares with us.</li>
+<li><b>Guest account backup:</b> when you play as a guest, a random key and your game account ID are kept in your phone's own encrypted backup (Google Block Store on Android, the keychain on iPhone) so your account is not lost if you delete and reinstall the game; the server keeps only a hash of the key. It contains no personal information and is not needed once you link Google or Apple.</li>
 <li><b>Game data:</b> company name, display name, player code, the country, province and district you choose at sign-up (no GPS or location services), in-game money, stock, buildings, listings, shipments and in-game transaction history.</li>
 <li><b>Transaction ledger:</b> every in-game money and item movement (what, when, how much, resulting balance) is written as a tamper-proof record to Google Cloud Logging, used to investigate cheating, reverse errors and resolve disputes.</li>
 <li><b>Support messages</b> you send through the in-game support chat.</li>
@@ -184,6 +186,7 @@
 <h2>2. Emal etdiyimiz məlumatlar</h2>
 <ul>
 <li><b>Hesab:</b> oyun hesabı identifikatorunuz. Qonaq kimi oynadıqda yalnız bu identifikator yaradılır. Google ilə (sonradan Apple ilə də) daxil olsanız, həmin xidmətin bizimlə paylaşdığı e-poçt ünvanı və ad.</li>
+<li><b>Qonaq hesab ehtiyatı:</b> qonaq kimi oynadıqda, oyunu silib yenidən quraşdırsanız hesabınız itməsin deyə təsadüfi açar və oyun hesabı identifikatorunuz telefonun öz şifrəli ehtiyatında (Android-də Google Block Store, iPhone-da açar zənciri) saxlanılır; serverdə yalnız açarın xülasəsi qalır. Şəxsi məlumat yoxdur; Google və ya Apple bağlasanız lazım olmur.</li>
 <li><b>Oyun məlumatları:</b> şirkət adı, görünən ad, oyunçu kodu, qeydiyyat zamanı seçdiyiniz ölkə, vilayət və rayon (GPS və ya məkan xidmətləri istifadə olunmur), oyundaxili pul, ehtiyat, binalar, elanlar, daşımalar və oyundaxili əməliyyat tarixçəsi.</li>
 <li><b>Əməliyyat dəftəri:</b> oyundaxili hər pul və əşya hərəkəti (nə, nə vaxt, nə qədər, yaranan balans) Google Cloud Logging-ə dəyişdirilə bilməyən qeyd kimi yazılır; fırıldaqçılığı araşdırmaq, səhvləri geri qaytarmaq və mübahisələri həll etmək üçün istifadə olunur.</li>
 <li>Oyundaxili dəstək söhbəti vasitəsilə göndərdiyiniz <b>dəstək mesajları</b>.</li>
@@ -261,6 +264,7 @@
 <h2>2. Welche Daten wir verarbeiten</h2>
 <ul>
 <li><b>Konto:</b> deine Spielkonto-ID. Beim Spielen als Gast wird nur diese ID erstellt. Wenn du dich mit Google (später auch Apple) anmeldest, die E-Mail-Adresse und der Name, die dieser Dienst mit uns teilt.</li>
+<li><b>Gastkonto-Sicherung:</b> Spielst du als Gast, werden ein zufälliger Schlüssel und deine Spielkonto-ID in der eigenen verschlüsselten Sicherung deines Handys (Android: Google Block Store, iPhone: Schlüsselbund) abgelegt, damit dein Konto nach Löschen und Neuinstallation nicht verloren geht; der Server speichert nur einen Hash des Schlüssels. Keine persönlichen Daten; mit verknüpftem Google- oder Apple-Konto nicht nötig.</li>
 <li><b>Spieldaten:</b> Firmenname, Anzeigename, Spielercode, das bei der Registrierung gewählte Land, die Provinz und der Bezirk (kein GPS, keine Standortdienste), Spielgeld, Lagerbestand, Gebäude, Angebote, Lieferungen und der Verlauf der Transaktionen im Spiel.</li>
 <li><b>Transaktionsprotokoll:</b> jede Bewegung von Spielgeld und Gegenständen (was, wann, wie viel, neuer Kontostand) wird als manipulationssicherer Eintrag in Google Cloud Logging gespeichert und dient dazu, Betrug aufzuklären, Fehler rückgängig zu machen und Streitfälle zu klären.</li>
 <li><b>Support-Nachrichten</b>, die du über den Support-Chat im Spiel sendest.</li>
