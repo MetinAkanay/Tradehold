@@ -70,6 +70,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Satış ekranında her kart bir satış yeridir: e-ticaret ya da dükkanların. Eline geçecek para ve tahmini süre önceden hesaplı gösterilir.</p>
 <h2>E-ticaret</h2>
 <p>İnternetten satışta müşteriler oyunun kendisidir ve bulunduğun il fark etmez. Satıştan komisyon kesilir.</p>
+<h2>Dükkan mı, e-ticaret mi?</h2>
+<p>E-ticaret hızlı satar ama komisyon ve müşteri kargosu keser. Dükkan aynı adedi aşağı yukarı iki katı sürede satar, komisyon yoktur: adet başı daha çok kazandırır. Kalabalık ilçe dükkanı biraz hızlandırır, küçük ilçe biraz yavaşlatır. Rafta çok mal varsa daha çok müşteri gelir; mal azaldıkça satış yavaşlar. Rakip dükkanlar ve aynı ilçedeki kendi diğer dükkanların satışı en fazla 1,5 kat uzatır; kalabalığın asıl etkisi o ilçenin fiyatında görünür.</p>
 <h2>Fiyat ve hız</h2>
 <ul><li>Piyasa fiyatına yakın koyarsan dengeli satar.</li><li>Pahalı koyarsan kâr artar ama yavaş satar.</li><li>Ucuza koyarsan hızlı satar ama zarar edebilirsin.</li></ul>
 <p>Müşteriler malını parça parça alır, para kendiliğinden kasana geçer. İlanın fiyatı sabit kalır ama piyasa oynar: piyasa yükselirse ilanın ucuz kalır ve hızlanır, düşerse yavaşlar. "Piyasaya uyarla" ile fiyatını bugünkü piyasaya göre yeniden ayarlayabilirsin.</p>
@@ -358,6 +360,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>On the Sales screen every card is a place to sell: e-commerce or one of your shops. The money you will receive and the expected time are shown before you list.</p>
 <h2>E-commerce</h2>
 <p>Online customers are run by the game, and your province does not matter. A commission is taken from each sale.</p>
+<h2>Shop or e-commerce?</h2>
+<p>E-commerce sells fast but takes commission and customer shipping. A shop sells the same amount in roughly twice the time with no commission, so it earns more per unit. A busy district speeds a shop up a little, a small one slows it a little. A full shelf draws more customers; as stock runs low, sales slow down. Rival shops and your own other shops in the same district stretch the time by at most 1.5x; crowding shows mainly in that district's price.</p>
 <h2>Price and speed</h2>
 <ul><li>Near the market price: steady sales.</li><li>Higher price: more profit, slower sales.</li><li>Lower price: fast sales, but you can make a loss.</li></ul>
 <p>Customers buy your goods a few at a time and the money goes into your safe automatically. Your listing price stays fixed while the market moves: if the market rises your listing looks cheap and speeds up; if it falls it slows down. Use "Match market" to reset the price to today's market.</p>
@@ -646,6 +650,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Satış ekranında hər kart bir satış yeridir: elektron ticarət və ya mağazaların. Əlinə keçəcək pul və təxmini müddət əvvəlcədən göstərilir.</p>
 <h2>Elektron ticarət</h2>
 <p>Onlayn alıcıları oyun idarə edir və olduğun bölgə fərq etmir. Hər satışdan komissiya tutulur.</p>
+<h2>Mağaza, yoxsa e-ticarət?</h2>
+<p>E-ticarət tez satır, amma komissiya və müştəri çatdırılması tutur. Mağaza eyni sayı təxminən iki dəfə uzun müddətdə satır, komissiya yoxdur: hər ədəddən daha çox qazandırır. Sıx rayon mağazanı bir az sürətləndirir, kiçik rayon bir az yavaşladır. Rəfdə çox mal varsa daha çox müştəri gəlir; mal azaldıqca satış yavaşlayır. Rəqib mağazalar və eyni rayondakı öz digər mağazaların satışı ən çox 1,5 dəfə uzadır; sıxlığın əsas təsiri o rayonun qiymətində görünür.</p>
 <h2>Qiymət və sürət</h2>
 <ul><li>Bazar qiymətinə yaxın: tarazlı satış.</li><li>Baha qiymət: qazanc çox, satış yavaş.</li><li>Ucuz qiymət: sürətli satış, amma zərər edə bilərsən.</li></ul>
 <p>Alıcılar malı hissə-hissə alır, pul avtomatik kassana keçir. Elanın qiyməti sabit qalır, bazar isə dəyişir: bazar qalxsa elanın ucuz qalır və sürətlənir, düşsə yavaşlayır. "Bazara uyğunlaşdır" ilə qiyməti bugünkü bazara görə yenidən qura bilərsən.</p>
@@ -934,6 +940,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Im Verkaufsbildschirm ist jede Karte ein Verkaufsort: E-Commerce oder einer deiner Läden. Erlös und voraussichtliche Dauer werden vorher angezeigt.</p>
 <h2>E-Commerce</h2>
 <p>Online-Kunden werden vom Spiel gesteuert, deine Provinz spielt keine Rolle. Von jedem Verkauf wird eine Provision abgezogen.</p>
+<h2>Laden oder E-Commerce?</h2>
+<p>E-Commerce verkauft schnell, kostet aber Provision und Kundenversand. Ein Laden verkauft dieselbe Menge in etwa der doppelten Zeit ohne Provision und bringt pro Stück mehr ein. Ein belebter Bezirk macht den Laden etwas schneller, ein kleiner etwas langsamer. Ein volles Regal lockt mehr Kunden; wird der Bestand knapp, verkauft er langsamer. Konkurrenzläden und deine eigenen weiteren Läden im selben Bezirk verlängern die Zeit höchstens um das 1,5-Fache; Gedränge zeigt sich vor allem im Preis des Bezirks.</p>
 <h2>Preis und Tempo</h2>
 <ul><li>Nahe am Marktpreis: gleichmäßiger Verkauf.</li><li>Höherer Preis: mehr Gewinn, langsamerer Verkauf.</li><li>Niedrigerer Preis: schneller Verkauf, aber möglicher Verlust.</li></ul>
 <p>Kunden kaufen nach und nach, das Geld landet automatisch in deinem Tresor. Dein Angebotspreis bleibt fest, der Markt bewegt sich: Steigt der Markt, wirkt dein Angebot günstig und verkauft schneller; fällt er, wird es langsamer. Mit „An Markt anpassen“ setzt du den Preis auf den heutigen Markt.</p>
