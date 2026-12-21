@@ -47,7 +47,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <tr><td>Adet fiyatı</td><td>Pahalı</td><td>Ucuz</td></tr><tr><td>Kargo ücreti</td><td>Düşük</td><td>Yüksek</td></tr><tr><td>Varış süresi</td><td>Kısa</td><td>Uzun</td></tr></table></div>
 <p>Mesafe gerçek kilometreye göre ve senin deponun yerine göre hesaplanır. Kimse hem yakından hem ucuza alamaz; kararı sen verirsin.</p>
 <h2>Araçlar</h2>
-<p>Siparişte malı hangi araçla taşıyacağını seçersin. Büyük araç tek seferde çok mal taşır ama dolu gitmesi gerekir. Başta kargo şirketi taşır; Seviye 6'da araç kiralayabilir, Seviye 8'de kendi aracını alabilirsin (bkz. Araçlar ve garajlar).</p>
+<p>Siparişte malı hangi araçla taşıyacağını seçersin. Büyük araç tek seferde çok mal taşır ama dolu gitmesi gerekir. Başta kargo şirketi taşır; Seviye 8'de araç kiralayabilir, Seviye 11'de kendi aracını alabilirsin (bkz. Araçlar ve garajlar).</p>
 <div class="scroll"><table><tr><th>Araç</th><th>Kapasite</th><th>Açılış</th></tr>
 <tr><td>Kamyonet</td><td>400 adet</td><td>Baştan açık</td></tr><tr><td>Kamyonet (kasa II)</td><td>800 adet</td><td>Seviye 3 + araştırma</td></tr><tr><td>Kamyonet (kasa III)</td><td>1.500 adet</td><td>Seviye 5 + araştırma</td></tr><tr><td>Kamyon</td><td>4.000 adet</td><td>Seviye 10 + araştırma</td></tr><tr><td>Tır</td><td>9.000 adet</td><td>Seviye 16 + araştırma</td></tr></table></div>
 <div class="tip">Yoldaki bir kargoda kısa bir video izleyerek kalan süreyi yarıya indirebilirsin. VIP'te bu tek dokunuştur.</div>`],
@@ -93,7 +93,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Bir ürünün fiyatı çok düşerse müşterilerinin bir kısmı aynı kategorideki daha az satılan ürünlere yönelir. Bu yüzden herkesin kaçtığı ürün bazen fırsat olur. Bu etki küçüktür ve tavanlıdır.</p>
 <p>Gelir-gider raporunda kendi şirketinin nereden kazanıp nereye harcadığını görebilirsin.</p>`],
 ["Oyuncu pazarı",`<h1>Oyuncu pazarı</h1>
-<p>Oyuncu pazarı tüm ülkeler için tek bir dünya pazarıdır. Diğer tüccarların ilanlarından mal alır, kendi malını onlara satarsın. Pazarı gelişim ağacının e-ticaret dalından açarsın (Seviye 5'ten sonra).</p>
+<p>Oyuncu pazarı tüm ülkeler için tek bir dünya pazarıdır. Diğer tüccarların ilanlarından mal alır, kendi malını onlara satarsın. Pazarı gelişim ağacının e-ticaret dalından açarsın (Seviye 10'dan sonra).</p>
 <ul><li>Her ilanda satıcının bayrağı ve deposunun bulunduğu şehir görünür.</li>
 <li>Satıcı fiyatı kendi parasıyla koyar; sen fiyatı kendi paranla, bozdurma dahil görürsün. Para çevirmeyi oyun kendisi yapar, ücretsizdir.</li>
 <li>Başka bir ülkedeki oyuncudan almak için o ülkenin e-ticaret lisansın olmalıdır.</li>
@@ -118,7 +118,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Oyuna girmesen de dükkanların raftaki mal bitene kadar satmaya devam eder; gün sınırı yoktur.</p>
 <div class="tip">Kilitli sistemlerin sadece adı ve kilidi görünür. İçini o seviyeye gelince keşfedersin.</div>`],
 ["Gelişim ağacı",`<h1>Gelişim ağacı</h1>
-<p>Seviye 5'te gelişim ağacı açılır. Araştırmalar şirketini kalıcı olarak güçlendirir: daha ucuz alım, daha hızlı kargo, daha çok dükkan, daha düşük komisyon gibi.</p>
+<p>Seviye 7'de gelişim ağacı açılır. Araştırmalar şirketini kalıcı olarak güçlendirir: daha ucuz alım, daha hızlı kargo, daha çok dükkan, daha düşük komisyon gibi.</p>
 <!--v:rules-->
 <h2>Dallar</h2>
 <!--v:branches-->
@@ -175,7 +175,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <li>Kurların nereye gideceğini kimse önceden bilemez; hesap sunucuda yapılır.</li></ul>
 <div class="tip">Döviz bekletmek bazen kazandırabilir, ama ticaret her zaman daha kârlıdır.</div>`],
 ["Banka",`<h1>Banka</h1>
-<p>Banka Seviye 6'da açılır. Kredi alabilir ya da paranı faize yatırabilirsin. Faiz oranları her ülkede aynıdır.</p>
+<p>Banka Seviye 9'da açılır. Kredi alabilir ya da paranı faize yatırabilirsin. Faiz oranları her ülkede aynıdır.</p>
 <h2>Kredi</h2>
 <ul><li>Kredi limitin küçük başlar; seviyene ve net varlığına göre büyür. Kredi puanın 0'dan başlar ve 0'dayken limitin yarısı açıktır. Zamanında kapattığın her kredi puanı yavaşça doldurur (limitine göre küçük krediler daha az puan verir). Puan 100'e yaklaştıkça limit %150'ye çıkar ve faiz %25'e kadar düşer. Geciktirirsen ya da ödemezsen puan düşer; ödemezsen limit ayrıca yarıya iner.</li>
 <li>Vadeler gerçek gündür (ör. 1, 3, 7 gün) ve faiz baştan bellidir; kısa vade daha ucuzdur.</li>
@@ -337,7 +337,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <tr><td>Unit price</td><td>Higher</td><td>Lower</td></tr><tr><td>Shipping cost</td><td>Lower</td><td>Higher</td></tr><tr><td>Delivery time</td><td>Short</td><td>Long</td></tr></table></div>
 <p>Distance is calculated in real kilometres from your own warehouse. Nobody can buy both near and cheap; the trade-off is yours.</p>
 <h2>Vehicles</h2>
-<p>You choose the vehicle for each order. Bigger vehicles carry more in one trip but need to travel well loaded. At first a cargo company carries your goods; at Level 6 you can rent vehicles and at Level 8 buy your own (see Vehicles and garages).</p>
+<p>You choose the vehicle for each order. Bigger vehicles carry more in one trip but need to travel well loaded. At first a cargo company carries your goods; at Level 8 you can rent vehicles and at Level 11 buy your own (see Vehicles and garages).</p>
 <div class="scroll"><table><tr><th>Vehicle</th><th>Capacity</th><th>Unlock</th></tr>
 <tr><td>Pickup</td><td>400 units</td><td>From the start</td></tr><tr><td>Pickup (bed II)</td><td>800 units</td><td>Level 3 + research</td></tr><tr><td>Pickup (bed III)</td><td>1,500 units</td><td>Level 5 + research</td></tr><tr><td>Truck</td><td>4,000 units</td><td>Level 10 + research</td></tr><tr><td>Semi-truck</td><td>9,000 units</td><td>Level 16 + research</td></tr></table></div>
 <div class="tip">Watch a short video on a shipment on the road to halve the remaining time. With VIP it is a single tap.</div>`],
@@ -383,7 +383,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>If a product's price drops a lot, some of its customers move to less-sold products in the same category. So the product everyone avoids can sometimes be an opportunity. The effect is small and capped.</p>
 <p>The income and expense report shows where your company earns and spends.</p>`],
 ["Player market",`<h1>Player market</h1>
-<p>The player market is a single world market for all countries. You buy from other traders' listings and sell your own goods to them. You unlock it in the e-commerce branch of the tech tree (after level 5).</p>
+<p>The player market is a single world market for all countries. You buy from other traders' listings and sell your own goods to them. You unlock it in the e-commerce branch of the tech tree (after level 10).</p>
 <ul><li>Each listing shows the seller's flag and the city of their warehouse.</li>
 <li>Sellers set prices in their own currency; you see the price in yours, conversion included. The game converts for you, free of charge.</li>
 <li>To buy from a player in another country you need that country's e-commerce license.</li>
@@ -408,7 +408,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Even when you are away, your shops keep selling until the shelves are empty; there is no day limit.</p>
 <div class="tip">Locked systems show only their name and a lock. You discover what's inside when you reach that level.</div>`],
 ["Tech tree",`<h1>Tech tree</h1>
-<p>The tech tree opens at level 5. Research makes your company permanently stronger: cheaper buying, faster shipping, more shops, lower commission and more.</p>
+<p>The tech tree opens at level 7. Research makes your company permanently stronger: cheaper buying, faster shipping, more shops, lower commission and more.</p>
 <!--v:rules-->
 <h2>Branches</h2>
 <!--v:branches-->
@@ -465,7 +465,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <li>No one can know in advance where rates will go; they are calculated on the server.</li></ul>
 <div class="tip">Holding currency can sometimes pay off, but trading is always more profitable.</div>`],
 ["Bank",`<h1>Bank</h1>
-<p>The bank opens at Level 6. You can take a loan or deposit money for interest. Interest rates are the same in every country.</p>
+<p>The bank opens at Level 9. You can take a loan or deposit money for interest. Interest rates are the same in every country.</p>
 <h2>Loans</h2>
 <ul><li>Your credit limit starts small and grows with your level and net worth. Your credit score starts at 0, and at 0 half the limit is open. Every loan repaid on time fills the score slowly (loans that are small for your limit give fewer points). As the score nears 100 the limit rises to 150% and interest drops by up to 25%. Paying late or defaulting lowers the score; defaulting also halves the limit.</li>
 <li>Terms are real days (e.g. 1, 3, 7 days) and the interest is known up front; shorter terms are cheaper.</li>
@@ -486,7 +486,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 </ul>
 <div class="tip">You cannot use Start over while you owe the bank.</div>`],
 ["Vehicles and garages",`<h1>Vehicles and garages</h1>
-<p>At first a cargo company carries your goods. At Level 6 you can rent a vehicle by the day, and at Level 8 buy your own.</p>
+<p>At first a cargo company carries your goods. At Level 8 you can rent a vehicle by the day, and at Level 11 buy your own.</p>
 <ul><li><b>Cargo company:</b> always available; you pay a trip fee and a per-km fee.</li>
 <li><b>Rented vehicle:</b> you pay a daily rent and only fuel on trips.</li>
 <li><b>Own vehicle:</b> you buy it once and pay fuel and maintenance on trips. If you sell it, you get part of the price back.</li></ul>
@@ -627,7 +627,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <tr><td>Vahid qiyməti</td><td>Baha</td><td>Ucuz</td></tr><tr><td>Yük haqqı</td><td>Aşağı</td><td>Yüksək</td></tr><tr><td>Çatma müddəti</td><td>Qısa</td><td>Uzun</td></tr></table></div>
 <p>Məsafə real kilometrlə və sənin anbarının yerinə görə hesablanır. Heç kim həm yaxından, həm də ucuz ala bilməz; qərar sənindir.</p>
 <h2>Nəqliyyat</h2>
-<p>Sifarişdə malı hansı maşınla daşıyacağını seçirsən. Böyük maşın bir dəfəyə çox mal daşıyır, amma dolu getməlidir. Əvvəlcə malını kargo şirkəti daşıyır; Səviyyə 6-da maşın icarəyə götürə, Səviyyə 8-də öz maşınını ala bilərsən (bax: Nəqliyyat və qarajlar).</p>
+<p>Sifarişdə malı hansı maşınla daşıyacağını seçirsən. Böyük maşın bir dəfəyə çox mal daşıyır, amma dolu getməlidir. Əvvəlcə malını kargo şirkəti daşıyır; Səviyyə 8-də maşın icarəyə götürə, Səviyyə 11-də öz maşınını ala bilərsən (bax: Nəqliyyat və qarajlar).</p>
 <div class="scroll"><table><tr><th>Maşın</th><th>Tutum</th><th>Açılma</th></tr>
 <tr><td>Pikap</td><td>400 ədəd</td><td>Əvvəldən açıq</td></tr><tr><td>Pikap (kuza II)</td><td>800 ədəd</td><td>Səviyyə 3 + tədqiqat</td></tr><tr><td>Pikap (kuza III)</td><td>1.500 ədəd</td><td>Səviyyə 5 + tədqiqat</td></tr><tr><td>Yük maşını</td><td>4.000 ədəd</td><td>Səviyyə 10 + tədqiqat</td></tr><tr><td>Tır</td><td>9.000 ədəd</td><td>Səviyyə 16 + tədqiqat</td></tr></table></div>
 <div class="tip">Yolda olan yükdə qısa video izləyərək qalan müddəti yarıya endirə bilərsən. VIP-də bu bir toxunuşdur.</div>`],
@@ -673,7 +673,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Bir məhsulun qiyməti çox düşərsə, müştərilərinin bir hissəsi eyni kateqoriyada daha az satılan məhsullara keçir. Ona görə hamının qaçdığı məhsul bəzən fürsət olur. Bu təsir kiçikdir və tavanlıdır.</p>
 <p>Gəlir-xərc hesabatında şirkətinin haradan qazanıb haraya xərclədiyini görə bilərsən.</p>`],
 ["Oyunçu bazarı",`<h1>Oyunçu bazarı</h1>
-<p>Oyunçu bazarı bütün ölkələr üçün vahid dünya bazarıdır. Digər tacirlərin elanlarından mal alır, öz malını onlara satırsan. Bazarı inkişaf ağacının e-ticarət qolundan açırsan (5-ci səviyyədən sonra).</p>
+<p>Oyunçu bazarı bütün ölkələr üçün vahid dünya bazarıdır. Digər tacirlərin elanlarından mal alır, öz malını onlara satırsan. Bazarı inkişaf ağacının e-ticarət qolundan açırsan (10-cu səviyyədən sonra).</p>
 <ul><li>Hər elanda satıcının bayrağı və anbarının yerləşdiyi şəhər görünür.</li>
 <li>Satıcı qiyməti öz pulu ilə qoyur; sən qiyməti öz pulunla, mübadilə daxil görürsən. Pulu oyun özü çevirir, pulsuzdur.</li>
 <li>Başqa ölkədəki oyunçudan almaq üçün o ölkənin e-ticarət lisenziyan olmalıdır.</li>
@@ -698,7 +698,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Oyuna girməsən də mağazaların rəfdəki mal bitənə qədər satmağa davam edir; gün məhdudiyyəti yoxdur.</p>
 <div class="tip">Kilidli sistemlərin yalnız adı və kilidi görünür. İçini o səviyyəyə çatanda kəşf edirsən.</div>`],
 ["İnkişaf ağacı",`<h1>İnkişaf ağacı</h1>
-<p>Səviyyə 5-də inkişaf ağacı açılır. Tədqiqatlar şirkətini daimi olaraq gücləndirir: daha ucuz alış, daha sürətli daşıma, daha çox mağaza, daha aşağı komissiya və s.</p>
+<p>Səviyyə 7-də inkişaf ağacı açılır. Tədqiqatlar şirkətini daimi olaraq gücləndirir: daha ucuz alış, daha sürətli daşıma, daha çox mağaza, daha aşağı komissiya və s.</p>
 <!--v:rules-->
 <h2>Budaqlar</h2>
 <!--v:branches-->
@@ -755,7 +755,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <li>Məzənnələrin hara gedəcəyini heç kim əvvəlcədən bilə bilməz; hesablama serverdə aparılır.</li></ul>
 <div class="tip">Valyuta saxlamaq bəzən qazandıra bilər, amma ticarət həmişə daha gəlirlidir.</div>`],
 ["Bank",`<h1>Bank</h1>
-<p>Bank Səviyyə 6-da açılır. Kredit götürə və ya pulunu faizə qoya bilərsən. Faiz dərəcələri hər ölkədə eynidir.</p>
+<p>Bank Səviyyə 9-da açılır. Kredit götürə və ya pulunu faizə qoya bilərsən. Faiz dərəcələri hər ölkədə eynidir.</p>
 <h2>Kredit</h2>
 <ul><li>Kredit limitin kiçik başlayır; səviyyənə və xalis aktivlərinə görə böyüyür. Kredit balın 0-dan başlayır və 0-da limitin yarısı açıqdır. Vaxtında bağladığın hər kredit balı yavaş-yavaş doldurur (limitinə görə kiçik kreditlər daha az bal verir). Bal 100-ə yaxınlaşdıqca limit 150%-ə çıxır, faiz 25%-ə qədər düşür. Gecikdirsən və ya ödəməsən bal düşür; ödəməsən limit həm də yarıya düşür.</li>
 <li>Müddətlər real gündür (məs. 1, 3, 7 gün) və faiz əvvəlcədən bəllidir; qısa müddət daha ucuzdur.</li>
@@ -776,7 +776,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 </ul>
 <div class="tip">Banka borcun olanda Yenidən başla istifadə edilə bilməz.</div>`],
 ["Nəqliyyat və qarajlar",`<h1>Nəqliyyat və qarajlar</h1>
-<p>Əvvəlcə mallarını kargo şirkəti daşıyır. Səviyyə 6-da günlük icarə maşını götürə, Səviyyə 8-də öz nəqliyyatını ala bilərsən.</p>
+<p>Əvvəlcə mallarını kargo şirkəti daşıyır. Səviyyə 8-də günlük icarə maşını götürə, Səviyyə 11-də öz nəqliyyatını ala bilərsən.</p>
 <ul><li><b>Kargo şirkəti:</b> həmişə hazırdır; reys haqqı və km başına haqq ödəyirsən.</li>
 <li><b>İcarə nəqliyyatı:</b> günlük icarə ödəyirsən, reyslərdə yalnız yanacaq ödəyirsən.</li>
 <li><b>Öz nəqliyyatın:</b> bir dəfə alırsan, reyslərdə yanacaq və texniki xidmət ödəyirsən. Satsan, qiymətinin bir hissəsini geri alırsan.</li></ul>
@@ -917,7 +917,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <tr><td>Stückpreis</td><td>Höher</td><td>Niedriger</td></tr><tr><td>Transportkosten</td><td>Niedriger</td><td>Höher</td></tr><tr><td>Lieferzeit</td><td>Kurz</td><td>Lang</td></tr></table></div>
 <p>Die Entfernung wird in echten Kilometern ab deinem eigenen Lager berechnet. Niemand kann zugleich nah und günstig kaufen; die Abwägung liegt bei dir.</p>
 <h2>Fahrzeuge</h2>
-<p>Für jede Bestellung wählst du das Fahrzeug. Größere Fahrzeuge transportieren mehr auf einmal, müssen aber gut beladen fahren. Anfangs transportiert eine Spedition deine Ware; ab Level 6 kannst du Fahrzeuge mieten, ab Level 8 eigene kaufen (siehe Fahrzeuge und Garagen).</p>
+<p>Für jede Bestellung wählst du das Fahrzeug. Größere Fahrzeuge transportieren mehr auf einmal, müssen aber gut beladen fahren. Anfangs transportiert eine Spedition deine Ware; ab Level 8 kannst du Fahrzeuge mieten, ab Level 11 eigene kaufen (siehe Fahrzeuge und Garagen).</p>
 <div class="scroll"><table><tr><th>Fahrzeug</th><th>Kapazität</th><th>Freischaltung</th></tr>
 <tr><td>Pick-up</td><td>400 Stück</td><td>Von Anfang an</td></tr><tr><td>Pick-up (Ladefläche II)</td><td>800 Stück</td><td>Level 3 + Forschung</td></tr><tr><td>Pick-up (Ladefläche III)</td><td>1.500 Stück</td><td>Level 5 + Forschung</td></tr><tr><td>Lkw</td><td>4.000 Stück</td><td>Level 10 + Forschung</td></tr><tr><td>Sattelzug</td><td>9.000 Stück</td><td>Level 16 + Forschung</td></tr></table></div>
 <div class="tip">Mit einem kurzen Video halbierst du die Restzeit einer Lieferung unterwegs. Mit VIP genügt ein Tippen.</div>`],
@@ -963,7 +963,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Fällt der Preis eines Produkts stark, wechselt ein Teil seiner Kunden zu weniger verkauften Produkten derselben Kategorie. Das Produkt, das alle meiden, kann daher manchmal eine Chance sein. Der Effekt ist klein und gedeckelt.</p>
 <p>Der Einnahmen-Ausgaben-Bericht zeigt, wo dein Unternehmen verdient und ausgibt.</p>`],
 ["Spielermarkt",`<h1>Spielermarkt</h1>
-<p>Der Spielermarkt ist ein gemeinsamer Weltmarkt für alle Länder. Du kaufst aus den Angeboten anderer Händler und verkaufst ihnen deine Waren. Freigeschaltet wird er im E-Commerce-Zweig des Technologiebaums (ab Level 5).</p>
+<p>Der Spielermarkt ist ein gemeinsamer Weltmarkt für alle Länder. Du kaufst aus den Angeboten anderer Händler und verkaufst ihnen deine Waren. Freigeschaltet wird er im E-Commerce-Zweig des Technologiebaums (ab Level 10).</p>
 <ul><li>Jedes Angebot zeigt die Flagge des Verkäufers und die Stadt seines Lagers.</li>
 <li>Verkäufer setzen den Preis in ihrer Währung; du siehst ihn in deiner, inklusive Umtausch. Das Umrechnen übernimmt das Spiel kostenlos.</li>
 <li>Um von einem Spieler in einem anderen Land zu kaufen, brauchst du die E-Commerce-Lizenz dieses Landes.</li>
@@ -988,7 +988,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Auch wenn du nicht spielst, verkaufen deine Läden weiter, bis die Regale leer sind; eine Tagesgrenze gibt es nicht.</p>
 <div class="tip">Gesperrte Systeme zeigen nur ihren Namen und ein Schloss. Was drin ist, entdeckst du, wenn du das Level erreichst.</div>`],
 ["Technologiebaum",`<h1>Technologiebaum</h1>
-<p>Ab Level 5 öffnet sich der Technologiebaum. Forschung macht deine Firma dauerhaft stärker: günstigerer Einkauf, schnellere Lieferungen, mehr Läden, niedrigere Provision und mehr.</p>
+<p>Ab Level 7 öffnet sich der Technologiebaum. Forschung macht deine Firma dauerhaft stärker: günstigerer Einkauf, schnellere Lieferungen, mehr Läden, niedrigere Provision und mehr.</p>
 <!--v:rules-->
 <h2>Zweige</h2>
 <!--v:branches-->
@@ -1045,7 +1045,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <li>Niemand kann vorher wissen, wohin die Kurse gehen; berechnet wird auf dem Server.</li></ul>
 <div class="tip">Devisen zu halten kann sich manchmal lohnen, aber Handel ist immer profitabler.</div>`],
 ["Bank",`<h1>Bank</h1>
-<p>Die Bank öffnet ab Level 6. Du kannst einen Kredit aufnehmen oder Geld verzinst anlegen. Die Zinssätze sind in jedem Land gleich.</p>
+<p>Die Bank öffnet ab Level 9. Du kannst einen Kredit aufnehmen oder Geld verzinst anlegen. Die Zinssätze sind in jedem Land gleich.</p>
 <h2>Kredit</h2>
 <ul><li>Dein Kreditrahmen beginnt klein und wächst mit Level und Nettovermögen. Deine Kreditwürdigkeit startet bei 0, dann ist die Hälfte des Rahmens frei. Jeder pünktlich getilgte Kredit füllt sie langsam (für deinen Rahmen kleine Kredite bringen weniger Punkte). Nahe 100 steigt der Rahmen auf 150 % und der Zins sinkt um bis zu 25 %. Verspätung oder Ausfall senken die Punkte; bei Ausfall halbiert sich zudem der Rahmen.</li>
 <li>Laufzeiten sind echte Tage (z. B. 1, 3, 7 Tage), die Zinsen stehen vorher fest; kürzere Laufzeiten sind günstiger.</li>
@@ -1066,7 +1066,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 </ul>
 <div class="tip">Solange du Bankschulden hast, kannst du Neu anfangen nicht nutzen.</div>`],
 ["Fahrzeuge und Garagen",`<h1>Fahrzeuge und Garagen</h1>
-<p>Anfangs transportiert eine Spedition deine Waren. Ab Level 6 kannst du Fahrzeuge tageweise mieten, ab Level 8 eigene kaufen.</p>
+<p>Anfangs transportiert eine Spedition deine Waren. Ab Level 8 kannst du Fahrzeuge tageweise mieten, ab Level 11 eigene kaufen.</p>
 <ul><li><b>Spedition:</b> immer verfügbar; du zahlst eine Fahrtgebühr und eine Gebühr pro km.</li>
 <li><b>Mietfahrzeug:</b> Du zahlst Tagesmiete und auf Fahrten nur Treibstoff.</li>
 <li><b>Eigenes Fahrzeug:</b> einmal gekauft, auf Fahrten zahlst du Treibstoff und Wartung. Beim Verkauf bekommst du einen Teil des Preises zurück.</li></ul>
