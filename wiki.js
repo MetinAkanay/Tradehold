@@ -45,11 +45,12 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Her ürün ülkenin dört bir yanında üretilir. Hangi tedarikçiden alacağını sen seçersin, varsayılan bir seçim yoktur.</p>
 <div class="scroll"><table><tr><th></th><th>Yakından almak</th><th>Uzaktan almak</th></tr>
 <tr><td>Adet fiyatı</td><td>Pahalı</td><td>Ucuz</td></tr><tr><td>Kargo ücreti</td><td>Düşük</td><td>Yüksek</td></tr><tr><td>Varış süresi</td><td>Kısa</td><td>Uzun</td></tr></table></div>
+<p><b>Her ürünün bir ebadı var:</b> mont, bot ya da masa tişörtten çok yer kaplar. Satın alma ekranında "1 adet = 7 birim yer" gibi yazar; depo, araç ve raf bu birimle dolar.</p>
 <p>Mesafe gerçek kilometreye göre ve senin deponun yerine göre hesaplanır. Kimse hem yakından hem ucuza alamaz; kararı sen verirsin.</p>
 <h2>Araçlar</h2>
 <p>Siparişte malı hangi araçla taşıyacağını seçersin. Büyük araç tek seferde çok mal taşır ama dolu gitmesi gerekir. Başta kargo şirketi taşır; Seviye 8'de araç kiralayabilir, Seviye 11'de kendi aracını alabilirsin (bkz. Araçlar ve garajlar).</p>
 <div class="scroll"><table><tr><th>Araç</th><th>Kapasite</th><th>Açılış</th></tr>
-<tr><td>Kamyonet</td><td>400 adet</td><td>Baştan açık</td></tr><tr><td>Kamyonet (kasa II)</td><td>800 adet</td><td>Seviye 3 + araştırma</td></tr><tr><td>Kamyonet (kasa III)</td><td>1.500 adet</td><td>Seviye 5 + araştırma</td></tr><tr><td>Kamyon</td><td>4.000 adet</td><td>Seviye 10 + araştırma</td></tr><tr><td>Tır</td><td>9.000 adet</td><td>Seviye 16 + araştırma</td></tr></table></div>
+<tr><td>Kamyonet</td><td>400 birim</td><td>Baştan açık</td></tr><tr><td>Kamyonet (kasa II)</td><td>800 birim</td><td>Seviye 3 + araştırma</td></tr><tr><td>Kamyonet (kasa III)</td><td>1.500 birim</td><td>Seviye 5 + araştırma</td></tr><tr><td>Kamyon</td><td>4.000 birim</td><td>Seviye 10 + araştırma</td></tr><tr><td>Tır</td><td>9.000 birim</td><td>Seviye 16 + araştırma</td></tr></table></div>
 <div class="tip">Yoldaki bir kargoda kısa bir video izleyerek kalan süreyi yarıya indirebilirsin. VIP'te bu tek dokunuştur.</div>`],
 ["Depo ve dükkanlar",`<h1>Depo ve dükkanlar</h1>
 <h2>Depo</h2>
@@ -65,7 +66,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <li>Mal depodan dükkana taşınır. Uzak ilçede dükkan açmak daha fazla kargo ücreti ve süre demektir.</li></ul>
 <h2>Müdür</h2>
 <p>5 dükkanın olunca müdür tutabilirsin. Müdür iki işi tek dokunuşla yapar: bütün açık dükkanların raflarını aynı ildeki deponla ve dükkan deposunda bekleyen malla doldurur; depolarında bekleyen malı boş e-ticaret yerlerine piyasa fiyatından koyar. Satılmasını istemediğin ürünün işaretini kaldırırsın.</p>
-<p>Müdür elmasla tutulur: 3 gün 30, 7 gün 60, 30 gün 180 elmas. VIP ve VIP Lite'ta dahildir. Sadece sen dokununca çalışır; sen yokken alım ya da satış yapmaz.</p>`],
+<p>Müdür elmasla tutulur: 7 gün 60, 15 gün 100, 30 gün 180 elmas. VIP'te dahildir. Sadece sen dokununca çalışır; sen yokken alım ya da satış yapmaz.</p>`],
 ["Satış",`<h1>Satış</h1>
 <p>Satış ekranında her kart bir satış yeridir: e-ticaret ya da dükkanların. Eline geçecek para ve tahmini süre önceden hesaplı gösterilir.</p>
 <h2>E-ticaret</h2>
@@ -254,20 +255,20 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Elmas mağazası</h2>
 <p>Üst çubuktaki elmasa dokununca açılır. Solda dört bölüm var: <b>VIP</b>, <b>Elmas</b>, <b>Elmasla al</b> ve <b>Bedava elmas</b>. Bir karta dokununca sağdaki panelde ne verdiği, gün başına fiyatı ve satın alma düğmesi görünür. Fiyatlar Google Play ya da App Store'dan gelir; yerel para ve vergi dahildir.</p>
 <h2>VIP Lite</h2>
-<ul><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li><li>Piyasa ekranının tamamı.</li><li>Müdür dahil.</li><li>Video ödülleri yine videoyla alınır.</li></ul>
-<p><b>1, 7, 15 ve 30 günlük paketler</b> tek seferliktir, kendiliğinden yenilenmez. Süre bitince biter; sürüyorsa yeni günler üstüne eklenir. <b>Aylık abonelik</b> gün başına en ucuz seçenektir ve ilk ay yarı fiyatadır.</p>
+<ul><li>Otomatik piyasa takibi: ilan fiyatın piyasayla birlikte kendiliğinden güncellenir.</li><li>Piyasa ekranının tamamı.</li><li>10 fiyat alarmı (herkeste 3).</li><li>Video ödülleri yine videoyla alınır.</li></ul>
+<p><b>7, 15 ve 30 günlük paketler</b> tek seferliktir, kendiliğinden yenilenmez. Süre bitince biter; sürüyorsa yeni günler üstüne eklenir. <b>Aylık abonelik</b> gün başına en ucuz seçenektir ve ilk ay yarı fiyatadır.</p>
 <h2>VIP <span class="tag">Abonelik</span></h2>
-<ul><li>VIP Lite'ın her şeyi.</li><li>Reklam yok; video ödülleri video izlemeden, tek dokunuşla gelir.</li><li>Bekleme süreleri ve sınırlar herkesle aynıdır.</li>
+<ul><li>VIP Lite'ın her şeyi.</li><li>Müdür dahil.</li><li>20 fiyat alarmı.</li><li>Reklam yok; video ödülleri video izlemeden, tek dokunuşla gelir.</li><li>Bekleme süreleri ve sınırlar herkesle aynıdır.</li>
 <li><b>Piyasa ekranı:</b> Açtığın ülkelerde en çok satanlar, doymuş ürünler, yükselen ve düşenler, son 24 saat ve 1 haftalık ülke ekonomisi. Bu ekran sadece herkesin görebildiği bilgiyi toplar, kâr hesabı yapmaz. VIP olmayan oyuncu kendi ülkesinin ilk 3 satırını görür.</li></ul>
-<p>Aylıktır, ilk ay yarı fiyattır. İlanlarını kendin takip edersen aynı kazancı VIP olmadan da alırsın.</p>
+<p>Aylık abonelikte ilk ay yarı fiyattır; tek seferlik 7, 15 ve 30 günlük paketler de vardır. VIP alınca kalan VIP Lite ve müdür günlerin durur, VIP bitince devam eder. İlanlarını kendin takip edersen aynı kazancı VIP olmadan da alırsın.</p>
 <h2>Elmas</h2>
-<p>Elmas paketleri 50 ile 1.700 elmas arasındadır; büyük paketlerde %10 ile %40 arası bonus elmas vardır. <b>İlk elmas alımında 2 kat elmas</b> gelir.</p>
-<p>Elmasla VIP Lite (1 gün 20, 7 gün 90, 30 gün 270 elmas) ve VIP günleri (1 gün 40, 7 gün 200, 30 gün 600 elmas) alınır, müdür tutulur. Elmasla oyun parası alınmaz.</p>
+<p>Elmas paketleri 50 ile 1.700 elmas arasındadır; büyük paketlerde aynı paraya %41'e kadar daha fazla elmas gelir. <b>İlk elmas alımında 2 kat elmas</b> gelir.</p>
+<p>Elmasla VIP Lite (7 gün 90, 15 gün 160, 30 gün 270 elmas) ve VIP günleri (7 gün 225, 15 gün 400, 30 gün 650 elmas) alınır, müdür tutulur. Elmasla oyun parası alınmaz.</p>
 <p><b>Bedava elmas:</b> günlük hediye, arkadaş daveti, başarımlar ve haftalık lig elmas verir.</p>
 <h2>Teklifler</h2>
 <ul><li><b>Başlangıç paketi:</b> her şirket bir kez alabilir. 250 elmas, 7 gün VIP Lite ve sadece bu paketle gelen Kurucu rengi.</li>
-<li><b>Aylık elmas kartı:</b> alınca 50 elmas, sonra 30 gün boyunca her gün girip 10 elmas alırsın (toplam 350). Girmediğin günün elması birikmez. Kendiliğinden yenilenmez.</li>
-<li><b>Sezon kartı:</b> sezon takvim ayıdır. Görev ödülü aldıkça puan gelir (günlük ve rehber görevi 1, haftalık görev 3). Üst sıradaki küçük elmas ödülleri herkese açıktır; kartı alan alt sıradaki elmasları, 3 gün VIP Lite'ı ve son adımda Sezon rengini de alır. Ay bitince puan sıfırlanır.</li></ul>
+<li><b>Aylık elmas kartı:</b> alınca 30 elmas, sonra 30 gün boyunca her gün girip 5 elmas alırsın (toplam 180). Girmediğin günün elması birikmez. Kendiliğinden yenilenmez.</li>
+<li><b>Sezon kartı:</b> sezon takvim ayıdır. Görev ödülü aldıkça puan gelir (günlük ve rehber görevi 1, haftalık görev 3). Üst sıradaki küçük elmas ödülleri herkese açıktır; kartı alan alt sıradaki elmasları, 3 gün VIP Lite'ı ve son adımda Sezon rengini de alır. Ay bitince puan sıfırlanır; kazanıp almadığın ödüller ilk girişinde kendiliğinden verilir.</li></ul>
 <h2>Görünüm</h2>
 <p>Şirket adının rengini değiştirir: üst çubukta ve haftalık ligde herkes görür. Altın, Zümrüt, Yakut, Safir ve Ametist 200'er elmastır; Kurucu ve Sezon renkleri satılmaz. Sadece görünüştür, oyuna hiçbir etkisi yoktur. Her kartın köşesindeki <b>?</b> kartı çevirir ve ne olduğunu yazar.</p>
 <p>Abonelik ve satın alma kuralları <a href="terms.html#abonelik">Kullanım Koşulları</a> sayfasında.</p>`],
@@ -335,11 +336,12 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>Every product is made all over the country. You choose which supplier to buy from; nothing is preselected.</p>
 <div class="scroll"><table><tr><th></th><th>Buying near</th><th>Buying far</th></tr>
 <tr><td>Unit price</td><td>Higher</td><td>Lower</td></tr><tr><td>Shipping cost</td><td>Lower</td><td>Higher</td></tr><tr><td>Delivery time</td><td>Short</td><td>Long</td></tr></table></div>
+<p><b>Every product has a size:</b> a coat, boots or a table take far more room than a T-shirt. The buying screen shows it, for example "1 piece = 7 room units"; warehouse, vehicle and shelf fill up by these units.</p>
 <p>Distance is calculated in real kilometres from your own warehouse. Nobody can buy both near and cheap; the trade-off is yours.</p>
 <h2>Vehicles</h2>
 <p>You choose the vehicle for each order. Bigger vehicles carry more in one trip but need to travel well loaded. At first a cargo company carries your goods; at Level 8 you can rent vehicles and at Level 11 buy your own (see Vehicles and garages).</p>
 <div class="scroll"><table><tr><th>Vehicle</th><th>Capacity</th><th>Unlock</th></tr>
-<tr><td>Pickup</td><td>400 units</td><td>From the start</td></tr><tr><td>Pickup (bed II)</td><td>800 units</td><td>Level 3 + research</td></tr><tr><td>Pickup (bed III)</td><td>1,500 units</td><td>Level 5 + research</td></tr><tr><td>Truck</td><td>4,000 units</td><td>Level 10 + research</td></tr><tr><td>Semi-truck</td><td>9,000 units</td><td>Level 16 + research</td></tr></table></div>
+<tr><td>Pickup</td><td>400 room units</td><td>From the start</td></tr><tr><td>Pickup (bed II)</td><td>800 room units</td><td>Level 3 + research</td></tr><tr><td>Pickup (bed III)</td><td>1,500 room units</td><td>Level 5 + research</td></tr><tr><td>Truck</td><td>4,000 room units</td><td>Level 10 + research</td></tr><tr><td>Semi-truck</td><td>9,000 room units</td><td>Level 16 + research</td></tr></table></div>
 <div class="tip">Watch a short video on a shipment on the road to halve the remaining time. With VIP it is a single tap.</div>`],
 ["Warehouse and shops",`<h1>Warehouse and shops</h1>
 <h2>Warehouse</h2>
@@ -355,7 +357,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <li>Goods move from your warehouse to your shops. A shop in a far district means higher shipping cost and longer trips.</li></ul>
 <h2>Manager</h2>
 <p>With 5 shops you can hire a manager, who does two jobs in one tap: fills the shelves of all open shops from your warehouse in the same region and from goods waiting in shop storage; and lists waiting warehouse goods in your free e-commerce slots at market price. Untick any product you want to keep.</p>
-<p>The manager is hired with gems: 30 for 3 days, 60 for 7 days, 180 for 30 days. Included in VIP and VIP Lite. The manager works only when you tap, and never buys or sells while you are away.</p>`],
+<p>The manager is hired with gems: 60 for 7 days, 100 for 15 days, 180 for 30 days. Included in VIP. The manager works only when you tap, and never buys or sells while you are away.</p>`],
 ["Selling",`<h1>Selling</h1>
 <p>On the Sales screen every card is a place to sell: e-commerce or one of your shops. The money you will receive and the expected time are shown before you list.</p>
 <h2>E-commerce</h2>
@@ -544,20 +546,20 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Diamond store</h2>
 <p>Tap the diamond on the top bar. On the left there are four sections: <b>VIP</b>, <b>Diamonds</b>, <b>Use diamonds</b> and <b>Free diamonds</b>. Tap a card and the panel on the right shows what it gives, its price per day and the buy button. Prices come from Google Play or the App Store, in your local currency with tax included.</p>
 <h2>VIP Lite</h2>
-<ul><li>Automatic market tracking: your listing price follows the market by itself.</li><li>The full market screen.</li><li>Manager included.</li><li>Video rewards still need a video.</li></ul>
-<p><b>1, 7, 15 and 30 day passes</b> are one-time purchases and never renew. They simply end; if one is running, new days are added on top. The <b>monthly subscription</b> is the cheapest per day, and the first month is half price.</p>
+<ul><li>Automatic market tracking: your listing price follows the market by itself.</li><li>The full market screen.</li><li>10 price alerts (everyone has 3).</li><li>Video rewards still need a video.</li></ul>
+<p><b>7, 15 and 30 day passes</b> are one-time purchases and never renew. They simply end; if one is running, new days are added on top. The <b>monthly subscription</b> is the cheapest per day, and the first month is half price.</p>
 <h2>VIP <span class="tag">Subscription</span></h2>
-<ul><li>Everything in VIP Lite.</li><li>No ads; video rewards arrive with one tap and no video.</li><li>Waits and limits are the same as for everyone.</li>
+<ul><li>Everything in VIP Lite.</li><li>Manager included.</li><li>20 price alerts.</li><li>No ads; video rewards arrive with one tap and no video.</li><li>Waits and limits are the same as for everyone.</li>
 <li><b>Market screen:</b> best sellers, saturated goods, risers and fallers, and the country economy for the last 24 hours and week in every country you opened. It only gathers what everyone can see and does no profit maths. Players without VIP see the first 3 rows of their own country.</li></ul>
-<p>Monthly, with the first month at half price. If you track your listings yourself, you earn the same without VIP.</p>
+<p>The monthly subscription has a half-price first month; one-time 7, 15 and 30 day passes exist too. When you get VIP, your remaining VIP Lite and manager days pause and continue when VIP ends. If you track your listings yourself, you earn the same without VIP.</p>
 <h2>Diamonds</h2>
-<p>Diamond packs range from 50 to 1,700 diamonds; bigger packs include 10% to 40% bonus diamonds. <b>Your first diamond purchase gives double diamonds.</b></p>
-<p>Diamonds buy VIP Lite days (1 day 20, 7 days 90, 30 days 270) and VIP days (1 day 40, 7 days 200, 30 days 600), and hire the manager. Diamonds never buy game money.</p>
+<p>Diamond packs range from 50 to 1,700 diamonds; bigger packs give up to 41% more diamonds for the same money. <b>Your first diamond purchase gives double diamonds.</b></p>
+<p>Diamonds buy VIP Lite days (7 days 90, 15 days 160, 30 days 270) and VIP days (7 days 225, 15 days 400, 30 days 650), and hire the manager. Diamonds never buy game money.</p>
 <p><b>Free diamonds:</b> the daily gift, inviting friends, achievements and the weekly league give diamonds.</p>
 <h2>Offers</h2>
 <ul><li><b>Starter pack:</b> each company can buy it once. 250 diamonds, 7 days of VIP Lite and the Founder colour, which only comes in this pack.</li>
-<li><b>Monthly diamond card:</b> 50 diamonds right away, then 10 diamonds every day you come in for 30 days (350 in all). Days you skip do not pile up. It never renews.</li>
-<li><b>Season card:</b> a season is a calendar month. Claiming quest rewards earns points (daily and guide quests 1, weekly quests 3). The small diamond rewards on the top row are open to everyone; with the card you also get the bottom row's diamonds, 3 days of VIP Lite and, at the last step, the Season colour. Points reset when the month ends.</li></ul>
+<li><b>Monthly diamond card:</b> 30 diamonds right away, then 5 diamonds every day you come in for 30 days (180 in all). Days you skip do not pile up. It never renews.</li>
+<li><b>Season card:</b> a season is a calendar month. Claiming quest rewards earns points (daily and guide quests 1, weekly quests 3). The small diamond rewards on the top row are open to everyone; with the card you also get the bottom row's diamonds, 3 days of VIP Lite and, at the last step, the Season colour. Points reset when the month ends; rewards you earned but did not claim are given on your next visit.</li></ul>
 <h2>Looks</h2>
 <p>Changes the colour of your company name: everyone sees it on the top bar and in the weekly league. Gold, Emerald, Ruby, Sapphire and Amethyst cost 200 diamonds each; the Founder and Season colours are not sold. Looks only, they change nothing in play. The <b>?</b> on each card turns it over and tells you what it is.</p>
 <p>Subscription and purchase rules are on the <a href="terms.html#abonelik">Terms of Use</a> page.</p>`],
@@ -625,11 +627,12 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Hər məhsul ölkənin hər yerində istehsal olunur. Hansı təchizatçıdan alacağını sən seçirsən, əvvəlcədən seçilmiş variant yoxdur.</p>
 <div class="scroll"><table><tr><th></th><th>Yaxından almaq</th><th>Uzaqdan almaq</th></tr>
 <tr><td>Vahid qiyməti</td><td>Baha</td><td>Ucuz</td></tr><tr><td>Yük haqqı</td><td>Aşağı</td><td>Yüksək</td></tr><tr><td>Çatma müddəti</td><td>Qısa</td><td>Uzun</td></tr></table></div>
+<p><b>Hər məhsulun bir ölçüsü var:</b> gödəkçə, çəkmə və ya masa köynəkdən çox yer tutur. Alış ekranında "1 ədəd = 7 vahid yer" kimi yazılır; anbar, nəqliyyat və rəf bu vahidlə dolur.</p>
 <p>Məsafə real kilometrlə və sənin anbarının yerinə görə hesablanır. Heç kim həm yaxından, həm də ucuz ala bilməz; qərar sənindir.</p>
 <h2>Nəqliyyat</h2>
 <p>Sifarişdə malı hansı maşınla daşıyacağını seçirsən. Böyük maşın bir dəfəyə çox mal daşıyır, amma dolu getməlidir. Əvvəlcə malını kargo şirkəti daşıyır; Səviyyə 8-də maşın icarəyə götürə, Səviyyə 11-də öz maşınını ala bilərsən (bax: Nəqliyyat və qarajlar).</p>
 <div class="scroll"><table><tr><th>Maşın</th><th>Tutum</th><th>Açılma</th></tr>
-<tr><td>Pikap</td><td>400 ədəd</td><td>Əvvəldən açıq</td></tr><tr><td>Pikap (kuza II)</td><td>800 ədəd</td><td>Səviyyə 3 + tədqiqat</td></tr><tr><td>Pikap (kuza III)</td><td>1.500 ədəd</td><td>Səviyyə 5 + tədqiqat</td></tr><tr><td>Yük maşını</td><td>4.000 ədəd</td><td>Səviyyə 10 + tədqiqat</td></tr><tr><td>Tır</td><td>9.000 ədəd</td><td>Səviyyə 16 + tədqiqat</td></tr></table></div>
+<tr><td>Pikap</td><td>400 vahid</td><td>Əvvəldən açıq</td></tr><tr><td>Pikap (kuza II)</td><td>800 vahid</td><td>Səviyyə 3 + tədqiqat</td></tr><tr><td>Pikap (kuza III)</td><td>1.500 vahid</td><td>Səviyyə 5 + tədqiqat</td></tr><tr><td>Yük maşını</td><td>4.000 vahid</td><td>Səviyyə 10 + tədqiqat</td></tr><tr><td>Tır</td><td>9.000 vahid</td><td>Səviyyə 16 + tədqiqat</td></tr></table></div>
 <div class="tip">Yolda olan yükdə qısa video izləyərək qalan müddəti yarıya endirə bilərsən. VIP-də bu bir toxunuşdur.</div>`],
 ["Anbar və mağazalar",`<h1>Anbar və mağazalar</h1>
 <h2>Anbar</h2>
@@ -645,7 +648,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <li>Mal anbardan mağazaya daşınır. Uzaq rayonda mağaza daha çox yük haqqı və vaxt deməkdir.</li></ul>
 <h2>Müdir</h2>
 <p>5 mağazan olanda müdir tuta bilərsən. Müdir iki işi bir toxunuşla görür: bütün açıq mağazaların rəflərini eyni bölgədəki anbarınla və mağaza anbarında gözləyən malla doldurur; anbarlarında gözləyən malı boş elektron ticarət yerlərinə bazar qiymətinə qoyur. Satılmasını istəmədiyin məhsulun işarəsini götürürsən.</p>
-<p>Müdir almazla tutulur: 3 gün 30, 7 gün 60, 30 gün 180 almaz. VIP və VIP Lite-a daxildir. Yalnız sən toxunanda işləyir; sən yoxkən alış-satış etmir.</p>`],
+<p>Müdir almazla tutulur: 7 gün 60, 15 gün 100, 30 gün 180 almaz. VIP-ə daxildir. Yalnız sən toxunanda işləyir; sən yoxkən alış-satış etmir.</p>`],
 ["Satış",`<h1>Satış</h1>
 <p>Satış ekranında hər kart bir satış yeridir: elektron ticarət və ya mağazaların. Əlinə keçəcək pul və təxmini müddət əvvəlcədən göstərilir.</p>
 <h2>Elektron ticarət</h2>
@@ -834,20 +837,20 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Almaz mağazası</h2>
 <p>Üst zolaqdakı almaza toxun. Solda dörd bölmə var: <b>VIP</b>, <b>Almaz</b>, <b>Almazla al</b> və <b>Pulsuz almaz</b>. Karta toxunanda sağdakı paneldə nə verdiyi, günə qiyməti və alış düyməsi görünür. Qiymətlər Google Play və ya App Store-dan gəlir; yerli pul və vergi daxildir.</p>
 <h2>VIP Lite</h2>
-<ul><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li><li>Bazar ekranının hamısı.</li><li>Müdir daxildir.</li><li>Video mükafatları yenə videoyla alınır.</li></ul>
-<p><b>1, 7, 15 və 30 günlük paketlər</b> birdəfəlikdir, özü yenilənmir. Vaxtı bitəndə bitir; davam edirsə, yeni günlər üstünə əlavə olunur. <b>Aylıq abunəlik</b> günə ən ucuz seçimdir və ilk ay yarı qiymətədir.</p>
+<ul><li>Avtomatik bazar izləmə: elan qiymətin bazarla birlikdə özü yenilənir.</li><li>Bazar ekranının hamısı.</li><li>10 qiymət siqnalı (hamıda 3).</li><li>Video mükafatları yenə videoyla alınır.</li></ul>
+<p><b>7, 15 və 30 günlük paketlər</b> birdəfəlikdir, özü yenilənmir. Vaxtı bitəndə bitir; davam edirsə, yeni günlər üstünə əlavə olunur. <b>Aylıq abunəlik</b> günə ən ucuz seçimdir və ilk ay yarı qiymətədir.</p>
 <h2>VIP <span class="tag">Abunəlik</span></h2>
-<ul><li>VIP Lite-ın hər şeyi.</li><li>Reklam yoxdur; video mükafatları video izləmədən, bir toxunuşla gəlir.</li><li>Gözləmə və limitlər hamı ilə eynidir.</li>
+<ul><li>VIP Lite-ın hər şeyi.</li><li>Müdir daxildir.</li><li>20 qiymət siqnalı.</li><li>Reklam yoxdur; video mükafatları video izləmədən, bir toxunuşla gəlir.</li><li>Gözləmə və limitlər hamı ilə eynidir.</li>
 <li><b>Bazar ekranı:</b> açdığın ölkələrdə ən çox satılanlar, doymuş mallar, qalxan və enənlər, son 24 saat və 1 həftəlik ölkə iqtisadiyyatı. Bu ekran yalnız hamının görə bildiyi məlumatı toplayır, mənfəət hesablamır. VIP olmayan oyunçu öz ölkəsinin ilk 3 sətrini görür.</li></ul>
-<p>Aylıqdır, ilk ay yarı qiymətədir. Elanlarını özün izləsən, eyni qazancı VIP-siz də alırsan.</p>
+<p>Aylıq abunəlikdə ilk ay yarı qiymətədir; birdəfəlik 7, 15 və 30 günlük paketlər də var. VIP alanda qalan VIP Lite və müdir günlərin dayanır, VIP bitəndə davam edir. Elanlarını özün izləsən, eyni qazancı VIP-siz də alırsan.</p>
 <h2>Almaz</h2>
-<p>Almaz paketləri 50 ilə 1.700 almaz arasındadır; böyük paketlərdə %10-dan %40-a qədər bonus almaz var. <b>İlk almaz alışında 2 qat almaz</b> gəlir.</p>
-<p>Almazla VIP Lite (1 gün 20, 7 gün 90, 30 gün 270 almaz) və VIP günləri (1 gün 40, 7 gün 200, 30 gün 600 almaz) alınır, müdir tutulur. Almazla oyun pulu alınmır.</p>
+<p>Almaz paketləri 50 ilə 1.700 almaz arasındadır; böyük paketlərdə eyni pula 41%-ə qədər çox almaz gəlir. <b>İlk almaz alışında 2 qat almaz</b> gəlir.</p>
+<p>Almazla VIP Lite (7 gün 90, 15 gün 160, 30 gün 270 almaz) və VIP günləri (7 gün 225, 15 gün 400, 30 gün 650 almaz) alınır, müdir tutulur. Almazla oyun pulu alınmır.</p>
 <p><b>Pulsuz almaz:</b> gündəlik hədiyyə, dost dəvəti, nailiyyətlər və həftəlik liqa almaz verir.</p>
 <h2>Təkliflər</h2>
 <ul><li><b>Başlanğıc paketi:</b> hər şirkət bir dəfə ala bilər. 250 almaz, 7 gün VIP Lite və yalnız bu paketlə gələn Qurucu rəngi.</li>
-<li><b>Aylıq almaz kartı:</b> alanda 50 almaz, sonra 30 gün hər gün girib 10 almaz alırsan (cəmi 350). Girmədiyin günün almazı yığılmır. Özü yenilənmir.</li>
-<li><b>Mövsüm kartı:</b> mövsüm təqvim ayıdır. Tapşırıq mükafatı aldıqca xal gəlir (gündəlik və bələdçi tapşırığı 1, həftəlik tapşırıq 3). Üst sıradakı kiçik almaz mükafatları hamıya açıqdır; kartı alan alt sıradakı almazları, 3 gün VIP Lite-ı və son addımda Mövsüm rəngini də alır. Ay bitəndə xal sıfırlanır.</li></ul>
+<li><b>Aylıq almaz kartı:</b> alanda 30 almaz, sonra 30 gün hər gün girib 5 almaz alırsan (cəmi 180). Girmədiyin günün almazı yığılmır. Özü yenilənmir.</li>
+<li><b>Mövsüm kartı:</b> mövsüm təqvim ayıdır. Tapşırıq mükafatı aldıqca xal gəlir (gündəlik və bələdçi tapşırığı 1, həftəlik tapşırıq 3). Üst sıradakı kiçik almaz mükafatları hamıya açıqdır; kartı alan alt sıradakı almazları, 3 gün VIP Lite-ı və son addımda Mövsüm rəngini də alır. Ay bitəndə xal sıfırlanır; qazanıb almadığın mükafatlar ilk girişində özü verilir.</li></ul>
 <h2>Görünüş</h2>
 <p>Şirkət adının rəngini dəyişir: üst zolaqda və həftəlik liqada hamı görür. Qızıl, Zümrüd, Yaqut, Sapfir və Ametist 200 almazdır; Qurucu və Mövsüm rəngləri satılmır. Yalnız görünüşdür, oyuna heç bir təsiri yoxdur. Hər kartın küncündəki <b>?</b> kartı çevirir və nə olduğunu yazır.</p>
 <p>Abunəlik və alış qaydaları <a href="terms.html#abonelik">İstifadə Şərtləri</a> səhifəsindədir.</p>`],
@@ -915,11 +918,12 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Jedes Produkt wird im ganzen Land hergestellt. Bei welchem Lieferanten du kaufst, entscheidest du; nichts ist vorausgewählt.</p>
 <div class="scroll"><table><tr><th></th><th>Nah kaufen</th><th>Fern kaufen</th></tr>
 <tr><td>Stückpreis</td><td>Höher</td><td>Niedriger</td></tr><tr><td>Transportkosten</td><td>Niedriger</td><td>Höher</td></tr><tr><td>Lieferzeit</td><td>Kurz</td><td>Lang</td></tr></table></div>
+<p><b>Jedes Produkt hat eine Größe:</b> Mantel, Stiefel oder Tisch brauchen viel mehr Platz als ein T-Shirt. Der Einkaufsbildschirm zeigt sie, zum Beispiel "1 Stück = 7 Platzeinheiten"; Lager, Fahrzeug und Regal füllen sich in diesen Einheiten.</p>
 <p>Die Entfernung wird in echten Kilometern ab deinem eigenen Lager berechnet. Niemand kann zugleich nah und günstig kaufen; die Abwägung liegt bei dir.</p>
 <h2>Fahrzeuge</h2>
 <p>Für jede Bestellung wählst du das Fahrzeug. Größere Fahrzeuge transportieren mehr auf einmal, müssen aber gut beladen fahren. Anfangs transportiert eine Spedition deine Ware; ab Level 8 kannst du Fahrzeuge mieten, ab Level 11 eigene kaufen (siehe Fahrzeuge und Garagen).</p>
 <div class="scroll"><table><tr><th>Fahrzeug</th><th>Kapazität</th><th>Freischaltung</th></tr>
-<tr><td>Pick-up</td><td>400 Stück</td><td>Von Anfang an</td></tr><tr><td>Pick-up (Ladefläche II)</td><td>800 Stück</td><td>Level 3 + Forschung</td></tr><tr><td>Pick-up (Ladefläche III)</td><td>1.500 Stück</td><td>Level 5 + Forschung</td></tr><tr><td>Lkw</td><td>4.000 Stück</td><td>Level 10 + Forschung</td></tr><tr><td>Sattelzug</td><td>9.000 Stück</td><td>Level 16 + Forschung</td></tr></table></div>
+<tr><td>Pick-up</td><td>400 Einheiten</td><td>Von Anfang an</td></tr><tr><td>Pick-up (Ladefläche II)</td><td>800 Einheiten</td><td>Level 3 + Forschung</td></tr><tr><td>Pick-up (Ladefläche III)</td><td>1.500 Einheiten</td><td>Level 5 + Forschung</td></tr><tr><td>Lkw</td><td>4.000 Einheiten</td><td>Level 10 + Forschung</td></tr><tr><td>Sattelzug</td><td>9.000 Einheiten</td><td>Level 16 + Forschung</td></tr></table></div>
 <div class="tip">Mit einem kurzen Video halbierst du die Restzeit einer Lieferung unterwegs. Mit VIP genügt ein Tippen.</div>`],
 ["Lager und Läden",`<h1>Lager und Läden</h1>
 <h2>Lager</h2>
@@ -935,7 +939,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <li>Waren gehen vom Lager in die Läden. Ein Laden in einem fernen Bezirk bedeutet höhere Transportkosten und längere Wege.</li></ul>
 <h2>Manager</h2>
 <p>Mit 5 Läden kannst du einen Manager einstellen. Er erledigt zwei Aufgaben mit einem Tipp: Er füllt die Regale aller offenen Läden aus deinem Lager in derselben Region und mit Ware aus dem Ladenlager; und er stellt wartende Lagerware zum Marktpreis in freie E-Commerce-Plätze. Bei Ware, die bleiben soll, nimmst du den Haken weg.</p>
-<p>Der Manager kostet Edelsteine: 30 für 3 Tage, 60 für 7 Tage, 180 für 30 Tage. In VIP und VIP Lite ist er enthalten. Er arbeitet nur, wenn du tippst, und kauft oder verkauft nie ohne dich.</p>`],
+<p>Der Manager kostet Edelsteine: 60 für 7 Tage, 100 für 15 Tage, 180 für 30 Tage. In VIP ist er enthalten. Er arbeitet nur, wenn du tippst, und kauft oder verkauft nie ohne dich.</p>`],
 ["Verkaufen",`<h1>Verkaufen</h1>
 <p>Im Verkaufsbildschirm ist jede Karte ein Verkaufsort: E-Commerce oder einer deiner Läden. Erlös und voraussichtliche Dauer werden vorher angezeigt.</p>
 <h2>E-Commerce</h2>
@@ -1124,20 +1128,20 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Diamanten-Shop</h2>
 <p>Tippe auf den Diamanten oben in der Leiste. Links gibt es vier Bereiche: <b>VIP</b>, <b>Diamanten</b>, <b>Mit Diamanten</b> und <b>Gratis Diamanten</b>. Tippst du auf eine Karte, zeigt das Feld rechts den Inhalt, den Preis pro Tag und den Kaufknopf. Die Preise kommen von Google Play oder dem App Store, in deiner Währung inklusive Steuern.</p>
 <h2>VIP Lite</h2>
-<ul><li>Automatische Marktverfolgung: dein Angebotspreis folgt dem Markt von selbst.</li><li>Der ganze Marktbildschirm.</li><li>Manager inklusive.</li><li>Video-Belohnungen weiterhin per Video.</li></ul>
-<p><b>Tagespässe für 1, 7, 15 und 30 Tage</b> sind Einmalkäufe und verlängern sich nie. Sie enden einfach; läuft schon einer, kommen die neuen Tage dazu. Das <b>Monatsabo</b> ist pro Tag am günstigsten, der erste Monat kostet die Hälfte.</p>
+<ul><li>Automatische Marktverfolgung: dein Angebotspreis folgt dem Markt von selbst.</li><li>Der ganze Marktbildschirm.</li><li>10 Preisalarme (alle anderen haben 3).</li><li>Video-Belohnungen weiterhin per Video.</li></ul>
+<p><b>Tagespässe für 7, 15 und 30 Tage</b> sind Einmalkäufe und verlängern sich nie. Sie enden einfach; läuft schon einer, kommen die neuen Tage dazu. Das <b>Monatsabo</b> ist pro Tag am günstigsten, der erste Monat kostet die Hälfte.</p>
 <h2>VIP <span class="tag">Abo</span></h2>
-<ul><li>Alles aus VIP Lite.</li><li>Keine Werbung; Video-Belohnungen kommen mit einem Tippen, ohne Video.</li><li>Wartezeiten und Limits sind für alle gleich.</li>
+<ul><li>Alles aus VIP Lite.</li><li>Manager inklusive.</li><li>20 Preisalarme.</li><li>Keine Werbung; Video-Belohnungen kommen mit einem Tippen, ohne Video.</li><li>Wartezeiten und Limits sind für alle gleich.</li>
 <li><b>Marktbildschirm:</b> Bestseller, gesättigte Waren, Gewinner und Verlierer sowie die Landeswirtschaft der letzten 24 Stunden und Woche in jedem Land, das du eröffnet hast. Er sammelt nur, was alle sehen können, und rechnet keinen Gewinn. Ohne VIP siehst du die ersten 3 Zeilen deines eigenen Landes.</li></ul>
-<p>Monatlich, der erste Monat zum halben Preis. Wenn du deine Angebote selbst verfolgst, verdienst du ohne VIP genauso viel.</p>
+<p>Im Monatsabo kostet der erste Monat die Hälfte; es gibt auch einmalige Pässe für 7, 15 und 30 Tage. Mit VIP pausieren deine restlichen VIP-Lite- und Manager-Tage und laufen danach weiter. Wenn du deine Angebote selbst verfolgst, verdienst du ohne VIP genauso viel.</p>
 <h2>Diamanten</h2>
-<p>Diamantenpakete gibt es von 50 bis 1.700 Diamanten; größere Pakete enthalten 10 % bis 40 % Bonus. <b>Dein erster Diamantenkauf bringt doppelte Diamanten.</b></p>
-<p>Mit Diamanten kaufst du VIP-Lite-Tage (1 Tag 20, 7 Tage 90, 30 Tage 270) und VIP-Tage (1 Tag 40, 7 Tage 200, 30 Tage 600) und stellst den Manager ein. Spielgeld gibt es für Diamanten nie.</p>
+<p>Diamantenpakete gibt es von 50 bis 1.700 Diamanten; größere Pakete bringen bis zu 41 % mehr Diamanten fürs gleiche Geld. <b>Dein erster Diamantenkauf bringt doppelte Diamanten.</b></p>
+<p>Mit Diamanten kaufst du VIP-Lite-Tage (7 Tage 90, 15 Tage 160, 30 Tage 270) und VIP-Tage (7 Tage 225, 15 Tage 400, 30 Tage 650) und stellst den Manager ein. Spielgeld gibt es für Diamanten nie.</p>
 <p><b>Gratis Diamanten:</b> das Tagesgeschenk, Einladungen, Erfolge und die Wochenliga bringen Diamanten.</p>
 <h2>Angebote</h2>
 <ul><li><b>Startpaket:</b> jede Firma kann es einmal kaufen. 250 Diamanten, 7 Tage VIP Lite und die Gründer-Farbe, die es nur in diesem Paket gibt.</li>
-<li><b>Monatliche Diamantenkarte:</b> sofort 50 Diamanten, dann 30 Tage lang 10 Diamanten an jedem Tag, an dem du reinschaust (350 insgesamt). Verpasste Tage verfallen. Sie verlängert sich nie.</li>
-<li><b>Saisonkarte:</b> eine Saison ist ein Kalendermonat. Für abgeholte Aufgabenbelohnungen gibt es Punkte (Tages- und Leitaufgaben 1, Wochenaufgaben 3). Die kleinen Diamanten der oberen Reihe sind für alle; mit der Karte gibt es auch die Diamanten der unteren Reihe, 3 Tage VIP Lite und auf der letzten Stufe die Saison-Farbe. Am Monatsende fangen die Punkte neu an.</li></ul>
+<li><b>Monatliche Diamantenkarte:</b> sofort 30 Diamanten, dann 30 Tage lang 5 Diamanten an jedem Tag, an dem du reinschaust (180 insgesamt). Verpasste Tage verfallen. Sie verlängert sich nie.</li>
+<li><b>Saisonkarte:</b> eine Saison ist ein Kalendermonat. Für abgeholte Aufgabenbelohnungen gibt es Punkte (Tages- und Leitaufgaben 1, Wochenaufgaben 3). Die kleinen Diamanten der oberen Reihe sind für alle; mit der Karte gibt es auch die Diamanten der unteren Reihe, 3 Tage VIP Lite und auf der letzten Stufe die Saison-Farbe. Am Monatsende fangen die Punkte neu an; verdiente, nicht abgeholte Belohnungen bekommst du beim nächsten Besuch.</li></ul>
 <h2>Looks</h2>
 <p>Ändert die Farbe deines Firmennamens: alle sehen sie oben in der Leiste und in der Wochenliga. Gold, Smaragd, Rubin, Saphir und Amethyst kosten je 200 Diamanten; Gründer- und Saison-Farbe sind nicht käuflich. Nur Optik, am Spiel ändert sich nichts. Das <b>?</b> auf jeder Karte dreht sie um und erklärt sie.</p>
 <p>Abo- und Kaufregeln findest du in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
