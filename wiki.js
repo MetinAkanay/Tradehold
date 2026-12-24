@@ -59,6 +59,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <p>Seviye 4'te ilçelerde dükkan açabilirsin. Dükkan tek seferde satın alınır, kira yoktur. Dükkan satışından komisyon kesilmez ama açık dükkanın her gün gideri vardır: fatura ve personel. Dükkan büyüdükçe personel artar. Satış olmasa da gider işler.</p>
 <ul><li>Dükkan deposu, aç/kapat ve personel gideri oyunun yeni sürümüyle gelir. Eski sürümde mal kendiliğinden rafa çıkar ve personel gideri yoktur.</li>
 <li>Gönderdiğin mal önce dükkanın deposuna gelir. Satılması için onu rafa sen koyarsın; hangi ürünün kaça satılacağına sen karar verirsin.</li>
+<li>Bir raf, dükkan deposunun yarısı kadar mal alır. Seviye 1'de 200 birim yer (200 roman ya da 100 tişört), seviye 10'da 4.000 birim. Fazlası dükkanın deposunda bekler, raf azalınca üstüne eklersin.</li>
+<li>Yükseltme zaman alır. Kalan süre hem dükkan listesinde hem dükkanın içinde yazar; bu sürede satış durmaz. Yoldaki mal da depoda duran maldan ayrı gösterilir.</li>
 <li>Dükkanı istediğin an kapatıp açabilirsin. Kapalı dükkan satış yapmaz, gider de ödemez; içindeki mal durur. Kapalı dükkanın müşterisi aynı ilçedeki açık dükkanlara dağılır.</li>
 <li>Mal bitince dükkan hemen kapanmaz, gideri işlemeye devam eder. Bitmeye yakın telefonuna bildirim gelir; mal koyar ya da dükkanı kapatırsın. 7 gün boş kalan dükkan kapatılır ve gideri durur; kapanmasına 2 gün kala haber verilir. Yeniden açmak için birikmiş gideri ve bir günlük gider kadar açma ücretini ödersin.</li>
 <li>Otomatik ödeme açıkken gider kasadan kendiliğinden ödenir. Kapatırsan borç birikir; iki günlük gideri geçince dükkanın satışı durur.</li>
@@ -350,6 +352,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <p>At level 4 you can open shops in districts. A shop is bought once; there is no rent. Shop sales pay no commission, but an open shop has daily costs: bills and staff. Bigger shops need more staff. Costs run even without sales.</p>
 <ul><li>Shop storage, opening and closing, and staff costs come with the new version of the game. In the old version goods go on the shelf by themselves and there are no staff costs.</li>
 <li>Goods you send arrive in the shop's storage first. You put them on the shelf yourself and choose the price.</li>
+<li>One shelf holds goods worth half of the shop's storage: 200 room units at level 1 (200 novels or 100 T-shirts), 4,000 at level 10. The rest waits in the shop's storage; top the shelf up as it sells.</li>
+<li>Upgrades take time. The time left is shown both in the shop list and inside the shop, and sales go on meanwhile. Goods on the way are shown apart from goods already in storage.</li>
 <li>You can close and reopen a shop at any time. A closed shop sells nothing and pays no costs; its goods stay put. Its customers move to the open shops in the same district.</li>
 <li>A shop does not close right away when goods run out; its costs keep running. You get a notification shortly before; add goods or close the shop. A shop left empty for 7 days is closed and its costs stop; you are warned 2 days ahead. To reopen it you pay the unpaid costs plus a fee worth one day of costs.</li>
 <li>With auto-pay on, costs are paid from your safe. If you turn it off, debt builds up; past two days of costs the shop stops selling.</li>
@@ -641,6 +645,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <p>Səviyyə 4-də rayonlarda mağaza aça bilərsən. Mağaza bir dəfə alınır, icarə yoxdur. Mağaza satışından komissiya tutulmur, amma açıq mağazanın hər gün xərci var: hesab və işçilər. Mağaza böyüdükcə işçi artır. Satış olmasa da xərc işləyir.</p>
 <ul><li>Mağaza anbarı, açıb-bağlama və işçi xərci oyunun yeni versiyası ilə gəlir. Köhnə versiyada mal rəfə özü çıxır və işçi xərci yoxdur.</li>
 <li>Göndərdiyin mal əvvəlcə mağazanın anbarına gəlir. Satılması üçün onu rəfə sən qoyursan və qiymətini sən seçirsən.</li>
+<li>Bir rəf mağaza anbarının yarısı qədər mal tutur: səviyyə 1-də 200 vahid yer (200 roman və ya 100 köynək), səviyyə 10-da 4.000 vahid. Artığı mağaza anbarında gözləyir, rəf azalanda üstünə əlavə edirsən.</li>
+<li>Təkmilləşmə vaxt aparır. Qalan müddət həm mağaza siyahısında, həm mağazanın içində yazılır; bu vaxt satış dayanmır. Yoldakı mal da anbardakı maldan ayrı göstərilir.</li>
 <li>Mağazanı istədiyin an bağlayıb aça bilərsən. Bağlı mağaza satış etmir, xərc də ödəmir; içindəki mal qalır. Bağlı mağazanın müştəriləri eyni rayondakı açıq mağazalara paylanır.</li>
 <li>Mal bitəndə mağaza dərhal bağlanmır, xərci işləməyə davam edir. Bitməyə yaxın telefonuna bildiriş gəlir; mal qoyursan və ya mağazanı bağlayırsan. 7 gün boş qalan mağaza bağlanır və xərci dayanır; bağlanmasına 2 gün qalmış xəbər verilir. Yenidən açmaq üçün yığılmış xərci və bir günlük xərc qədər açma haqqını ödəyirsən.</li>
 <li>Avtomatik ödəniş açıq olanda xərclər kassadan ödənir. Bağlasan borc yığılır; iki günlük xərci keçəndə mağazanın satışı dayanır.</li>
@@ -932,6 +938,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <p>Ab Level 4 kannst du Läden in Bezirken eröffnen. Ein Laden wird einmal gekauft, Miete gibt es nicht. Ladenverkäufe kosten keine Provision, aber ein offener Laden hat tägliche Kosten: Rechnungen und Personal. Größere Läden brauchen mehr Personal. Die Kosten laufen auch ohne Verkäufe.</p>
 <ul><li>Ladenlager, Öffnen und Schließen sowie Personalkosten kommen mit der neuen Spielversion. In der alten Version kommt Ware von selbst ins Regal und es gibt keine Personalkosten.</li>
 <li>Gesendete Ware kommt zuerst ins Ladenlager. Ins Regal stellst du sie selbst und bestimmst den Preis.</li>
+<li>Ein Regal fasst so viel wie das halbe Ladenlager: 200 Platzeinheiten auf Stufe 1 (200 Romane oder 100 T-Shirts), 4.000 auf Stufe 10. Der Rest wartet im Ladenlager; lege nach, sobald verkauft wurde.</li>
+<li>Ein Ausbau braucht Zeit. Die Restzeit steht in der Ladenliste und im Laden selbst, der Verkauf läuft weiter. Ware unterwegs wird getrennt von der Ware im Lager angezeigt.</li>
 <li>Du kannst einen Laden jederzeit schließen und wieder öffnen. Geschlossen verkauft er nichts und kostet nichts; die Ware bleibt. Seine Kunden verteilen sich auf die offenen Läden im selben Bezirk.</li>
 <li>Ist die Ware alle, schließt der Laden nicht sofort, die Kosten laufen weiter. Kurz vorher bekommst du eine Benachrichtigung; fülle nach oder schließ den Laden. Steht ein Laden 7 Tage leer, wird er geschlossen und die Kosten stoppen; 2 Tage vorher wirst du gewarnt. Zum Öffnen zahlst du die offenen Kosten und eine Gebühr in Höhe eines Tages.</li>
 <li>Mit Autozahlung werden die Kosten aus dem Tresor bezahlt. Schaltest du sie aus, wachsen Schulden; übersteigen sie die Kosten von zwei Tagen, stoppt der Verkauf des Ladens.</li>
