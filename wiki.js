@@ -264,7 +264,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Elmas</h2>
 <p>Elmas paketleri 50 ile 1.700 elmas arasındadır; büyük paketlerde aynı paraya %41'e kadar daha fazla elmas gelir. <b>İlk elmas alımında 2 kat elmas</b> gelir.</p>
 <p>Elmasla VIP Lite (7 gün 90, 15 gün 160, 30 gün 270 elmas) ve VIP günleri (7 gün 225, 15 gün 400, 30 gün 650 elmas) alınır, müdür tutulur. Elmasla oyun parası alınmaz.</p>
-<p><b>Bedava elmas:</b> günlük hediye, arkadaş daveti, başarımlar ve haftalık lig elmas verir.</p>
+<p><b>Bedava elmas:</b> günlük hediye, arkadaş daveti, başarımlar ve haftalık lig elmas verir. Günlük hediyede bir gün kaçırırsan 1. güne dönersin; her gün uğradıkça hediye büyür.</p>
 <h2>Teklifler</h2>
 <ul><li><b>Başlangıç paketi:</b> her şirket bir kez alabilir. 250 elmas, 7 gün VIP Lite ve sadece bu paketle gelen Kurucu rengi.</li>
 <li><b>Aylık elmas kartı:</b> alınca 30 elmas, sonra 30 gün boyunca her gün girip 5 elmas alırsın (toplam 180). Girmediğin günün elması birikmez. Kendiliğinden yenilenmez.</li>
@@ -555,7 +555,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Diamonds</h2>
 <p>Diamond packs range from 50 to 1,700 diamonds; bigger packs give up to 41% more diamonds for the same money. <b>Your first diamond purchase gives double diamonds.</b></p>
 <p>Diamonds buy VIP Lite days (7 days 90, 15 days 160, 30 days 270) and VIP days (7 days 225, 15 days 400, 30 days 650), and hire the manager. Diamonds never buy game money.</p>
-<p><b>Free diamonds:</b> the daily gift, inviting friends, achievements and the weekly league give diamonds.</p>
+<p><b>Free diamonds:</b> the daily gift, inviting friends, achievements and the weekly league give diamonds. If you miss a day of the daily gift you go back to day 1; it grows each day you come back.</p>
 <h2>Offers</h2>
 <ul><li><b>Starter pack:</b> each company can buy it once. 250 diamonds, 7 days of VIP Lite and the Founder colour, which only comes in this pack.</li>
 <li><b>Monthly diamond card:</b> 30 diamonds right away, then 5 diamonds every day you come in for 30 days (180 in all). Days you skip do not pile up. It never renews.</li>
@@ -846,7 +846,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Almaz</h2>
 <p>Almaz paketləri 50 ilə 1.700 almaz arasındadır; böyük paketlərdə eyni pula 41%-ə qədər çox almaz gəlir. <b>İlk almaz alışında 2 qat almaz</b> gəlir.</p>
 <p>Almazla VIP Lite (7 gün 90, 15 gün 160, 30 gün 270 almaz) və VIP günləri (7 gün 225, 15 gün 400, 30 gün 650 almaz) alınır, müdir tutulur. Almazla oyun pulu alınmır.</p>
-<p><b>Pulsuz almaz:</b> gündəlik hədiyyə, dost dəvəti, nailiyyətlər və həftəlik liqa almaz verir.</p>
+<p><b>Pulsuz almaz:</b> gündəlik hədiyyə, dost dəvəti, nailiyyətlər və həftəlik liqa almaz verir. Gündəlik hədiyyədə bir gün buraxsan 1-ci günə qayıdırsan; hər gün gəldikcə hədiyyə böyüyür.</p>
 <h2>Təkliflər</h2>
 <ul><li><b>Başlanğıc paketi:</b> hər şirkət bir dəfə ala bilər. 250 almaz, 7 gün VIP Lite və yalnız bu paketlə gələn Qurucu rəngi.</li>
 <li><b>Aylıq almaz kartı:</b> alanda 30 almaz, sonra 30 gün hər gün girib 5 almaz alırsan (cəmi 180). Girmədiyin günün almazı yığılmır. Özü yenilənmir.</li>
@@ -1137,7 +1137,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Diamanten</h2>
 <p>Diamantenpakete gibt es von 50 bis 1.700 Diamanten; größere Pakete bringen bis zu 41 % mehr Diamanten fürs gleiche Geld. <b>Dein erster Diamantenkauf bringt doppelte Diamanten.</b></p>
 <p>Mit Diamanten kaufst du VIP-Lite-Tage (7 Tage 90, 15 Tage 160, 30 Tage 270) und VIP-Tage (7 Tage 225, 15 Tage 400, 30 Tage 650) und stellst den Manager ein. Spielgeld gibt es für Diamanten nie.</p>
-<p><b>Gratis Diamanten:</b> das Tagesgeschenk, Einladungen, Erfolge und die Wochenliga bringen Diamanten.</p>
+<p><b>Gratis Diamanten:</b> das Tagesgeschenk, Einladungen, Erfolge und die Wochenliga bringen Diamanten. Verpasst du beim Tagesgeschenk einen Tag, geht es bei Tag 1 los; jeden Tag wächst das Geschenk.</p>
 <h2>Angebote</h2>
 <ul><li><b>Startpaket:</b> jede Firma kann es einmal kaufen. 250 Diamanten, 7 Tage VIP Lite und die Gründer-Farbe, die es nur in diesem Paket gibt.</li>
 <li><b>Monatliche Diamantenkarte:</b> sofort 30 Diamanten, dann 30 Tage lang 5 Diamanten an jedem Tag, an dem du reinschaust (180 insgesamt). Verpasste Tage verfallen. Sie verlängert sich nie.</li>
