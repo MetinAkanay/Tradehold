@@ -111,6 +111,7 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
 .tile{width:46px;height:46px;border-radius:12px;background:var(--bg);display:grid;place-items:center;flex:none}
 .ch b{font:800 16.5px "Nunito",sans-serif;line-height:1.2}
 .cat ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.cat li .plv{margin-left:4px;color:#FFC24B;font-weight:700;white-space:nowrap}
 .cat li{display:flex;align-items:center;gap:8px;background:#1A2744;border-radius:9px;padding:6px 9px;font-size:14.5px;line-height:1.3}
 /* yakın-uzak */
 .nf{display:grid;gap:14px}

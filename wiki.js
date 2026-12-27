@@ -47,6 +47,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <tr><td>Adet fiyatı</td><td>Pahalı</td><td>Ucuz</td></tr><tr><td>Kargo ücreti</td><td>Düşük</td><td>Yüksek</td></tr><tr><td>Varış süresi</td><td>Kısa</td><td>Uzun</td></tr></table></div>
 <p><b>Her ürünün bir ebadı var:</b> mont, bot ya da masa tişörtten çok yer kaplar. Satın alma ekranında "1 adet = 7 birim yer" gibi yazar; depo, araç ve raf bu birimle dolar.</p>
 <p>Mesafe gerçek kilometreye göre ve senin deponun yerine göre hesaplanır. Kimse hem yakından hem ucuza alamaz; kararı sen verirsin.</p>
+<h2>Ürünler ne zaman açılır?</h2>
+<p>Her kategoride 7 ürün var: 5'i baştan açıktır, orta fiyatlı bir ürün Seviye 4'te, en pahalı ürünlerden biri Seviye 8'de açılır. Kilitli ürünleri Tedarik listesinin sonunda soluk görürsün; üstünde kaçıncı seviyede açılacağı yazar. Pahalı ürün daha çok yer kaplar, yani aynı depoyla kazancın benzer kalır; daha az adetle daha çok ciro yaparsın.</p>
 <h2>Araçlar</h2>
 <p>Siparişte malı hangi araçla taşıyacağını seçersin. Büyük araç tek seferde çok mal taşır ama dolu gitmesi gerekir. Başta kargo şirketi taşır; Seviye 8'de araç kiralayabilir, Seviye 11'de kendi aracını alabilirsin (bkz. Araçlar ve garajlar).</p>
 <div class="scroll"><table><tr><th>Araç</th><th>Kapasite</th><th>Açılış</th></tr>
@@ -137,6 +139,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Üretim",`<h1>Üretim</h1>
 <p>Seviye 15'te üretim açılır. Hammaddeyi kendi tesisinde çıkarır, fabrikanda ürüne çevirir ve satarsın. Tedarikçiye bağlı kalmadan kendi zincirini kurar, kâr payını büyütürsün.</p>
 <!--v:pflow-->
+<p>Bazı madenlerden iki farklı hammadde çıkar: tabakhaneden yün, plastik tesisinden kauçuk, kil ocağından cam kumu, çelikhaneden alüminyum, bakır madeninden lityum, gül bahçesinden lavanta. Yer seçerken iller, seçtiğin hammaddenin verimine göre sıralanır.</p>
 <h2>Şu anki zincirler</h2>
 <!--v:chains-->
 <p>Şu an 5 kategoride üretim var. Tesis ve fabrikalar seviye yükseltildikçe daha hızlı üretir. Her üretim bir süre alır ve XP kazandırır.</p>
@@ -338,6 +341,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <tr><td>Unit price</td><td>Higher</td><td>Lower</td></tr><tr><td>Shipping cost</td><td>Lower</td><td>Higher</td></tr><tr><td>Delivery time</td><td>Short</td><td>Long</td></tr></table></div>
 <p><b>Every product has a size:</b> a coat, boots or a table take far more room than a T-shirt. The buying screen shows it, for example "1 piece = 7 room units"; warehouse, vehicle and shelf fill up by these units.</p>
 <p>Distance is calculated in real kilometres from your own warehouse. Nobody can buy both near and cheap; the trade-off is yours.</p>
+<h2>When do products unlock?</h2>
+<p>Every category has 7 products: 5 are open from the start, a mid-priced one unlocks at Level 4 and one of the most expensive at Level 8. Locked products appear dimmed at the end of the Supply list, with the level they unlock at. Expensive products take more room, so the same warehouse earns about the same; you simply make more turnover with fewer pieces.</p>
 <h2>Vehicles</h2>
 <p>You choose the vehicle for each order. Bigger vehicles carry more in one trip but need to travel well loaded. At first a cargo company carries your goods; at Level 8 you can rent vehicles and at Level 11 buy your own (see Vehicles and garages).</p>
 <div class="scroll"><table><tr><th>Vehicle</th><th>Capacity</th><th>Unlock</th></tr>
@@ -428,6 +433,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["Production",`<h1>Production</h1>
 <p>Production opens at level 15. You extract raw materials at your own facility, turn them into products at your factory and sell them. You build your own chain instead of depending on suppliers, and grow your margin.</p>
 <!--v:pflow-->
+<p>Some mines give two different raw materials: wool from the Tannery, rubber from the Plastics Plant, glass sand from the Clay Pit, aluminum from the Steel Mill, lithium from the Copper Mine and lavender from the Rose Garden. When you pick a place, provinces are sorted by the yield of the material you chose.</p>
 <h2>Current chains</h2>
 <!--v:chains-->
 <p>Production is currently available in 5 categories. Facilities and factories produce faster as you upgrade them. Every production run takes some time and earns XP.</p>
@@ -629,6 +635,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <tr><td>Vahid qiyməti</td><td>Baha</td><td>Ucuz</td></tr><tr><td>Yük haqqı</td><td>Aşağı</td><td>Yüksək</td></tr><tr><td>Çatma müddəti</td><td>Qısa</td><td>Uzun</td></tr></table></div>
 <p><b>Hər məhsulun bir ölçüsü var:</b> gödəkçə, çəkmə və ya masa köynəkdən çox yer tutur. Alış ekranında "1 ədəd = 7 vahid yer" kimi yazılır; anbar, nəqliyyat və rəf bu vahidlə dolur.</p>
 <p>Məsafə real kilometrlə və sənin anbarının yerinə görə hesablanır. Heç kim həm yaxından, həm də ucuz ala bilməz; qərar sənindir.</p>
+<h2>Məhsullar nə vaxt açılır?</h2>
+<p>Hər kateqoriyada 7 məhsul var: 5-i əvvəldən açıqdır, orta qiymətli bir məhsul Səviyyə 4-də, ən bahalılardan biri Səviyyə 8-də açılır. Bağlı məhsulları Təchizat siyahısının sonunda solğun görürsən; üstündə hansı səviyyədə açılacağı yazılır. Bahalı məhsul daha çox yer tutur, yəni eyni anbarla qazancın oxşar qalır; daha az ədədlə daha çox dövriyyə edirsən.</p>
 <h2>Nəqliyyat</h2>
 <p>Sifarişdə malı hansı maşınla daşıyacağını seçirsən. Böyük maşın bir dəfəyə çox mal daşıyır, amma dolu getməlidir. Əvvəlcə malını kargo şirkəti daşıyır; Səviyyə 8-də maşın icarəyə götürə, Səviyyə 11-də öz maşınını ala bilərsən (bax: Nəqliyyat və qarajlar).</p>
 <div class="scroll"><table><tr><th>Maşın</th><th>Tutum</th><th>Açılma</th></tr>
@@ -719,6 +727,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["İstehsal",`<h1>İstehsal</h1>
 <p>Səviyyə 15-də istehsal açılır. Xammalı öz müəssisəndə çıxarır, fabrikində məhsula çevirir və satırsan. Təchizatçıdan asılı qalmadan öz zəncirini qurur, qazancını artırırsan.</p>
 <!--v:pflow-->
+<p>Bəzi mədənlərdən iki fərqli xammal çıxır: dəri emalı sexindən yun, plastik zavodundan kauçuk, gil karxanasından şüşə qumu, poladtökmə zavodundan alüminium, mis mədənindən litium, qızılgül bağından lavanda. Yer seçəndə vilayətlər seçdiyin xammalın məhsuldarlığına görə sıralanır.</p>
 <h2>Hazırkı zəncirlər</h2>
 <!--v:chains-->
 <p>Hazırda 5 kateqoriyada istehsal var. Müəssisə və fabriklər səviyyəsi artdıqca daha sürətli istehsal edir. Hər istehsal müəyyən vaxt aparır və XP qazandırır.</p>
@@ -920,6 +929,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <tr><td>Stückpreis</td><td>Höher</td><td>Niedriger</td></tr><tr><td>Transportkosten</td><td>Niedriger</td><td>Höher</td></tr><tr><td>Lieferzeit</td><td>Kurz</td><td>Lang</td></tr></table></div>
 <p><b>Jedes Produkt hat eine Größe:</b> Mantel, Stiefel oder Tisch brauchen viel mehr Platz als ein T-Shirt. Der Einkaufsbildschirm zeigt sie, zum Beispiel "1 Stück = 7 Platzeinheiten"; Lager, Fahrzeug und Regal füllen sich in diesen Einheiten.</p>
 <p>Die Entfernung wird in echten Kilometern ab deinem eigenen Lager berechnet. Niemand kann zugleich nah und günstig kaufen; die Abwägung liegt bei dir.</p>
+<h2>Wann werden Produkte frei?</h2>
+<p>Jede Kategorie hat 7 Produkte: 5 sind von Anfang an frei, ein mittelteures ab Level 4 und eines der teuersten ab Level 8. Gesperrte Produkte stehen blass am Ende der Einkaufsliste, mit dem Level, ab dem sie frei sind. Teure Produkte brauchen mehr Platz, dasselbe Lager bringt also etwa gleich viel ein; du machst nur mit weniger Stück mehr Umsatz.</p>
 <h2>Fahrzeuge</h2>
 <p>Für jede Bestellung wählst du das Fahrzeug. Größere Fahrzeuge transportieren mehr auf einmal, müssen aber gut beladen fahren. Anfangs transportiert eine Spedition deine Ware; ab Level 8 kannst du Fahrzeuge mieten, ab Level 11 eigene kaufen (siehe Fahrzeuge und Garagen).</p>
 <div class="scroll"><table><tr><th>Fahrzeug</th><th>Kapazität</th><th>Freischaltung</th></tr>
@@ -1010,6 +1021,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["Produktion",`<h1>Produktion</h1>
 <p>Ab Level 15 öffnet sich die Produktion. Du gewinnst Rohstoffe in deiner eigenen Anlage, verarbeitest sie in deiner Fabrik zu Produkten und verkaufst sie. So baust du deine eigene Kette auf, statt von Lieferanten abzuhängen, und vergrößerst deine Marge.</p>
 <!--v:pflow-->
+<p>Manche Minen liefern zwei Rohstoffe: Wolle aus der Gerberei, Kautschuk aus dem Kunststoffwerk, Glassand aus der Tongrube, Aluminium aus dem Stahlwerk, Lithium aus der Kupfermine und Lavendel aus dem Rosengarten. Bei der Ortswahl sind die Regionen nach dem Ertrag des gewählten Rohstoffs sortiert.</p>
 <h2>Aktuelle Ketten</h2>
 <!--v:chains-->
 <p>Derzeit gibt es Produktion in 5 Kategorien. Anlagen und Fabriken produzieren schneller, wenn du sie ausbaust. Jeder Produktionslauf dauert eine Weile und bringt XP.</p>
