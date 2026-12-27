@@ -291,7 +291,8 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Bir hata buldum ya da önerim var.</h2><p>Oyundaki destek sohbetinden ya da <a href="support.html">Destek</a> sayfasındaki e-postadan bize ulaş.</p>
 <h2>Başka ülkeden başlarsam dezavantajlı olur muyum?</h2><p>Hayır. Ülkeler eşittir ve sıralama ortak oyun değeriyle yapılır.</p>
 <h2>Kredimi ödeyemezsem ne olur?</h2><p>%10 gecikme cezası eklenir ve 24 saat ek süre verilir. Ayrıntı: Banka bölümü.</p>
-<h2>Üstten çıkan bildirimleri kapatabilir miyim?</h2><p>Evet. Kargo gelince, ilan bitince, araştırma bitince ve banka işlemlerinde üstten kısa bir bildirim iner; aynı türdekiler birleşir. Ayarlar > Bildirimler'den tür tür kapatabilirsin.</p>`]
+<h2>Üstten çıkan bildirimleri kapatabilir miyim?</h2><p>Evet. Kargo gelince, ilan bitince, araştırma bitince ve banka işlemlerinde üstten kısa bir bildirim iner; aynı türdekiler birleşir. Ayarlar > Bildirimler'den tür tür kapatabilirsin.</p>
+<h2>Telefonuma ne sıklıkla bildirim gelir?</h2><p>İşin bitince haber veririz. Yakın zamanda biten işler tek bildirimde birleşir. Oyuna girmedikçe bildirimlerin arası açılır, girince baştan başlar. Gece 23.00-08.00 arası sessizdir; birikenler sabah tek bildirimde gelir. İstediğin türün gece de gelmesini Ayarlar > Bildirimler'deki ay düğmesiyle açabilirsin.</p>`]
 ]};
 
 W.en={side:"Sections",prev:"Previous",next:"Next",s:[
@@ -582,7 +583,8 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>I found a bug or have an idea.</h2><p>Use the in-game support chat or the email on the <a href="support.html">Support</a> page.</p>
 <h2>Am I at a disadvantage if I start in another country?</h2><p>No. The countries are equal and rankings use a common game value.</p>
 <h2>What happens if I can't repay a loan?</h2><p>A 10% late fee is added and you get 24 extra hours. Details: the Bank section.</p>
-<h2>Can I turn off the pop-up notices at the top?</h2><p>Yes. A short notice drops from the top when cargo arrives, a listing ends, research finishes or something happens at the bank; notices of the same kind are merged. You can turn each kind off in Settings > Notifications.</p>`]
+<h2>Can I turn off the pop-up notices at the top?</h2><p>Yes. A short notice drops from the top when cargo arrives, a listing ends, research finishes or something happens at the bank; notices of the same kind are merged. You can turn each kind off in Settings > Notifications.</p>
+<h2>How often will I get phone notifications?</h2><p>We tell you when your work is done. Things that finish close together share one notification. The longer you stay away, the further apart they get; opening the game resets this. Nights from 23:00 to 08:00 are quiet, and whatever piled up arrives in one notification in the morning. The moon switch in Settings > Notifications lets a type through at night.</p>`]
 ]};
 
 W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
@@ -873,7 +875,8 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Xəta tapdım və ya təklifim var.</h2><p>Oyundakı dəstək söhbətindən və ya <a href="support.html">Dəstək</a> səhifəsindəki e-poçtdan bizə yaz.</p>
 <h2>Başqa ölkədən başlasam, dezavantajlı olaram?</h2><p>Xeyr. Ölkələr bərabərdir və reytinq ortaq oyun dəyəri ilə aparılır.</p>
 <h2>Krediti ödəyə bilməsəm nə olar?</h2><p>10% gecikmə cəriməsi əlavə olunur və 24 saat əlavə vaxt verilir. Ətraflı: Bank bölməsi.</p>
-<h2>Yuxarıdan çıxan bildirişləri bağlaya bilərəm?</h2><p>Bəli. Kargo gələndə, elan bitəndə, araşdırma bitəndə və bank əməliyyatlarında yuxarıdan qısa bildiriş enir; eyni növdən olanlar birləşir. Parametrlər > Bildirişlər bölməsindən növbənöv bağlaya bilərsən.</p>`]
+<h2>Yuxarıdan çıxan bildirişləri bağlaya bilərəm?</h2><p>Bəli. Kargo gələndə, elan bitəndə, araşdırma bitəndə və bank əməliyyatlarında yuxarıdan qısa bildiriş enir; eyni növdən olanlar birləşir. Parametrlər > Bildirişlər bölməsindən növbənöv bağlaya bilərsən.</p>
+<h2>Telefonuma nə qədər tez-tez bildiriş gəlir?</h2><p>İşin bitəndə xəbər veririk. Yaxın vaxtda bitən işlər tək bildirişdə birləşir. Oyuna girmədikcə bildirişlərin arası açılır, girəndə yenidən başlayır. Gecə 23.00-08.00 arası sakitdir; yığılanlar səhər tək bildirişdə gəlir. İstədiyin növün gecə də gəlməsini Parametrlər > Bildirişlər bölməsindəki ay düyməsi ilə aça bilərsən.</p>`]
 ]};
 
 W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
@@ -1164,7 +1167,8 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Ich habe einen Fehler gefunden oder eine Idee.</h2><p>Nutze den Support-Chat im Spiel oder die E-Mail auf der <a href="support.html">Support</a>-Seite.</p>
 <h2>Habe ich Nachteile, wenn ich in einem anderen Land starte?</h2><p>Nein. Die Länder sind gleichwertig, und Ranglisten nutzen einen gemeinsamen Spielwert.</p>
 <h2>Was passiert, wenn ich einen Kredit nicht zurückzahlen kann?</h2><p>Es kommen 10 % Verzugsgebühr dazu, und du bekommst 24 Stunden Aufschub. Details: Abschnitt Bank.</p>
-<h2>Kann ich die Hinweise oben ausschalten?</h2><p>Ja. Wenn Ware ankommt, ein Angebot endet, eine Forschung fertig ist oder bei der Bank etwas passiert, erscheint oben kurz ein Hinweis; gleiche Hinweise werden zusammengefasst. Unter Einstellungen > Benachrichtigungen kannst du jede Art einzeln ausschalten.</p>`]
+<h2>Kann ich die Hinweise oben ausschalten?</h2><p>Ja. Wenn Ware ankommt, ein Angebot endet, eine Forschung fertig ist oder bei der Bank etwas passiert, erscheint oben kurz ein Hinweis; gleiche Hinweise werden zusammengefasst. Unter Einstellungen > Benachrichtigungen kannst du jede Art einzeln ausschalten.</p>
+<h2>Wie oft bekomme ich Benachrichtigungen aufs Handy?</h2><p>Wir melden uns, wenn etwas fertig ist. Was kurz nacheinander fertig wird, kommt in einer Benachrichtigung. Je länger du weg bist, desto größer werden die Abstände; sobald du spielst, beginnt es von vorn. Von 23:00 bis 08:00 Uhr ist Ruhe, Gesammeltes kommt morgens in einer Benachrichtigung. Mit dem Mondschalter unter Einstellungen > Benachrichtigungen kommt eine Art auch nachts.</p>`]
 ]};
 
 const side=document.getElementById("side"),main=document.getElementById("main"),sel=document.getElementById("secsel");
