@@ -28,6 +28,7 @@
 <li><b>İşlem defteri:</b> oyun içi her para ve mal hareketi (ne, ne zaman, ne kadar, sonraki bakiye) değiştirilemeyen bir kayıt olarak Google Cloud Logging'e yazılır. Hileyi incelemek, hataları geri almak ve itirazları çözmek için kullanılır.</li>
 <li><b>Misafir hesap yedeği:</b> misafir oynarken, oyunu silip yeniden kurduğunda hesabının kaybolmaması için rastgele bir anahtar ve oyun hesabı kimliğin telefonun kendi şifreli yedeğinde (Android'de Google Block Store, iPhone'da anahtar zinciri) saklanır; sunucuda sadece anahtarın özeti tutulur. Kişisel bilgi içermez. Hesabını Google ya da Apple'a bağlarsan gerek kalmaz.</li>
 <li><b>Destek yazışmaları:</b> oyun içi destek sohbetine yazdığın mesajlar.</li>
+<li><b>Test dönemi kayıtları (yalnızca yayından önceki test):</b> testçi olarak oynadığın günler, o günkü işlem sayısı, yazdığın geri bildirimler (açık olan ekranın adı ve uygulama sürümüyle birlikte) ve testçi ödülünü yayından sonra aynı hesaba verebilmek için Google hesabının kimlik numarası. E-posta adresini yalnızca seni teste davet etmek için kullanırız.</li>
 <li><b>Cihaz kimliğinin özeti (hile önleme):</b> Android'de ANDROID_ID değerinin, iPhone'da ise uygulamanın telefonun güvenli anahtar zincirinde (Keychain) sakladığı rastgele kimliğin geri çevrilemez bir özeti (SHA-256). Kimliğin kendisini saklamayız. Ayrıntı 4. maddede.</li>
 <li><b>Cihaz bütünlüğü doğrulaması:</b> Firebase App Check, Google Play Integrity ve Apple App Attest aracılığıyla, isteğin değiştirilmemiş resmi uygulamadan ve gerçek bir cihazdan geldiği doğrulanır.</li>
 <li><b>Teknik kayıtlar:</b> çökme ve hata raporları (Firebase Crashlytics: cihaz modeli, işletim sistemi sürümü, hata anındaki teknik bilgiler, Crashlytics kurulum kimliği) ve sunucu istek kayıtları (IP adresi, zaman, istek türü).</li>
@@ -76,6 +77,7 @@
 <li>Cihaz kimliği özeti ve hesap kapatma kayıtları: oyunun güvenliği için, hesap silinse de en fazla 12 ay.</li>
 <li>İşlem defteri kayıtları: en fazla 12 ay, sonra kendiliğinden silinir.</li>
 <li>Destek yazışmaları: son mesajdan itibaren en fazla 12 ay.</li>
+<li>Test dönemi kayıtları: en fazla 12 ay; hesabını silince hemen silinir. Davet için aldığımız e-posta adreslerini test bitince sileriz.</li>
 <li>Sunucu istek kayıtları: en fazla 30 gün. Çökme raporları: en fazla 90 gün.</li>
 <li>Kullanım istatistikleri (Firebase Analytics): ayrıntılı olay kayıtları en fazla 2 ay, sonra kendiliğinden silinir. Raporlardaki toplu ve kimliksiz sayılar (ör. günlük oyuncu sayısı) daha uzun kalabilir.</li>
 </ul>
@@ -112,6 +114,7 @@
 <li><b>Game data:</b> company name, display name, player code, the country, province and district you choose at sign-up (no GPS or location services), in-game money, stock, buildings, listings, shipments and in-game transaction history.</li>
 <li><b>Transaction ledger:</b> every in-game money and item movement (what, when, how much, resulting balance) is written as a tamper-proof record to Google Cloud Logging, used to investigate cheating, reverse errors and resolve disputes.</li>
 <li><b>Support messages</b> you send through the in-game support chat.</li>
+<li><b>Test period records (only during the test before launch):</b> the days you played as a tester, the number of actions on each day, the feedback you wrote (with the name of the open screen and the app version) and your Google account ID number, so that a tester reward can be given to the same account after launch. We use your email address only to invite you to the test.</li>
 <li><b>A hash of your device ID (anti-cheat):</b> a one-way SHA-256 hash of ANDROID_ID on Android, or on iPhone of a random ID the app keeps in the device Keychain. We do not store the ID itself. See section 4.</li>
 <li><b>Device integrity checks:</b> Firebase App Check with Google Play Integrity and Apple App Attest confirm that requests come from the genuine app on a real device.</li>
 <li><b>Technical logs:</b> crash reports (Firebase Crashlytics: device model, OS version, technical state at the time of the crash, Crashlytics installation ID) and server request logs (IP address, time, request type).</li>
@@ -153,6 +156,7 @@
 <li>Device ID hash and account closure records: up to 12 months, even after account deletion, for game security.</li>
 <li>Transaction ledger records: up to 12 months, then removed automatically.</li>
 <li>Support messages: up to 12 months after the last message.</li>
+<li>Test period records: up to 12 months; deleted immediately when you delete your account. Email addresses collected for invitations are deleted when the test ends.</li>
 <li>Server request logs: up to 30 days. Crash reports: up to 90 days.</li>
 <li>Usage statistics (Firebase Analytics): detailed event records for up to 2 months, then removed automatically. Aggregated, non-identifying figures in reports (e.g. daily player counts) may be kept longer.</li>
 </ul>
@@ -190,6 +194,7 @@
 <li><b>Oyun məlumatları:</b> şirkət adı, görünən ad, oyunçu kodu, qeydiyyat zamanı seçdiyiniz ölkə, vilayət və rayon (GPS və ya məkan xidmətləri istifadə olunmur), oyundaxili pul, ehtiyat, binalar, elanlar, daşımalar və oyundaxili əməliyyat tarixçəsi.</li>
 <li><b>Əməliyyat dəftəri:</b> oyundaxili hər pul və əşya hərəkəti (nə, nə vaxt, nə qədər, yaranan balans) Google Cloud Logging-ə dəyişdirilə bilməyən qeyd kimi yazılır; fırıldaqçılığı araşdırmaq, səhvləri geri qaytarmaq və mübahisələri həll etmək üçün istifadə olunur.</li>
 <li>Oyundaxili dəstək söhbəti vasitəsilə göndərdiyiniz <b>dəstək mesajları</b>.</li>
+<li><b>Test dövrü qeydləri (yalnız yayımdan əvvəlki test zamanı):</b> testçi kimi oynadığınız günlər, həmin gün etdiyiniz əməliyyatların sayı, yazdığınız rəylər (açıq olan ekranın adı və tətbiq versiyası ilə birlikdə) və testçi mükafatını yayımdan sonra eyni hesaba verə bilmək üçün Google hesabınızın identifikasiya nömrəsi. E-poçt ünvanınızı yalnız sizi testə dəvət etmək üçün istifadə edirik.</li>
 <li><b>Cihaz identifikatorunuzun heşi (fırıldaqçılığa qarşı):</b> Android-də ANDROID_ID-nin, iPhone-da isə tətbiqin cihazın Keychain-ində saxladığı təsadüfi identifikatorun birtərəfli SHA-256 heşi. İdentifikatorun özünü saxlamırıq. 4-cü bölməyə baxın.</li>
 <li><b>Cihaz bütövlüyü yoxlamaları:</b> Firebase App Check, Google Play Integrity və Apple App Attest ilə sorğuların real cihazdakı orijinal tətbiqdən gəldiyini təsdiqləyir.</li>
 <li><b>Texniki qeydlər:</b> çökmə hesabatları (Firebase Crashlytics: cihaz modeli, əməliyyat sistemi versiyası, çökmə anındakı texniki vəziyyət, Crashlytics quraşdırma identifikatoru) və server sorğu qeydləri (IP ünvanı, vaxt, sorğu növü).</li>
@@ -231,6 +236,7 @@
 <li>Cihaz identifikatoru heşi və hesab bağlama qeydləri: oyun təhlükəsizliyi üçün hesab silindikdən sonra da 12 aya qədər.</li>
 <li>Əməliyyat dəftəri qeydləri: 12 aya qədər, sonra avtomatik silinir.</li>
 <li>Dəstək mesajları: son mesajdan sonra 12 aya qədər.</li>
+<li>Test dövrü qeydləri: 12 aya qədər; hesabınızı sildikdə dərhal silinir. Dəvət üçün aldığımız e-poçt ünvanları test bitəndə silinir.</li>
 <li>Server sorğu qeydləri: 30 günə qədər. Çökmə hesabatları: 90 günə qədər.</li>
 <li>İstifadə statistikası (Firebase Analytics): ətraflı hadisə qeydləri 2 aya qədər, sonra avtomatik silinir. Hesabatlardakı ümumiləşdirilmiş, şəxsi müəyyən etməyən rəqəmlər (məs. gündəlik oyunçu sayı) daha uzun saxlanıla bilər.</li>
 </ul>
@@ -268,6 +274,7 @@
 <li><b>Spieldaten:</b> Firmenname, Anzeigename, Spielercode, das bei der Registrierung gewählte Land, die Provinz und der Bezirk (kein GPS, keine Standortdienste), Spielgeld, Lagerbestand, Gebäude, Angebote, Lieferungen und der Verlauf der Transaktionen im Spiel.</li>
 <li><b>Transaktionsprotokoll:</b> jede Bewegung von Spielgeld und Gegenständen (was, wann, wie viel, neuer Kontostand) wird als manipulationssicherer Eintrag in Google Cloud Logging gespeichert und dient dazu, Betrug aufzuklären, Fehler rückgängig zu machen und Streitfälle zu klären.</li>
 <li><b>Support-Nachrichten</b>, die du über den Support-Chat im Spiel sendest.</li>
+<li><b>Aufzeichnungen der Testphase (nur während des Tests vor der Veröffentlichung):</b> die Tage, an denen du als Tester gespielt hast, die Anzahl deiner Aktionen an diesen Tagen, dein geschriebenes Feedback (mit dem Namen des geöffneten Bildschirms und der App-Version) und die ID-Nummer deines Google-Kontos, damit eine Testerbelohnung nach der Veröffentlichung demselben Konto gegeben werden kann. Deine E-Mail-Adresse verwenden wir nur, um dich zum Test einzuladen.</li>
 <li><b>Ein Hash deiner Geräte-ID (Betrugsschutz):</b> ein nicht umkehrbarer SHA-256-Hash der ANDROID_ID auf Android bzw. auf dem iPhone einer zufälligen ID, die die App im Schlüsselbund (Keychain) des Geräts speichert. Die ID selbst speichern wir nicht. Siehe Abschnitt 4.</li>
 <li><b>Geräteintegritätsprüfungen:</b> Firebase App Check mit Google Play Integrity und Apple App Attest bestätigt, dass Anfragen von der echten App auf einem echten Gerät stammen.</li>
 <li><b>Technische Protokolle:</b> Absturzberichte (Firebase Crashlytics: Gerätemodell, Betriebssystemversion, technischer Zustand zum Zeitpunkt des Absturzes, Crashlytics-Installations-ID) und Server-Anfrageprotokolle (IP-Adresse, Zeitpunkt, Art der Anfrage).</li>
@@ -309,6 +316,7 @@
 <li>Hash der Geräte-ID und Einträge über Kontoschließungen: bis zu 12 Monate, auch nach der Kontolöschung, zur Sicherheit des Spiels.</li>
 <li>Einträge im Transaktionsprotokoll: bis zu 12 Monate, dann automatisch entfernt.</li>
 <li>Support-Nachrichten: bis zu 12 Monate nach der letzten Nachricht.</li>
+<li>Aufzeichnungen der Testphase: bis zu 12 Monate; sie werden sofort gelöscht, wenn du dein Konto löschst. Für Einladungen erhaltene E-Mail-Adressen löschen wir nach Ende des Tests.</li>
 <li>Server-Anfrageprotokolle: bis zu 30 Tage. Absturzberichte: bis zu 90 Tage.</li>
 <li>Nutzungsstatistiken (Firebase Analytics): detaillierte Ereignisdaten bis zu 2 Monate, dann automatisch entfernt. Zusammengefasste, nicht identifizierende Zahlen in Berichten (z. B. tägliche Spielerzahlen) können länger aufbewahrt werden.</li>
 </ul>
