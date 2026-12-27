@@ -171,7 +171,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 ["Döviz",`<h1>Döviz</h1>
 <p>TL, Euro, Sterlin ve Manat oyunda birbirine yakın değerlerdedir (gerçek hayattaki kurlar değil). Kurlar canlıdır: zamanla ve oyuncuların alış-satışıyla oynar, bazen biri diğerini geçer, ama hep ortalama bir değer çevresinde kalır.</p>
 <ul><li>Banka ekranındaki Döviz bölümünde her paranın senin paranla grafiğini görürsün.</li>
-<li>Para bozdururken küçük bir alış-satış farkı vardır. Çok büyük tutarları kısa sürede bozdurmak ek fark doğurur.</li>
+<li>Para bozdururken %1,5 kesinti olur; gelişim ağacındaki Döviz anlaşması bunu %0,9'a kadar indirir. Çok büyük tutarları kısa sürede bozdurmak ek fark doğurur.</li>
 <li>Çok alınan para değer kazanır, çok satılan değer kaybeder. Etkiyi tek kişinin tutarı değil, o paranın toplam hacmi içindeki payı belirler.</li>
 <li>Kurların nereye gideceğini kimse önceden bilemez; hesap sunucuda yapılır.</li></ul>
 <div class="tip">Döviz bekletmek bazen kazandırabilir, ama ticaret her zaman daha kârlıdır.</div>`],
@@ -462,7 +462,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 ["Currency exchange",`<h1>Currency exchange</h1>
 <p>In the game, the lira, euro, pound and manat have values close to each other (not real-world rates). Rates are live: they move over time and with players' buying and selling, sometimes one overtakes another, but they always stay around an average value.</p>
 <ul><li>The Exchange section of the Bank screen shows a chart of every currency against yours.</li>
-<li>Exchanging has a small buy-sell spread. Exchanging very large amounts in a short time adds an extra spread.</li>
+<li>Exchanging costs a 1.5% fee; Currency deal in the tech tree lowers it to 0.9%. Exchanging very large amounts in a short time adds an extra spread.</li>
 <li>A currency that is bought a lot gains value; one that is sold a lot loses value. What counts is the share of that currency's total volume, not one person's amount.</li>
 <li>No one can know in advance where rates will go; they are calculated on the server.</li></ul>
 <div class="tip">Holding currency can sometimes pay off, but trading is always more profitable.</div>`],
@@ -753,7 +753,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 ["Valyuta",`<h1>Valyuta</h1>
 <p>Oyunda lirə, avro, funt və manat bir-birinə yaxın dəyərlərdədir (real məzənnələr deyil). Məzənnələr canlıdır: zamanla və oyunçuların alış-satışı ilə dəyişir, bəzən biri digərini keçir, amma həmişə orta dəyər ətrafında qalır.</p>
 <ul><li>Bank ekranının Valyuta bölməsində hər pulun sənin pulunla qrafikini görürsən.</li>
-<li>Pul dəyişəndə kiçik alış-satış fərqi var. Çox böyük məbləğləri qısa müddətdə dəyişmək əlavə fərq yaradır.</li>
+<li>Pul dəyişəndə 1,5% kəsinti olur; inkişaf ağacındakı Valyuta razılaşması bunu 0,9%-ə qədər azaldır. Çox böyük məbləğləri qısa müddətdə dəyişmək əlavə fərq yaradır.</li>
 <li>Çox alınan pul dəyər qazanır, çox satılan dəyər itirir. Təsiri bir nəfərin məbləği deyil, o pulun ümumi həcmindəki payı müəyyən edir.</li>
 <li>Məzənnələrin hara gedəcəyini heç kim əvvəlcədən bilə bilməz; hesablama serverdə aparılır.</li></ul>
 <div class="tip">Valyuta saxlamaq bəzən qazandıra bilər, amma ticarət həmişə daha gəlirlidir.</div>`],
@@ -1044,7 +1044,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 ["Devisen",`<h1>Devisen</h1>
 <p>Im Spiel liegen Lira, Euro, Pfund und Manat nah beieinander (keine echten Kurse). Die Kurse sind live: Sie bewegen sich mit der Zeit und durch Käufe und Verkäufe der Spieler, manchmal überholt eine Währung die andere, aber sie bleiben stets um einen Mittelwert.</p>
 <ul><li>Im Bereich Devisen des Bank-Bildschirms siehst du für jede Währung ein Diagramm gegenüber deiner.</li>
-<li>Beim Umtausch gibt es eine kleine Spanne zwischen An- und Verkauf. Sehr große Beträge in kurzer Zeit kosten zusätzlich.</li>
+<li>Beim Umtausch fallen 1,5 % Gebühr an; der Devisenvertrag im Technologiebaum senkt sie auf 0,9 %. Sehr große Beträge in kurzer Zeit kosten zusätzlich.</li>
 <li>Viel gekaufte Währungen gewinnen an Wert, viel verkaufte verlieren. Entscheidend ist der Anteil am Gesamtvolumen dieser Währung, nicht der Betrag einer Person.</li>
 <li>Niemand kann vorher wissen, wohin die Kurse gehen; berechnet wird auf dem Server.</li></ul>
 <div class="tip">Devisen zu halten kann sich manchmal lohnen, aber Handel ist immer profitabler.</div>`],
