@@ -216,17 +216,21 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Seçim ekranı</h2>
 <p>Önce küçük düğmelerle kargo şirketi, kiralık araç ya da kendi aracın arasından seçersin; seçince altında km, günlük kira ve yakıt gibi ham bilgiler çıkar. Henüz açmadığın seçenekler soluk ve kilitli görünür.</p>`],
 ["Sıralama",`<h1>Sıralama</h1>
-<p>Dört sıralama vardır: dünya zenginlik, dünya seviye, ülke zenginlik ve ülke seviye. Ana sıralama dünya zenginliğidir.</p>
+<p>Ekranın üstünde dört sekme var: <b>Lig</b>, <b>Bu hafta</b> (haftalık kâr, kategorin), <b>Dünya</b> (zenginlik, seviye) ve <b>ülken</b> (aylık kâr, ihracat, zenginlik, seviye). Ortada ilk 10, sağda 11. sıradan sonrası durur; elmas ödülü her tüccarın kendi satırında yazar.</p>
 <p>Zenginlik, net varlığındır: nakit paran, depodaki, yoldaki ve satıştaki malın, araçların, depoların ve dükkanların. Farklı paralar ortak oyun değeriyle karşılaştırılır, böylece hangi ülkeden oynadığın sıranı değiştirmez.</p>
 <div class="tip">Her sıralamada ilk 100 tüccar görünür.</div>
 <p>Ekran önce <b>Sana yakın</b> listesini açar: senin sıran, hemen üstündeki ve altındaki tüccarlar ve bir üst sıraya ne kadar kaldığı. <b>İlk 100</b> düğmesi zirveyi gösterir. Haftalık kârda hafta dönerken yaptığın satış yeni haftaya yazılır, geçen haftanın ödülü kaybolmaz.</p>
 <h2>Haftalık lig</h2>
-<p>Yeni sürümle gelir. 3. seviyeden sonra haftanın ilk satışını yapınca kendiliğinden 20 kişilik bir gruba girersin. Puanın o haftaki ticaret kârındır; kredi ve ödüller sayılmaz, oyun kapalıyken olan satışların sayılır.</p>
+<p>Yeni sürümle gelir. 3. seviyeden sonra haftanın ilk satışını yapınca kendiliğinden bir gruba girersin (çoğunlukla 20 tüccar). Puanın o haftaki ticaret kârındır; kredi ve ödüller sayılmaz, oyun kapalıyken olan satışların sayılır.</p>
 <p>Hafta pazartesi 00.00'da (UTC) döner. İlk 5 bir üst lige çıkar, üst liglerde son 5 bir alta düşer, ortadakiler ligde kalır. Eksik grupta bu sayılar orantılı azalır, grup yarısından azsa kimse düşmez. Oynamadığın hafta ligin değişmez.</p>
 <p>10 lig var: Mahalle, İlçe, Şehir, Bölge, Ülke, Kıta, Dünya, Usta, Efsane, Zirve. En alt ligde birinci 12, 2-3. sıra 8, 4-5. sıra 5 elmas kazanır; her üst ligde 2 elmas artar. Haftanın ilk girişinde sonucunu görürsün, eski haftaların <b>Lig geçmişi</b>nde durur. </p>
-<p><b>Rakiplerin:</b> İkinci ligden itibaren, ligde yeterince tüccar olunca senin kadar sık oynayanlarla aynı gruba düşersin. Son 14 günde kaç gün ve kaç ayrı saatte oynadığına, ne kadar işlem yaptığına bakılır. Harcanan paraya bakılmaz.</p>
+<p><b>Rakiplerin:</b> Grubundaki tüccarlar seviyesi sana en yakın olanlardır: önce aranızda en çok 1 seviye fark olanlara, sonra senin kadar sık oynayanlara bakılır. Yakınında yeterince tüccar yoksa aralık biraz açılır, ama bir grupta seviye farkı girişte 25. seviyeye kadar 2-3'ü, 40. seviyede 4'ü, hiçbir zaman da 10'u geçmez. Bu yüzden grup 20'den az olabilir. 5 kişiden az kalan grup perşembe ve cumartesi en yakın gruba eklenir. Yakın seviyede hiç rakibin çıkmazsa ligin değişmez, kâr ettiysen 5 elmas alırsın. Harcanan paraya bakılmaz.</p>
 <p><b>Geç giriş:</b> Yeni giriş cuma bitince (UTC) kapanır, hafta sonu ilk satışını yapan pazartesiyi bekler. Perşembeden itibaren giren o hafta alt lige düşmez, ama iyi oynarsa çıkabilir.</p>
-<p><b>Haftalık kâr sıralaması</b> ligden ayrıdır, bütün tüccarlar arasındadır ve elmas verir: birinci 70, 2-3. sıra 45, 4-10. sıra 25, 11-100. sıra 8. Diğer sıralamaların ödülü yoktur.</p>`],
+<p><b>Haftalık kâr sıralaması</b> ligden ayrıdır, bütün tüccarlar arasındadır ve elmas verir: birinci 70, 2-3. sıra 45, 4-10. sıra 25, 11-100. sıra 8.</p>
+<h2>Aylık kâr ve ihracat</h2>
+<p>Her ülkenin iki aylık sıralaması var. <b>Aylık kâr</b>, o ayki ticaret kârındır. <b>İhracat</b>, kendi ülken dışındaki müşterilere yaptığın satıştır; oyunculara satış ve maliyetin altında satış sayılmaz.</p>
+<p>İkisi de aynı ödülü verir: birinci 160, ikinci 100, üçüncü 55, 4-10. sıra 25, 11-50. sıra 10, 51-100. sıra 5 elmas. Ödül, o ay ülkende sıralamaya giren tüccarların en üstteki %10'una verilir (en az birinciye). Aynı telefondaki hesaplardan yalnız en üstteki kazanır. Ay, ayın 1'inde 00.00'da (UTC) biter, elmas kendiliğinden gelir.</p>
+<p>Kategori, zenginlik ve seviye sıralamalarının ödülü yoktur.</p>`],
 ["Davet ve paylaşım",`<h1>Davet ve paylaşım</h1>
 <h2>Arkadaş daveti</h2>
 <p>Davet kodun oyuncu ID'ndir. Arkadaşın kayıt olurken isteğe bağlı Davet kodu alanına senin ID'ni yazar. Oyundan paylaştığın davet bağlantısı bir sayfa açar: Android'de bu sayfadan oyunu kuranın kodu kendiliğinden gelir, iPhone'da kodu kopyalayıp yapıştırmak yeterlidir.</p>
@@ -268,7 +272,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <h2>Teklifler</h2>
 <ul><li><b>Başlangıç paketi:</b> her şirket bir kez alabilir. 250 elmas, 7 gün VIP Lite ve sadece bu paketle gelen Kurucu rengi.</li>
 <li><b>Aylık elmas kartı:</b> alınca 30 elmas, sonra 30 gün boyunca her gün girip 5 elmas alırsın (toplam 180). Girmediğin günün elması birikmez. Kendiliğinden yenilenmez.</li>
-<li><b>Sezon kartı:</b> sezon takvim ayıdır. Görev ödülü aldıkça puan gelir (günlük ve rehber görevi 1, haftalık görev 3). Üst sıradaki küçük elmas ödülleri herkese açıktır; kartı alan alt sıradaki elmasları, 3 gün VIP Lite'ı ve son adımda Sezon rengini de alır. Ay bitince puan sıfırlanır; kazanıp almadığın ödüller ilk girişinde kendiliğinden verilir.</li></ul>
+<li><b>Sezon kartı:</b> sezon takvim ayıdır. Görev ödülü aldıkça puan gelir (günlük ve rehber görevi 1, haftalık görev 3). Üst sıradaki ödüller herkese açıktır ve eşit aralıklıdır: iki ödül arasında en çok 2 boş basamak olur; kartı alan alt sıradaki elmasları, 3 gün VIP Lite'ı ve son adımda Sezon rengini de alır. Ay bitince puan sıfırlanır; kazanıp almadığın ödüller ilk girişinde kendiliğinden verilir.</li></ul>
 <h2>Görünüm</h2>
 <p>Şirket adının rengini değiştirir: üst çubukta ve haftalık ligde herkes görür. Altın, Zümrüt, Yakut, Safir ve Ametist 200'er elmastır; Kurucu ve Sezon renkleri satılmaz. Sadece görünüştür, oyuna hiçbir etkisi yoktur. Her kartın köşesindeki <b>?</b> kartı çevirir ve ne olduğunu yazar.</p>
 <p>Abonelik ve satın alma kuralları <a href="terms.html#abonelik">Kullanım Koşulları</a> sayfasında.</p>`],
@@ -508,17 +512,21 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Choosing transport</h2>
 <p>First you pick carrier, rented vehicle or your own vehicle with small buttons; then the raw details appear below, such as km, daily rent and fuel. Options you haven't unlocked yet look faded and locked.</p>`],
 ["Leaderboards",`<h1>Leaderboards</h1>
-<p>There are four leaderboards: world wealth, world level, country wealth and country level. The main one is world wealth.</p>
+<p>There are four tabs at the top: <b>League</b>, <b>This week</b> (weekly profit, your category), <b>World</b> (wealth, level) and <b>your country</b> (monthly profit, exports, wealth, level). The top 10 are in the middle, 11th and below on the right; each trader's diamond reward is on their own row.</p>
 <p>Wealth is your net worth: your cash, your goods in warehouses, on the road and on sale, your vehicles, warehouses and shops. Different currencies are compared by a common game value, so the country you play from does not change your rank.</p>
 <div class="tip">Each leaderboard shows the top 100 traders.</div>
 <p>The screen opens with <b>Near you</b>: your rank, the traders right above and below you, and how much is left to the next rank. <b>Top 100</b> shows the leaders. Sales made while the week turns over count for the new week, and last week's reward is not lost.</p>
 <h2>Weekly league</h2>
-<p>Comes with the next version. From level 3, your first sale of the week puts you in a group of 20 traders automatically. Your score is that week's trading profit; loans and rewards do not count, sales made while the game is closed do.</p>
+<p>Comes with the next version. From level 3, your first sale of the week puts you in a group automatically (usually 20 traders). Your score is that week's trading profit; loans and rewards do not count, sales made while the game is closed do.</p>
 <p>The week turns on Monday at 00:00 UTC. The top 5 move up a league, in higher leagues the bottom 5 move down, the rest stay. In smaller groups these numbers shrink in proportion, and nobody moves down if the group is less than half full. Weeks you do not play change nothing.</p>
 <p>There are 10 leagues: Street, Town, City, Region, National, Continental, World, Master, Legend, Summit. In the lowest league first place earns 12 diamonds, 2nd-3rd earn 8, 4th-5th earn 5; every higher league adds 2. Your result appears on your first visit of the new week and older weeks stay in your <b>League history</b>. </p>
-<p><b>Your rivals:</b> From the second league on, once a league has enough traders, you are grouped with traders who play as often as you. We look at how many days and different hours you played in the last 14 days and how many actions you made. Money spent does not count.</p>
+<p><b>Your rivals:</b> Your group is made of the traders closest to your level: first those at most 1 level apart, then those who play as often as you. If there are not enough traders near you the range opens a little, but the level gap in a group at entry never passes 2-3 up to level 25, 4 at level 40, and 10 at any level. So a group can have fewer than 20 traders. Groups with fewer than 5 are joined to the nearest group on Thursday and Saturday. If nobody near your level turns up, your league stays the same and you get 5 diamonds if you made a profit. Money spent does not count.</p>
 <p><b>Joining late:</b> New entries close when Friday ends (UTC); if your first sale is on the weekend you wait for Monday. If you join from Thursday on you cannot drop that week, but you can still move up.</p>
-<p><b>The weekly profit ranking</b> is separate from the league and covers all traders. It pays diamonds: 1st 70, 2nd-3rd 45, 4th-10th 25, 11th-100th 8. The other rankings have no reward.</p>`],
+<p><b>The weekly profit ranking</b> is separate from the league and covers all traders. It pays diamonds: 1st 70, 2nd-3rd 45, 4th-10th 25, 11th-100th 8.</p>
+<h2>Monthly profit and exports</h2>
+<p>Every country has two monthly rankings. <b>Monthly profit</b> is your trading profit that month. <b>Exports</b> are your sales to customers outside your home country; sales to players and sales below cost do not count.</p>
+<p>Both pay the same: 1st 160, 2nd 100, 3rd 55, 4th-10th 25, 11th-50th 10, 51st-100th 5 diamonds. Rewards go to the top 10% of the traders ranked in your country that month (always at least the first). Of several accounts on one phone only the highest wins. The month ends on the 1st at 00:00 UTC and the diamonds arrive by themselves.</p>
+<p>Category, wealth and level rankings have no reward.</p>`],
 ["Invites and sharing",`<h1>Invites and sharing</h1>
 <h2>Invite a friend</h2>
 <p>Your invite code is your player ID. When signing up, your friend enters your ID in the optional Invite code field. The invite link you share from the game opens a page: on Android the code is filled in automatically when the game is installed from that page; on iPhone just copy and paste the code.</p>
@@ -560,7 +568,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <h2>Offers</h2>
 <ul><li><b>Starter pack:</b> each company can buy it once. 250 diamonds, 7 days of VIP Lite and the Founder colour, which only comes in this pack.</li>
 <li><b>Monthly diamond card:</b> 30 diamonds right away, then 5 diamonds every day you come in for 30 days (180 in all). Days you skip do not pile up. It never renews.</li>
-<li><b>Season card:</b> a season is a calendar month. Claiming quest rewards earns points (daily and guide quests 1, weekly quests 3). The small diamond rewards on the top row are open to everyone; with the card you also get the bottom row's diamonds, 3 days of VIP Lite and, at the last step, the Season colour. Points reset when the month ends; rewards you earned but did not claim are given on your next visit.</li></ul>
+<li><b>Season card:</b> a season is a calendar month. Claiming quest rewards earns points (daily and guide quests 1, weekly quests 3). The rewards on the top row are open to everyone and evenly spaced, with at most 2 empty steps between two rewards; with the card you also get the bottom row's diamonds, 3 days of VIP Lite and, at the last step, the Season colour. Points reset when the month ends; rewards you earned but did not claim are given on your next visit.</li></ul>
 <h2>Looks</h2>
 <p>Changes the colour of your company name: everyone sees it on the top bar and in the weekly league. Gold, Emerald, Ruby, Sapphire and Amethyst cost 200 diamonds each; the Founder and Season colours are not sold. Looks only, they change nothing in play. The <b>?</b> on each card turns it over and tells you what it is.</p>
 <p>Subscription and purchase rules are on the <a href="terms.html#abonelik">Terms of Use</a> page.</p>`],
@@ -800,17 +808,21 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Seçim ekranı</h2>
 <p>Əvvəlcə kiçik düymələrlə kargo şirkəti, icarə maşını və ya öz nəqliyyatın arasında seçirsən; seçəndə altında km, günlük icarə və yanacaq kimi xam məlumatlar çıxır. Hələ açmadığın seçimlər solğun və kilidli görünür.</p>`],
 ["Reytinq",`<h1>Reytinq</h1>
-<p>Dörd reytinq var: dünya sərvəti, dünya səviyyəsi, ölkə sərvəti və ölkə səviyyəsi. Əsas reytinq dünya sərvətidir.</p>
+<p>Ekranın üstündə dörd bölmə var: <b>Liqa</b>, <b>Bu həftə</b> (həftəlik gəlir, kateqoriyan), <b>Dünya</b> (sərvət, səviyyə) və <b>ölkən</b> (aylıq gəlir, ixracat, sərvət, səviyyə). Ortada ilk 10, sağda 11-ci yerdən sonrası durur; almaz mükafatı hər tacirin öz sətrində yazılır.</p>
 <p>Sərvət xalis aktivlərindir: nağd pulun, anbardakı, yoldakı və satışdakı malın, nəqliyyatın, anbarların və mağazaların. Fərqli pullar ortaq oyun dəyəri ilə müqayisə olunur, beləliklə hansı ölkədən oynadığın yerini dəyişmir.</p>
 <div class="tip">Hər reytinqdə ilk 100 tacir görünür.</div>
 <p>Ekran əvvəl <b>Sənə yaxın</b> siyahısını açır: sənin yerin, dərhal üstündəki və altındakı tacirlər və bir üst yerə nə qədər qaldığı. <b>İlk 100</b> düyməsi zirvəni göstərir. Həftə dəyişərkən etdiyin satış yeni həftəyə yazılır, keçən həftənin mükafatı itmir.</p>
 <h2>Həftəlik liqa</h2>
-<p>Yeni versiya ilə gəlir. 3. səviyyədən sonra həftənin ilk satışını edəndə özü 20 nəfərlik bir qrupa girirsən. Xalın həmin həftəki ticarət mənfəətindir; kredit və mükafatlar sayılmır, oyun bağlı olanda edilən satışlar sayılır.</p>
+<p>Yeni versiya ilə gəlir. 3. səviyyədən sonra həftənin ilk satışını edəndə özü bir qrupa girirsən (çox vaxt 20 tacir). Xalın həmin həftəki ticarət mənfəətindir; kredit və mükafatlar sayılmır, oyun bağlı olanda edilən satışlar sayılır.</p>
 <p>Həftə bazar ertəsi 00:00-da (UTC) dəyişir. İlk 5 üst liqaya qalxır, üst liqalarda son 5 bir alta düşür, ortadakılar liqada qalır. Natamam qrupda bu saylar mütənasib azalır, qrup yarıdan azdırsa heç kim düşmür. Oynamadığın həftə liqan dəyişmir.</p>
 <p>10 liqa var: Məhəllə, Rayon, Şəhər, Bölgə, Ölkə, Qitə, Dünya, Usta, Əfsanə, Zirvə. Ən aşağı liqada birinci 12, 2-3-cü yer 8, 4-5-ci yer 5 almaz qazanır; hər üst liqada 2 almaz artır. Yeni həftənin ilk girişində nəticəni görürsən, köhnə həftələr <b>Liqa tarixçəsi</b>ndə qalır. </p>
-<p><b>Rəqiblərin:</b> İkinci liqadan başlayaraq, liqada kifayət qədər tacir olanda sənin qədər tez-tez oynayanlarla eyni qrupa düşürsən. Son 14 gündə neçə gün və neçə ayrı saatda oynadığına, nə qədər əməliyyat etdiyinə baxılır. Xərclənən pula baxılmır.</p>
+<p><b>Rəqiblərin:</b> Qrupundakı tacirlər səviyyəsi sənə ən yaxın olanlardır: əvvəl aranızda ən çox 1 səviyyə fərq olanlara, sonra sənin qədər tez-tez oynayanlara baxılır. Yaxınında kifayət qədər tacir yoxdursa aralıq bir az açılır, amma qrupda səviyyə fərqi girişdə 25-ci səviyyəyə qədər 2-3-ü, 40-cı səviyyədə 4-ü, heç vaxt da 10-u keçmir. Buna görə qrup 20-dən az ola bilər. 5 nəfərdən az qalan qrup cümə axşamı və şənbə ən yaxın qrupa əlavə olunur. Yaxın səviyyədə heç rəqibin çıxmasa liqan dəyişmir, mənfəət etmisənsə 5 almaz alırsan. Xərclənən pula baxılmır.</p>
 <p><b>Gec giriş:</b> Yeni giriş cümə bitəndə (UTC) bağlanır, ilk satışını həftə sonu edən bazar ertəsini gözləyir. Cümə axşamından başlayaraq girən həmin həftə aşağı düşmür, amma yaxşı oynasa qalxa bilər.</p>
-<p><b>Həftəlik mənfəət sıralaması</b> liqadan ayrıdır, bütün tacirlər arasındadır və almaz verir: birinci 70, 2-3-cü yer 45, 4-10-cu yer 25, 11-100-cü yer 8. Digər sıralamaların mükafatı yoxdur.</p>`],
+<p><b>Həftəlik mənfəət sıralaması</b> liqadan ayrıdır, bütün tacirlər arasındadır və almaz verir: birinci 70, 2-3-cü yer 45, 4-10-cu yer 25, 11-100-cü yer 8.</p>
+<h2>Aylıq gəlir və ixracat</h2>
+<p>Hər ölkənin iki aylıq reytinqi var. <b>Aylıq gəlir</b> həmin ayın ticarət mənfəətidir. <b>İxracat</b> öz ölkəndən kənardakı müştərilərə satışındır; oyunçulara satış və maya dəyərindən aşağı satış sayılmır.</p>
+<p>İkisi də eyni mükafatı verir: birinci 160, ikinci 100, üçüncü 55, 4-10-cu yer 25, 11-50-ci yer 10, 51-100-cü yer 5 almaz. Mükafat həmin ay ölkəndə reytinqə girən tacirlərin ən yuxarıdakı 10%-inə verilir (ən azı birinciyə). Eyni telefondakı hesablardan yalnız ən yuxarıdakı qazanır. Ay, ayın 1-də 00:00-da (UTC) bitir, almaz özü gəlir.</p>
+<p>Kateqoriya, sərvət və səviyyə reytinqlərinin mükafatı yoxdur.</p>`],
 ["Dəvət və paylaşım",`<h1>Dəvət və paylaşım</h1>
 <h2>Dost dəvəti</h2>
 <p>Dəvət kodun oyunçu ID-ndir. Dostun qeydiyyat zamanı istəyə bağlı Dəvət kodu sahəsinə sənin ID-ni yazır. Oyundan paylaşdığın dəvət linki bir səhifə açır: Android-də oyunu bu səhifədən quranın kodu özü gəlir, iPhone-da kodu kopyalayıb yapışdırmaq kifayətdir.</p>
@@ -852,7 +864,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <h2>Təkliflər</h2>
 <ul><li><b>Başlanğıc paketi:</b> hər şirkət bir dəfə ala bilər. 250 almaz, 7 gün VIP Lite və yalnız bu paketlə gələn Qurucu rəngi.</li>
 <li><b>Aylıq almaz kartı:</b> alanda 30 almaz, sonra 30 gün hər gün girib 5 almaz alırsan (cəmi 180). Girmədiyin günün almazı yığılmır. Özü yenilənmir.</li>
-<li><b>Mövsüm kartı:</b> mövsüm təqvim ayıdır. Tapşırıq mükafatı aldıqca xal gəlir (gündəlik və bələdçi tapşırığı 1, həftəlik tapşırıq 3). Üst sıradakı kiçik almaz mükafatları hamıya açıqdır; kartı alan alt sıradakı almazları, 3 gün VIP Lite-ı və son addımda Mövsüm rəngini də alır. Ay bitəndə xal sıfırlanır; qazanıb almadığın mükafatlar ilk girişində özü verilir.</li></ul>
+<li><b>Mövsüm kartı:</b> mövsüm təqvim ayıdır. Tapşırıq mükafatı aldıqca xal gəlir (gündəlik və bələdçi tapşırığı 1, həftəlik tapşırıq 3). Üst sıradakı mükafatlar hamıya açıqdır və bərabər aralıqlıdır: iki mükafat arasında ən çox 2 boş pillə olur; kartı alan alt sıradakı almazları, 3 gün VIP Lite-ı və son addımda Mövsüm rəngini də alır. Ay bitəndə xal sıfırlanır; qazanıb almadığın mükafatlar ilk girişində özü verilir.</li></ul>
 <h2>Görünüş</h2>
 <p>Şirkət adının rəngini dəyişir: üst zolaqda və həftəlik liqada hamı görür. Qızıl, Zümrüd, Yaqut, Sapfir və Ametist 200 almazdır; Qurucu və Mövsüm rəngləri satılmır. Yalnız görünüşdür, oyuna heç bir təsiri yoxdur. Hər kartın küncündəki <b>?</b> kartı çevirir və nə olduğunu yazır.</p>
 <p>Abunəlik və alış qaydaları <a href="terms.html#abonelik">İstifadə Şərtləri</a> səhifəsindədir.</p>`],
@@ -1092,17 +1104,21 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Transport wählen</h2>
 <p>Zuerst wählst du mit kleinen Buttons Spedition, Mietfahrzeug oder eigenes Fahrzeug; danach erscheinen darunter die reinen Angaben wie km, Tagesmiete und Kraftstoff. Noch nicht freigeschaltete Optionen sind blass und gesperrt.</p>`],
 ["Ranglisten",`<h1>Ranglisten</h1>
-<p>Es gibt vier Ranglisten: Weltvermögen, Weltlevel, Landesvermögen und Landeslevel. Die wichtigste ist das Weltvermögen.</p>
+<p>Oben gibt es vier Reiter: <b>Liga</b>, <b>Diese Woche</b> (Wochengewinn, deine Kategorie), <b>Welt</b> (Vermögen, Level) und <b>dein Land</b> (Monatsgewinn, Export, Vermögen, Level). In der Mitte stehen die besten 10, rechts alle ab Platz 11; die Diamanten stehen in der Zeile jedes Händlers.</p>
 <p>Vermögen ist dein Nettovermögen: Bargeld, Waren im Lager, unterwegs und im Verkauf, Fahrzeuge, Lager und Läden. Verschiedene Währungen werden über einen gemeinsamen Spielwert verglichen, dein Land ändert also nichts an deinem Rang.</p>
 <div class="tip">Jede Rangliste zeigt die besten 100 Händler.</div>
 <p>Zuerst siehst du <b>In deiner Nähe</b>: deinen Rang, die Händler direkt über und unter dir und was dir zum nächsten Rang fehlt. <b>Top 100</b> zeigt die Spitze. Verkäufe beim Wochenwechsel zählen zur neuen Woche, die Belohnung der letzten Woche geht nicht verloren.</p>
 <h2>Wochenliga</h2>
-<p>Kommt mit der nächsten Version. Ab Level 3 bringt dich dein erster Verkauf der Woche automatisch in eine Gruppe mit 20 Händlern. Es zählt der Handelsgewinn dieser Woche; Kredite und Prämien zählen nicht, Verkäufe bei geschlossenem Spiel schon.</p>
+<p>Kommt mit der nächsten Version. Ab Level 3 bringt dich dein erster Verkauf der Woche automatisch in eine Gruppe (meist 20 Händler). Es zählt der Handelsgewinn dieser Woche; Kredite und Prämien zählen nicht, Verkäufe bei geschlossenem Spiel schon.</p>
 <p>Die Woche wechselt montags um 00:00 UTC. Die ersten 5 steigen auf, in höheren Ligen steigen die letzten 5 ab, der Rest bleibt. In kleineren Gruppen sinken diese Zahlen anteilig, und ist die Gruppe weniger als halb voll, steigt niemand ab. Wochen ohne Spiel ändern nichts.</p>
 <p>Es gibt 10 Ligen: Viertel, Kreis, Stadt, Region, Land, Kontinent, Welt, Meister, Legende, Gipfel. In der untersten Liga gibt es 12 Diamanten für Platz 1, 8 für Platz 2-3 und 5 für Platz 4-5; jede höhere Liga bringt 2 mehr. Dein Ergebnis siehst du beim ersten Besuch der neuen Woche, ältere Wochen stehen im <b>Liga-Verlauf</b>. </p>
-<p><b>Deine Gegner:</b> Ab der zweiten Liga kommst du, sobald genug Händler in der Liga sind, in eine Gruppe mit Händlern, die so oft spielen wie du. Es zählt, an wie vielen Tagen und in wie vielen verschiedenen Stunden du in den letzten 14 Tagen gespielt hast und wie viele Aktionen du gemacht hast. Ausgegebenes Geld zählt nicht.</p>
+<p><b>Deine Gegner:</b> In deiner Gruppe sind die Händler, deren Level deinem am nächsten ist: zuerst die mit höchstens 1 Level Unterschied, dann die, die so oft spielen wie du. Gibt es zu wenige in deiner Nähe, wird der Bereich etwas größer, aber der Levelabstand in einer Gruppe liegt beim Einstieg bis Level 25 nie über 2-3, bei Level 40 nie über 4 und nirgends über 10. Eine Gruppe kann deshalb weniger als 20 Händler haben. Gruppen mit weniger als 5 kommen am Donnerstag und Samstag zur nächsten Gruppe. Findet sich niemand in deiner Nähe, bleibt deine Liga gleich und du bekommst bei Gewinn 5 Diamanten. Ausgegebenes Geld zählt nicht.</p>
 <p><b>Später Einstieg:</b> Der Beitritt schließt, wenn der Freitag endet (UTC); wer erst am Wochenende verkauft, wartet bis Montag. Wer ab Donnerstag einsteigt, steigt in dieser Woche nicht ab, kann aber aufsteigen.</p>
-<p><b>Die Wochengewinn-Rangliste</b> ist von der Liga getrennt und umfasst alle Händler. Sie bringt Diamanten: Platz 1 70, Platz 2-3 45, Platz 4-10 25, Platz 11-100 8. Die anderen Ranglisten haben keine Belohnung.</p>`],
+<p><b>Die Wochengewinn-Rangliste</b> ist von der Liga getrennt und umfasst alle Händler. Sie bringt Diamanten: Platz 1 70, Platz 2-3 45, Platz 4-10 25, Platz 11-100 8.</p>
+<h2>Monatsgewinn und Export</h2>
+<p>Jedes Land hat zwei Monatsranglisten. <b>Monatsgewinn</b> ist dein Handelsgewinn in diesem Monat. <b>Export</b> sind deine Verkäufe an Kunden außerhalb deines Heimatlandes; Verkäufe an Spieler und unter Einkaufspreis zählen nicht.</p>
+<p>Beide bringen gleich viel: Platz 1 160, Platz 2 100, Platz 3 55, Platz 4-10 25, Platz 11-50 10, Platz 51-100 5 Diamanten. Belohnt werden die besten 10 % der Händler, die in dem Monat in deinem Land gewertet wurden (mindestens der Erste). Von mehreren Konten auf einem Handy gewinnt nur das beste. Der Monat endet am 1. um 00:00 UTC, die Diamanten kommen von selbst.</p>
+<p>Kategorie-, Vermögens- und Levelranglisten haben keine Belohnung.</p>`],
 ["Einladen und teilen",`<h1>Einladen und teilen</h1>
 <h2>Freunde einladen</h2>
 <p>Dein Einladungscode ist deine Spieler-ID. Bei der Anmeldung trägt dein Freund deine ID in das optionale Feld Einladungscode ein. Der Einladungslink, den du aus dem Spiel teilst, öffnet eine Seite: Unter Android wird der Code automatisch übernommen, wenn das Spiel über diese Seite installiert wird; auf dem iPhone kopierst du den Code einfach und fügst ihn ein.</p>
@@ -1144,7 +1160,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <h2>Angebote</h2>
 <ul><li><b>Startpaket:</b> jede Firma kann es einmal kaufen. 250 Diamanten, 7 Tage VIP Lite und die Gründer-Farbe, die es nur in diesem Paket gibt.</li>
 <li><b>Monatliche Diamantenkarte:</b> sofort 30 Diamanten, dann 30 Tage lang 5 Diamanten an jedem Tag, an dem du reinschaust (180 insgesamt). Verpasste Tage verfallen. Sie verlängert sich nie.</li>
-<li><b>Saisonkarte:</b> eine Saison ist ein Kalendermonat. Für abgeholte Aufgabenbelohnungen gibt es Punkte (Tages- und Leitaufgaben 1, Wochenaufgaben 3). Die kleinen Diamanten der oberen Reihe sind für alle; mit der Karte gibt es auch die Diamanten der unteren Reihe, 3 Tage VIP Lite und auf der letzten Stufe die Saison-Farbe. Am Monatsende fangen die Punkte neu an; verdiente, nicht abgeholte Belohnungen bekommst du beim nächsten Besuch.</li></ul>
+<li><b>Saisonkarte:</b> eine Saison ist ein Kalendermonat. Für abgeholte Aufgabenbelohnungen gibt es Punkte (Tages- und Leitaufgaben 1, Wochenaufgaben 3). Die Belohnungen der oberen Reihe sind für alle und gleichmäßig verteilt, mit höchstens 2 leeren Stufen dazwischen; mit der Karte gibt es auch die Diamanten der unteren Reihe, 3 Tage VIP Lite und auf der letzten Stufe die Saison-Farbe. Am Monatsende fangen die Punkte neu an; verdiente, nicht abgeholte Belohnungen bekommst du beim nächsten Besuch.</li></ul>
 <h2>Looks</h2>
 <p>Ändert die Farbe deines Firmennamens: alle sehen sie oben in der Leiste und in der Wochenliga. Gold, Smaragd, Rubin, Saphir und Amethyst kosten je 200 Diamanten; Gründer- und Saison-Farbe sind nicht käuflich. Nur Optik, am Spiel ändert sich nichts. Das <b>?</b> auf jeder Karte dreht sie um und erklärt sie.</p>
 <p>Abo- und Kaufregeln findest du in den <a href="terms.html#abonelik">Nutzungsbedingungen</a>.</p>`],
