@@ -193,7 +193,7 @@ W.tr={side:"Bölümler",prev:"Önceki",next:"Sonraki",s:[
 <li>Banka her şeye tek tek değer biçer: mallar, satıştaki ve yoldaki ürünler, araçlar, garajlar, dükkanlar, tesisler ve depolar. Her birini değerinin %55'ine alır.</li>
 <li><b>Borcun kapanıyorsa:</b> Banka yalnızca borcuna yetecek kadarını alır. Aynı seviyede, kalanlarla devam edersin. 1. seviye bir depo hep sende kalır. Bu sıfırlama sayılmaz, ama kredi puanın düşebilir.</li>
 <li><b>Her şey alınsa da yetmiyorsa:</b> İflas edebilirsin. Seviye, mallar, rozetler, koleksiyon, lig ve gelir gider kaydın silinir, kalan borcun da silinir. Yeni kategori, merkez ve istersen yeni ad seçip tertemiz başlarsın. Bu bir sıfırlama sayılır ve geri alınamaz.</li>
-<li>Elmasların, VIP'in, oyuncu kodun ve Google ya da Apple bağlantın her durumda kalır. Elması daha önce alınmış bir başarım, yeniden kazanılınca ikinci kez elmas vermez.</li>
+<li>Elmasların, VIP'in, satın aldığın her şey, sakladığın güçlendirmeler, sezon kartın ve sezon rozetlerin, oyuncu kodun ve Google ya da Apple bağlantın her durumda kalır. Elması daha önce alınmış bir başarım, yeniden kazanılınca ikinci kez elmas vermez.</li>
 </ul>
 <div class="tip">Bankaya borcun varken Baştan başla kullanılamaz.</div>`],
 ["Araçlar ve garajlar",`<h1>Araçlar ve garajlar</h1>
@@ -485,7 +485,7 @@ W.en={side:"Sections",prev:"Previous",next:"Next",s:[
 <li>The bank values everything item by item: goods, products on sale or on the way, vehicles, garages, shops, facilities and depots. It buys each at 55% of its value.</li>
 <li><b>If that clears the debt:</b> The bank takes only as much as the debt needs. You go on at the same level with the rest. One level 1 depot always stays yours. This is not a reset, but your credit score may drop.</li>
 <li><b>If everything together is not enough:</b> You can go bankrupt. Your level, goods, badges, collection, league and finance records are deleted, and so is the remaining debt. You pick a new category, base and, if you like, a new name. This counts as a reset and cannot be undone.</li>
-<li>Diamonds, VIP, your player code and your Google or Apple link always stay. An achievement whose diamonds you already received does not pay them a second time.</li>
+<li>Diamonds, VIP, everything you bought, your stored boosts, your season card and season badges, your player code and your Google or Apple link always stay. An achievement whose diamonds you already received does not pay them a second time.</li>
 </ul>
 <div class="tip">You cannot use Start over while you owe the bank.</div>`],
 ["Vehicles and garages",`<h1>Vehicles and garages</h1>
@@ -777,7 +777,7 @@ W.az={side:"Bölmələr",prev:"Əvvəlki",next:"Növbəti",s:[
 <li>Bank hər şeyə bir-bir dəyər verir: mallar, satışdakı və yoldakı məhsullar, nəqliyyat, qarajlar, mağazalar, müəssisələr və anbarlar. Hər birini dəyərinin 55%-nə alır.</li>
 <li><b>Borcun bağlanırsa:</b> Bank yalnız borcuna yetəcək qədərini alır. Eyni səviyyədə, qalanlarla davam edirsən. 1. səviyyə bir anbar həmişə səndə qalır. Bu sıfırlama sayılmır, amma kredit xalın azala bilər.</li>
 <li><b>Hər şey alınsa da çatmırsa:</b> İflas edə bilərsən. Səviyyə, mallar, nişanlar, kolleksiya, liqa və gəlir-xərc qeydin silinir, qalan borcun da silinir. Yeni kateqoriya, mərkəz və istəsən yeni ad seçib təmiz başlayırsan. Bu sıfırlama sayılır və geri qaytarılmır.</li>
-<li>Almazların, VIP, oyunçu kodun və Google və ya Apple bağlantın həmişə qalır. Almazı əvvəl alınmış nailiyyət yenidən qazanılanda ikinci dəfə almaz vermir.</li>
+<li>Almazların, VIP, satın aldığın hər şey, saxladığın gücləndirmələr, mövsüm kartın və mövsüm nişanların, oyunçu kodun və Google və ya Apple bağlantın həmişə qalır. Almazı əvvəl alınmış nailiyyət yenidən qazanılanda ikinci dəfə almaz vermir.</li>
 </ul>
 <div class="tip">Banka borcun olanda Yenidən başla istifadə edilə bilməz.</div>`],
 ["Nəqliyyat və qarajlar",`<h1>Nəqliyyat və qarajlar</h1>
@@ -1069,7 +1069,7 @@ W.de={side:"Abschnitte",prev:"Zurück",next:"Weiter",s:[
 <li>Die Bank bewertet alles einzeln: Waren, Produkte im Verkauf und unterwegs, Fahrzeuge, Garagen, Läden, Anlagen und Lager. Sie kauft jedes Teil zu 55 % des Werts.</li>
 <li><b>Wenn das die Schulden deckt:</b> Die Bank nimmt nur so viel wie nötig. Du machst auf gleichem Level mit dem Rest weiter. Ein Lager auf Level 1 bleibt immer bei dir. Das ist kein Neustart, aber deine Kreditpunkte können sinken.</li>
 <li><b>Wenn alles zusammen nicht reicht:</b> Du kannst Insolvenz anmelden. Level, Waren, Abzeichen, Sammlung, Liga und Finanzverlauf werden gelöscht, die restlichen Schulden auch. Du wählst Kategorie, Sitz und auf Wunsch einen neuen Namen. Das zählt als Neustart und ist endgültig.</li>
-<li>Diamanten, VIP, dein Spielercode und die Verknüpfung mit Google oder Apple bleiben immer. Ein Erfolg, dessen Diamanten du schon bekommen hast, zahlt sie kein zweites Mal.</li>
+<li>Diamanten, VIP, alle Käufe, deine aufbewahrten Boosts, deine Saisonkarte und Saisonabzeichen, dein Spielercode und die Verknüpfung mit Google oder Apple bleiben immer. Ein Erfolg, dessen Diamanten du schon bekommen hast, zahlt sie kein zweites Mal.</li>
 </ul>
 <div class="tip">Solange du Bankschulden hast, kannst du Neu anfangen nicht nutzen.</div>`],
 ["Fahrzeuge und Garagen",`<h1>Fahrzeuge und Garagen</h1>
